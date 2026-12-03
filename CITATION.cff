@@ -7,7 +7,8 @@ authors:
     given-names: Vasileios
     affiliation: "Department of Mechanical Engineering, University of Thessaly, Volos, Greece"
     orcid: "https://orcid.org/0009-0002-9714-9372"
-version: "1.0.0"
+version: "1.0.2"
+doi: "10.5281/zenodo.24790251"
 date-released: "2026-12-03"
 repository-code: "https://github.com/Bakeas/erdos132-six-distance-sets"
 license: MIT
@@ -19,4 +20,3 @@ keywords:
   - Nullstellensatz certificates
   - computer-assisted proof
 abstract: "Independent computer-assisted replication of Theorem 16 of Szöllősi and Östergård (2020): every planar set with at most 6 distances has at most 13 points, and the 13-point ones are the regular 13-gon, the regular 12-gon with its centre and the regular hexagram with its centre, up to similarity. Unrefereed; made with substantial help from AI models (Claude, Anthropic)."
-# doi: add after the Zenodo upload

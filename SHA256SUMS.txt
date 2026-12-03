@@ -2,7 +2,7 @@
 # columns: sha256  kind  path   (kind: content = SHA-256 with CRLF -> LF; raw = SHA-256 of the bytes)
 # origin of the check, per file, is in the last column: manifest = verified against P07/manifest/manifest.tsv,
 # P08 package / accepted by the orchestrator = verified against those hashes, new/generated = made by P08 on this PC.
-669afd407a58d2751ae994167837424fc5b2ca692434215e6ae06e5e8817b385  content  CITATION.cff  [generated]
+4dca776ef622a4ae105079384d8ecf9aeaec65a6fac9191bd7fe52221a679871  content  CITATION.cff  [generated]
 17aaab85165650e937214e1418b269d294a21b532d0536ac7934849a20d67f1b  raw  LICENSE  [generated]
 1ce9b8669af880bebe3bd3806bb7097d44ccb655cac615c8ab69a157ac4cd979  content  LICENSE-DATA.md  [generated]
 01389c65fda656dbb901ced5c5f4e263fec60d797d38e10ec03a3dbbcbc5e7d4  content  README.md  [generated]
@@ -1043,6 +1043,6 @@ e4b520c92dd3a37cf23c7bbbb990abbcf93a654ef0913e946b3ac4fdda0af47a  content  certi
 e5e5eb14d46c488db9923ba5e7a973c4a0b018c03304da7caac9fbdb1c3a2e6e  content  orchestrator_checks/check_leaves_indep2.py  [P08 package]
 cea5bc81709657b7308d901c226aad3b75341ae88fa0ba0784b0100de23d690b  content  orchestrator_checks/szo_point_test.py  [P08 package]
 0b8bfd3879ec4d8b32924f62600e10729d54c1977e01cf662be642814e40530f  content  orchestrator_checks/szo_v2v1_probe.py  [P08 package]
-a3c92ac8804b21dfa4c369edb7ef3b2cf4795c354795ce0bbce1475d1b057607  raw  paper/erdos132_six_distance_replication.pdf  [P08 package]
-d3f13019c819d7ddc8b8d15abe6e59e6ad2e2bba0391688a817bd40470e9de47  content  paper/erdos132_six_distance_replication.tex  [P08 package]
+38bd37f9a9c1d789d15abaea754afd6e718a4561a0c7d2390e52b35b23885e7a  raw  paper/erdos132_six_distance_replication.pdf  [P08 package]
+9d3d03ccf39890d32387e5f488483094dbc5c74408b4bed6da3180d31c1d80bc  content  paper/erdos132_six_distance_replication.tex  [P08 package]
 78a671879d528c7d65488e0acaf45b59d6b856afe6e42f695b3726769298ee63  content  .zenodo.json  [generated]
