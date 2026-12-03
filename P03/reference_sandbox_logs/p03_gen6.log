@@ -1,0 +1,57 @@
+p03_gen6.py  (Erdos #132, worker prompt P03, task T2)
+Python  : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform: Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint: 0.9.0
+sympy   : 1.14.0 (not used by P03)
+CPU threads reported by os.cpu_count(): 2
+workers = 2, RAM budget 7.0 GB (per worker 3584 MB)
+
+========================================================================
+PART A  input
+========================================================================
+  [OK]   L5.txt matches its .sha256 file (80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794)
+  [OK]   |L5| = 922
+  [OK]   1205 canonical 5-point patterns regenerated
+
+========================================================================
+PART B  level-6 generation from L5 (hereditary test on)
+========================================================================
+  C6: 922 parents, 24 chunks (0 already done), workers 2
+  C6: sample (every 10th parent, 93 parents) has 55929 children; CPU 2.6 s; projected total wall time 0.2 min
+  C6: generation finished in 8.5 s wall (worker restarts: 0)
+  [OK]   no pattern generated twice
+  |C6| = 537230 ; children of every 10th parent: 55929 (x10 = 559290, a rough extrapolation)
+  [OK]   |C6| = 537,230 = SzO Table 9 (#CGM, n = 6)
+  saved C6.txt.gz  SHA-256 = 49c49eb21f2dc2d9902a041e1159a0c8299587c8974b43f5d81fa9ab3ae2b0f1
+  |C6| by number of colours used: {3: 7, 4: 4939, 5: 117807, 6: 414477}
+
+========================================================================
+PART C  check A: same generator, hereditary test OFF, all 1205 parents
+========================================================================
+  ALL6: 1205 parents, 32 chunks (0 already done), workers 2
+  ALL6: sample (every 10th parent, 121 parents) has 91525 children; CPU 4.1 s; projected total wall time 0.3 min
+  ALL6: generation finished in 12.8 s wall (worker restarts: 0)
+  [OK]   all 6-point patterns: 968093 = Burnside count 968,093 (P02 Part B)
+  [OK]   C6 is a subset of the unfiltered list
+  [OK]   filtering the unfiltered list afterwards gives exactly C6
+
+========================================================================
+PART D  check B: brute force on a fixed random sample
+========================================================================
+  [OK]   300 sampled C6 members are canonical (brute force over 720 relabellings)
+  [OK]   300 sampled C6 members have all 5-point sub-patterns in L5 (brute force)
+  [OK]   parent 0010122303: 1342 children, brute force agrees
+  [OK]   parent 0011232413: 127 children, brute force agrees
+  [OK]   parent 0011234551: 0 children, brute force agrees
+  [OK]   parent 0011234035: 79 children, brute force agrees
+  (brute-force checks took 7.5 s)
+
+========================================================================
+PART E  check C: positive controls
+========================================================================
+  distinct 6-point control patterns: 341
+  [OK]   all 6-point control patterns are in C6
+  saved controls6.txt (used by p03_bench6.py)
+
+Total runtime: 54.4 s
+RESULT: PASS

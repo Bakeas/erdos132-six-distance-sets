@@ -1,0 +1,45 @@
+========================================================================
+p06b_verify_recert.py  (Erdos #132, worker prompt P06b: independent re-check of p06b_recertify.py)
+started  : 2026-12-01 02:14:19
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py
+  p06b_verify_recert.py  content SHA-256 8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf
+  p03_cert_check.py      content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+  [OK]   3 positive controls read from C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\controls13.txt (the shipped list of level 13)
+
+SELF-TEST of the checker at level 13 (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert13.json present with the expected content hash
+    genuine (100110000011010110101001020011010110331313343110101101333534331323445434434545, 284 steps) -> accepted (ok: chain of 284 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                       -> rejected (inexact division in step 236)
+    divisor of a middle step changed                               -> rejected (inexact division in step 142)
+    divisor 0 in the last step                                     -> rejected (B = 0 in step 283)
+    a second Rabinowitsch polynomial                               -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                    -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    a step refers to itself                                        -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 12x12 matrix                   -> rejected (bad minor index set (0, 1, 12))
+    pattern string with a colour that does not exist               -> rejected (bad pattern string)
+    the last 3 steps removed                                       -> rejected (last step is not a nonzero constant (3 terms))
+    the same certificate for the planar control 000001010201201021100033445503435450043535401045353410205453431201055443321100 -> rejected (inexact division in step 51)
+  [OK]   the checker accepts the genuine level-13 certificate and rejects all 10 tampered versions
+  [OK]   base_list.txt content hash = the hash recorded at the start
+  [OK]   base_list.txt = L13.txt of C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\rank13\summary13.json (content hash)
+  [OK]   the level-13 run's L13.txt still has this content hash
+  [OK]   every stage-2 target (0) is in the base list
+
+CERTIFICATES: 0 files in certs\
+  [OK]   every certificate reported as accepted by the engine has a file (0 missing)
+  [OK]   no positive control has a verified certificate
+
+LISTS (recomputed here)
+  new kills: 0   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L13_v2   : 3   content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17
+  [OK]   kills13_add.txt of p06b_recertify.py: content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = recomputed
+  [OK]   L13_v2.txt of p06b_recertify.py: content hash fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17 = recomputed
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 0.1 s
+RESULT: PASS

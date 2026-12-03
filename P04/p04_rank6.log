@@ -1,0 +1,796 @@
+========================================================================
+p04_rank6.py  (Erdos #132, worker prompt P04, task T1)  mode: FULL RUN
+started  : 2026-11-28 20:14:48
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint: 0.9.0
+psutil   : 7.2.2
+sympy    : 1.14.0
+numpy    : 2.5.4
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text; file SHA-256 = bytes on disk):
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p04_rank6.py       content f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3  file f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_hashes.py      content e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee  file e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  log file: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04\p04_rank6.log (appended on every start)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+
+========================================================================
+INPUT
+========================================================================
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba   (local .gz file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802, not comparable across machines)
+  [OK]   C6 content hash = 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba (the orchestrator's value)
+  [OK]   |C6| = 537,230, sorted, no duplicates
+  L5.txt: content SHA-256 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794   (file hash 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794)
+  certs_n5.jsonl.gz: content SHA-256 97620606074390239e5463dd46d1b342fe917381b646c89f434e216f4c3249b9   (local .gz file hash a9bcd7817f51605acfd66ac6875c39b35e1561c530da34c833b5379fee5488a8, not comparable across machines)
+  controls6.txt: content SHA-256 748d263455800aafc26255a74c9fea1661994af1134dad4084a6e5069b873055   (file hash b7970f674e3aeb8c3482d521c13514af061bb7f5143fc34f04a8ab55e869ec4f) ; 341 control patterns
+  [OK]   341 positive-control patterns, all in C6
+  p03_core.py in P04 is identical to the P03 copy
+  p03_cert_check.py in P04 is identical to the P03 copy
+  chunks: 1075 fixed chunks of C6 (chunk j = every 1075th pattern of the sorted list, starting at j)
+
+========================================================================
+SETUP
+========================================================================
+  storage need, max of the P03 bench and the pilot (upper 95% bounds): S1 (keep all certificates) 56.6 GB, S3 (recipes above 300 KB) 15.8 GB
+  free disk space on this drive: 184.3 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: S1
+  run folder: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04
+  workers 7, RAM budget 7.0 GB in total (per worker: hard limit 1024 MB, a task stops if it grows by 717 MB)
+  storage policy: S1 (S3 threshold 300000 bytes gzip)
+  free disk: 184.3 GB
+
+========================================================================
+PASS 0  the 341 positive controls (exact planar sets: must NEVER be killed)
+========================================================================
+  outcomes: {'kept_cap_time': 4, 'kept_gb_complete': 337}
+  [OK]   no positive control was killed
+  [OK]   the mod-p triage never said 'kill' for a control
+
+========================================================================
+PASS 1  E2 pipeline, budget 10 s per system (hard limit 60 s), 7 workers
+========================================================================
+  pass1: 537230 systems in 1075 chunks; already done: 0 systems (0 chunks finished)
+  keep-awake: released
+
+Interrupted (Ctrl+C). Finished work is saved; only the systems that were running are lost.
+Run the same command again to continue.
+RESULT: FAIL interrupted - run the same command again to resume
+========================================================================
+p04_rank6.py  (Erdos #132, worker prompt P04, task T1)  mode: FULL RUN
+started  : 2026-11-28 20:16:06
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint: 0.9.0
+psutil   : 7.2.2
+sympy    : 1.14.0
+numpy    : 2.5.4
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text; file SHA-256 = bytes on disk):
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p04_rank6.py       content f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3  file f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_hashes.py      content e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee  file e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  log file: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04\p04_rank6.log (appended on every start)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+
+========================================================================
+INPUT
+========================================================================
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba   (local .gz file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802, not comparable across machines)
+  [OK]   C6 content hash = 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba (the orchestrator's value)
+  [OK]   |C6| = 537,230, sorted, no duplicates
+  L5.txt: content SHA-256 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794   (file hash 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794)
+  certs_n5.jsonl.gz: content SHA-256 97620606074390239e5463dd46d1b342fe917381b646c89f434e216f4c3249b9   (local .gz file hash a9bcd7817f51605acfd66ac6875c39b35e1561c530da34c833b5379fee5488a8, not comparable across machines)
+  controls6.txt: content SHA-256 748d263455800aafc26255a74c9fea1661994af1134dad4084a6e5069b873055   (file hash b7970f674e3aeb8c3482d521c13514af061bb7f5143fc34f04a8ab55e869ec4f) ; 341 control patterns
+  [OK]   341 positive-control patterns, all in C6
+  p03_core.py in P04 is identical to the P03 copy
+  p03_cert_check.py in P04 is identical to the P03 copy
+  chunks: 1075 fixed chunks of C6 (chunk j = every 1075th pattern of the sorted list, starting at j)
+
+========================================================================
+SETUP
+========================================================================
+  resuming: run_config.json found (started 2026-11-28 20:14:50, storage policy S1)
+  run folder: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04
+  workers 7, RAM budget 7.0 GB in total (per worker: hard limit 1024 MB, a task stops if it grows by 717 MB)
+  storage policy: S1 (S3 threshold 300000 bytes gzip)
+  free disk: 184.3 GB
+
+========================================================================
+PASS 0  the 341 positive controls (exact planar sets: must NEVER be killed)
+========================================================================
+  already done: {'kept_cap_time': 4, 'kept_gb_complete': 337}
+
+========================================================================
+PASS 1  E2 pipeline, budget 10 s per system (hard limit 60 s), 7 workers
+========================================================================
+  pass1: 537230 systems in 1075 chunks; already done: 536 systems (0 chunks finished)
+  [20:18 pass1] pass1: 2015 / 537230 (0.4%)  rate 12.27/s (last 10 min 12.27/s)  ETA this pass 12.1 h | all passes ~22.3 h | this session: {'kept_gb_complete': 76, 'kept_q_cap_time': 8, 'kill': 1395} | free disk 184 GB
+  [20:20 pass1] pass1: 3476 / 537230 (0.6%)  rate 12.21/s (last 10 min 12.14/s)  ETA this pass 12.2 h | all passes ~23.5 h | this session: {'kept_gb_complete': 127, 'kept_q_cap_time': 19, 'kill': 2794} | free disk 184 GB
+  [20:22 pass1] pass1: 4786 / 537230 (0.9%)  rate 11.77/s (last 10 min 11.52/s)  ETA this pass 12.8 h | all passes ~26.9 h | this session: {'kept_gb_complete': 173, 'kept_q_cap_time': 37, 'kill': 4040} | free disk 184 GB
+  [20:24 pass1] pass1: 6265 / 537230 (1.2%)  rate 11.91/s (last 10 min 11.79/s)  ETA this pass 12.5 h | all passes ~26.6 h | this session: {'kept_gb_complete': 242, 'kept_q_cap_time': 50, 'kill': 5437} | free disk 184 GB
+  [20:26 pass1] pass1: 7947 / 537230 (1.5%)  rate 12.33/s (last 10 min 12.34/s)  ETA this pass 11.9 h | all passes ~24.6 h | this session: {'kept_gb_complete': 325, 'kept_q_cap_time': 57, 'kill': 7029} | free disk 183 GB
+  [20:28 pass1] pass1: 9311 / 537230 (1.7%)  rate 12.16/s (last 10 min 12.14/s)  ETA this pass 12.1 h | all passes ~24.5 h | this session: {'kept_gb_complete': 403, 'kept_q_cap_time': 65, 'kill': 8307} | free disk 183 GB
+  [20:30 pass1] pass1: 10655 / 537230 (2.0%)  rate 12.03/s (last 10 min 12.22/s)  ETA this pass 12.0 h | all passes ~24.6 h | this session: {'kept_gb_complete': 464, 'kept_q_cap_time': 76, 'kill': 9579} | free disk 183 GB
+  [20:32 pass1] pass1: 12003 / 537230 (2.2%)  rate 11.93/s (last 10 min 11.95/s)  ETA this pass 12.2 h | all passes ~24.8 h | this session: {'kept_gb_complete': 516, 'kept_q_cap_time': 86, 'kill': 10865} | free disk 183 GB
+  [20:34 pass1] pass1: 13637 / 537230 (2.5%)  rate 12.11/s (last 10 min 11.85/s)  ETA this pass 12.3 h | all passes ~24.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 584, 'kept_q_cap_time': 95, 'kill': 12421} | free disk 183 GB
+  [20:36 pass1] pass1: 15130 / 537230 (2.8%)  rate 12.15/s (last 10 min 12.12/s)  ETA this pass 12.0 h | all passes ~24.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 641, 'kept_q_cap_time': 106, 'kill': 13846} | free disk 183 GB
+  [20:38 pass1] pass1: 16695 / 537230 (3.1%)  rate 12.23/s (last 10 min 12.58/s)  ETA this pass 11.5 h | all passes ~23.6 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 686, 'kept_q_cap_time': 115, 'kill': 15356} | free disk 183 GB
+  [20:40 pass1] pass1: 17949 / 537230 (3.3%)  rate 12.08/s (last 10 min 12.38/s)  ETA this pass 11.6 h | all passes ~24.0 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 734, 'kept_q_cap_time': 127, 'kill': 16550} | free disk 183 GB
+  [20:42 pass1] pass1: 19410 / 537230 (3.6%)  rate 12.09/s (last 10 min 12.02/s)  ETA this pass 12.0 h | all passes ~24.0 h | this session: {'kept_cap_time': 3, 'kept_gb_complete': 786, 'kept_q_cap_time': 132, 'kill': 17953} | free disk 182 GB
+  [20:44 pass1] pass1: 20936 / 537230 (3.9%)  rate 12.13/s (last 10 min 12.09/s)  ETA this pass 11.9 h | all passes ~24.0 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 837, 'kept_q_cap_time': 142, 'kill': 19416} | free disk 182 GB
+  [20:46 pass1] pass1: 22608 / 537230 (4.2%)  rate 12.25/s (last 10 min 12.31/s)  ETA this pass 11.6 h | all passes ~23.5 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 892, 'kept_q_cap_time': 150, 'kill': 21025} | free disk 182 GB
+  [20:48 pass1] pass1: 24308 / 537230 (4.5%)  rate 12.37/s (last 10 min 13.24/s)  ETA this pass 10.8 h | all passes ~22.4 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 953, 'kept_q_cap_time': 159, 'kill': 22655} | free disk 182 GB
+  [20:50 pass1] pass1: 25647 / 537230 (4.8%)  rate 12.30/s (last 10 min 12.99/s)  ETA this pass 10.9 h | all passes ~22.7 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 1015, 'kept_q_cap_time': 170, 'kill': 23921} | free disk 182 GB
+  [20:52 pass1] pass1: 27200 / 537230 (5.1%)  rate 12.33/s (last 10 min 13.05/s)  ETA this pass 10.9 h | all passes ~22.9 h | this session: {'kept_cap_time': 7, 'kept_gb_complete': 1069, 'kept_q_cap_time': 184, 'kill': 25404} | free disk 182 GB
+  [20:54 pass1] pass1: 28778 / 537230 (5.4%)  rate 12.38/s (last 10 min 12.85/s)  ETA this pass 11.0 h | all passes ~23.0 h | this session: {'kept_cap_time': 9, 'kept_gb_complete': 1121, 'kept_q_cap_time': 193, 'kill': 26919} | free disk 182 GB
+  [20:56 pass1] pass1: 30255 / 537230 (5.6%)  rate 12.37/s (last 10 min 12.39/s)  ETA this pass 11.4 h | all passes ~23.6 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1170, 'kept_q_cap_time': 208, 'kill': 28331} | free disk 181 GB
+  [20:58 pass1] pass1: 31936 / 537230 (5.9%)  rate 12.45/s (last 10 min 13.10/s)  ETA this pass 10.7 h | all passes ~22.6 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1236, 'kept_q_cap_time': 214, 'kill': 29940} | free disk 181 GB
+  [21:00 pass1] pass1: 33607 / 537230 (6.3%)  rate 12.52/s (last 10 min 13.34/s)  ETA this pass 10.5 h | all passes ~22.3 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1295, 'kept_q_cap_time': 223, 'kill': 31543} | free disk 181 GB
+  [21:02 pass1] pass1: 35252 / 537230 (6.6%)  rate 12.57/s (last 10 min 13.48/s)  ETA this pass 10.3 h | all passes ~21.9 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1354, 'kept_q_cap_time': 227, 'kill': 33125} | free disk 181 GB
+  [21:04 pass1] pass1: 36746 / 537230 (6.8%)  rate 12.56/s (last 10 min 13.51/s)  ETA this pass 10.3 h | all passes ~21.7 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1400, 'kept_q_cap_time': 233, 'kill': 34567} | free disk 181 GB
+  [21:06 pass1] pass1: 38295 / 537230 (7.1%)  rate 12.58/s (last 10 min 13.24/s)  ETA this pass 10.5 h | all passes ~21.8 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1449, 'kept_q_cap_time': 243, 'kill': 36057} | free disk 181 GB
+  [21:08 pass1] pass1: 39947 / 537230 (7.4%)  rate 12.62/s (last 10 min 13.20/s)  ETA this pass 10.5 h | all passes ~21.8 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1533, 'kept_q_cap_time': 255, 'kill': 37613} | free disk 181 GB
+  [21:10 pass1] pass1: 41480 / 537230 (7.7%)  rate 12.63/s (last 10 min 12.96/s)  ETA this pass 10.6 h | all passes ~22.0 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1595, 'kept_q_cap_time': 264, 'kill': 39075} | free disk 181 GB
+  [21:12 pass1] pass1: 43275 / 537230 (8.1%)  rate 12.71/s (last 10 min 13.59/s)  ETA this pass 10.1 h | all passes ~21.2 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1681, 'kept_q_cap_time': 270, 'kill': 40778} | free disk 180 GB
+  [21:14 pass1] pass1: 44909 / 537230 (8.4%)  rate 12.74/s (last 10 min 13.77/s)  ETA this pass 9.9 h | all passes ~21.0 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1747, 'kept_q_cap_time': 278, 'kill': 42338} | free disk 180 GB
+  [21:16 pass1] pass1: 46461 / 537230 (8.6%)  rate 12.75/s (last 10 min 13.56/s)  ETA this pass 10.1 h | all passes ~21.1 h | this session: {'kept_cap_time': 10, 'kept_gb_complete': 1794, 'kept_q_cap_time': 289, 'kill': 43832} | free disk 180 GB
+  [21:18 pass1] pass1: 47966 / 537230 (8.9%)  rate 12.74/s (last 10 min 13.50/s)  ETA this pass 10.1 h | all passes ~21.1 h | this session: {'kept_cap_time': 11, 'kept_gb_complete': 1847, 'kept_q_cap_time': 294, 'kill': 45278} | free disk 180 GB
+  [21:20 pass1] pass1: 49469 / 537230 (9.2%)  rate 12.73/s (last 10 min 12.89/s)  ETA this pass 10.5 h | all passes ~21.5 h | this session: {'kept_cap_time': 12, 'kept_gb_complete': 1910, 'kept_q_cap_time': 303, 'kill': 46708} | free disk 180 GB
+  [21:22 pass1] pass1: 51241 / 537230 (9.5%)  rate 12.79/s (last 10 min 13.16/s)  ETA this pass 10.3 h | all passes ~21.1 h | this session: {'kept_cap_time': 12, 'kept_gb_complete': 1978, 'kept_q_cap_time': 310, 'kill': 48405} | free disk 180 GB
+  [21:24 pass1] pass1: 52801 / 537230 (9.8%)  rate 12.80/s (last 10 min 13.18/s)  ETA this pass 10.2 h | all passes ~21.1 h | this session: {'kept_cap_time': 12, 'kept_gb_complete': 2048, 'kept_q_cap_time': 318, 'kill': 49887} | free disk 180 GB
+  [21:26 pass1] pass1: 54438 / 537230 (10.1%)  rate 12.82/s (last 10 min 13.46/s)  ETA this pass 10.0 h | all passes ~20.7 h | this session: {'kept_cap_time': 12, 'kept_gb_complete': 2111, 'kept_q_cap_time': 323, 'kill': 51456} | free disk 179 GB
+  [21:28 pass1] pass1: 55991 / 537230 (10.4%)  rate 12.82/s (last 10 min 13.56/s)  ETA this pass 9.9 h | all passes ~20.6 h | this session: {'kept_cap_time': 12, 'kept_gb_complete': 2169, 'kept_q_cap_time': 335, 'kill': 52939} | free disk 179 GB
+  [21:30 pass1] pass1: 57485 / 537230 (10.7%)  rate 12.81/s (last 10 min 13.00/s)  ETA this pass 10.3 h | all passes ~21.2 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2236, 'kept_q_cap_time': 349, 'kill': 54351} | free disk 179 GB
+  [21:32 pass1] pass1: 59125 / 537230 (11.0%)  rate 12.84/s (last 10 min 13.17/s)  ETA this pass 10.1 h | all passes ~21.0 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2291, 'kept_q_cap_time': 360, 'kill': 55925} | free disk 179 GB
+  [21:34 pass1] pass1: 60804 / 537230 (11.3%)  rate 12.87/s (last 10 min 13.26/s)  ETA this pass 10.0 h | all passes ~20.8 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2349, 'kept_q_cap_time': 365, 'kill': 57541} | free disk 179 GB
+  [21:36 pass1] pass1: 62383 / 537230 (11.6%)  rate 12.87/s (last 10 min 13.30/s)  ETA this pass 9.9 h | all passes ~20.6 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2399, 'kept_q_cap_time': 371, 'kill': 59064} | free disk 179 GB
+  [21:38 pass1] pass1: 63915 / 537230 (11.9%)  rate 12.87/s (last 10 min 13.37/s)  ETA this pass 9.8 h | all passes ~20.5 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2458, 'kept_q_cap_time': 380, 'kill': 60528} | free disk 179 GB
+  [21:40 pass1] pass1: 65477 / 537230 (12.2%)  rate 12.87/s (last 10 min 13.20/s)  ETA this pass 9.9 h | all passes ~20.6 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2513, 'kept_q_cap_time': 388, 'kill': 62027} | free disk 179 GB
+  [21:42 pass1] pass1: 66988 / 537230 (12.5%)  rate 12.86/s (last 10 min 12.85/s)  ETA this pass 10.2 h | all passes ~20.8 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2565, 'kept_q_cap_time': 396, 'kill': 63478} | free disk 178 GB
+  [21:44 pass1] pass1: 68597 / 537230 (12.8%)  rate 12.88/s (last 10 min 12.93/s)  ETA this pass 10.1 h | all passes ~20.7 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2618, 'kept_q_cap_time': 408, 'kill': 65022} | free disk 178 GB
+  [21:46 pass1] pass1: 70282 / 537230 (13.1%)  rate 12.90/s (last 10 min 13.26/s)  ETA this pass 9.8 h | all passes ~20.4 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2680, 'kept_q_cap_time': 415, 'kill': 66638} | free disk 178 GB
+  [21:48 pass1] pass1: 71913 / 537230 (13.4%)  rate 12.92/s (last 10 min 13.40/s)  ETA this pass 9.6 h | all passes ~20.2 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2743, 'kept_q_cap_time': 423, 'kill': 68198} | free disk 178 GB
+  [21:50 pass1] pass1: 73498 / 537230 (13.7%)  rate 12.92/s (last 10 min 13.56/s)  ETA this pass 9.5 h | all passes ~20.0 h | this session: {'kept_cap_time': 13, 'kept_gb_complete': 2799, 'kept_q_cap_time': 429, 'kill': 69721} | free disk 178 GB
+  [21:52 pass1] pass1: 74982 / 537230 (14.0%)  rate 12.91/s (last 10 min 13.30/s)  ETA this pass 9.7 h | all passes ~20.1 h | this session: {'kept_cap_time': 14, 'kept_gb_complete': 2864, 'kept_q_cap_time': 435, 'kill': 71133} | free disk 178 GB
+  [21:54 pass1] pass1: 76575 / 537230 (14.3%)  rate 12.92/s (last 10 min 13.10/s)  ETA this pass 9.8 h | all passes ~20.2 h | this session: {'kept_cap_time': 14, 'kept_gb_complete': 2917, 'kept_q_cap_time': 445, 'kill': 72663} | free disk 178 GB
+  [21:56 pass1] pass1: 77986 / 537230 (14.5%)  rate 12.90/s (last 10 min 12.64/s)  ETA this pass 10.1 h | all passes ~20.7 h | this session: {'kept_cap_time': 14, 'kept_gb_complete': 2969, 'kept_q_cap_time': 460, 'kill': 74007} | free disk 178 GB
+  [21:58 pass1] pass1: 79655 / 537230 (14.8%)  rate 12.92/s (last 10 min 12.82/s)  ETA this pass 9.9 h | all passes ~20.5 h | this session: {'kept_cap_time': 14, 'kept_gb_complete': 3020, 'kept_q_cap_time': 469, 'kill': 75616} | free disk 178 GB
+  [22:00 pass1] pass1: 81221 / 537230 (15.1%)  rate 12.92/s (last 10 min 12.99/s)  ETA this pass 9.7 h | all passes ~20.3 h | this session: {'kept_cap_time': 14, 'kept_gb_complete': 3075, 'kept_q_cap_time': 478, 'kill': 77118} | free disk 177 GB
+  [22:02 pass1] pass1: 82968 / 537230 (15.4%)  rate 12.95/s (last 10 min 13.32/s)  ETA this pass 9.5 h | all passes ~20.0 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3145, 'kept_q_cap_time': 484, 'kill': 78788} | free disk 177 GB
+  [22:04 pass1] pass1: 84503 / 537230 (15.7%)  rate 12.95/s (last 10 min 13.57/s)  ETA this pass 9.3 h | all passes ~19.8 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3215, 'kept_q_cap_time': 497, 'kill': 80240} | free disk 177 GB
+  [22:06 pass1] pass1: 85930 / 537230 (16.0%)  rate 12.93/s (last 10 min 13.06/s)  ETA this pass 9.6 h | all passes ~20.2 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3274, 'kept_q_cap_time': 508, 'kill': 81597} | free disk 177 GB
+  [22:08 pass1] pass1: 87481 / 537230 (16.3%)  rate 12.93/s (last 10 min 13.02/s)  ETA this pass 9.6 h | all passes ~20.2 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3354, 'kept_q_cap_time': 519, 'kill': 83057} | free disk 177 GB
+  [22:10 pass1] pass1: 89306 / 537230 (16.6%)  rate 12.97/s (last 10 min 13.18/s)  ETA this pass 9.4 h | all passes ~20.0 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3432, 'kept_q_cap_time': 526, 'kill': 84797} | free disk 177 GB
+  [22:12 pass1] pass1: 90828 / 537230 (16.9%)  rate 12.96/s (last 10 min 13.15/s)  ETA this pass 9.4 h | all passes ~20.0 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3484, 'kept_q_cap_time': 536, 'kill': 86257} | free disk 177 GB
+  [22:14 pass1] pass1: 92481 / 537230 (17.2%)  rate 12.97/s (last 10 min 13.63/s)  ETA this pass 9.1 h | all passes ~19.6 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3565, 'kept_q_cap_time': 543, 'kill': 87822} | free disk 177 GB
+  [22:16 pass1] pass1: 93988 / 537230 (17.5%)  rate 12.97/s (last 10 min 13.55/s)  ETA this pass 9.1 h | all passes ~19.7 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3620, 'kept_q_cap_time': 559, 'kill': 89258} | free disk 176 GB
+  [22:18 pass1] pass1: 95473 / 537230 (17.8%)  rate 12.96/s (last 10 min 12.84/s)  ETA this pass 9.6 h | all passes ~20.2 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3670, 'kept_q_cap_time': 571, 'kill': 90681} | free disk 176 GB
+  [22:20 pass1] pass1: 97150 / 537230 (18.1%)  rate 12.97/s (last 10 min 13.17/s)  ETA this pass 9.3 h | all passes ~19.9 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3730, 'kept_q_cap_time': 580, 'kill': 92289} | free disk 176 GB
+  [22:22 pass1] pass1: 98795 / 537230 (18.4%)  rate 12.99/s (last 10 min 13.15/s)  ETA this pass 9.3 h | all passes ~19.9 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3778, 'kept_q_cap_time': 591, 'kill': 93875} | free disk 176 GB
+  [22:24 pass1] pass1: 100367 / 537230 (18.7%)  rate 12.99/s (last 10 min 13.29/s)  ETA this pass 9.1 h | all passes ~19.8 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3833, 'kept_q_cap_time': 601, 'kill': 95382} | free disk 176 GB
+  [22:26 pass1] pass1: 101990 / 537230 (19.0%)  rate 13.00/s (last 10 min 13.57/s)  ETA this pass 8.9 h | all passes ~19.6 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3893, 'kept_q_cap_time': 612, 'kill': 96934} | free disk 176 GB
+  [22:28 pass1] pass1: 103462 / 537230 (19.3%)  rate 12.98/s (last 10 min 13.14/s)  ETA this pass 9.2 h | all passes ~19.9 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 3952, 'kept_q_cap_time': 625, 'kill': 98334} | free disk 176 GB
+  [22:30 pass1] pass1: 104912 / 537230 (19.5%)  rate 12.97/s (last 10 min 12.74/s)  ETA this pass 9.4 h | all passes ~20.1 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 4009, 'kept_q_cap_time': 633, 'kill': 99719} | free disk 175 GB
+  [22:32 pass1] pass1: 106394 / 537230 (19.8%)  rate 12.96/s (last 10 min 12.55/s)  ETA this pass 9.5 h | all passes ~20.3 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 4062, 'kept_q_cap_time': 645, 'kill': 101136} | free disk 175 GB
+  [22:34 pass1] pass1: 107995 / 537230 (20.1%)  rate 12.97/s (last 10 min 12.50/s)  ETA this pass 9.5 h | all passes ~20.3 h | this session: {'kept_cap_time': 15, 'kept_gb_complete': 4127, 'kept_q_cap_time': 654, 'kill': 102663} | free disk 175 GB
+  [22:36 pass1] pass1: 109486 / 537230 (20.4%)  rate 12.96/s (last 10 min 12.54/s)  ETA this pass 9.5 h | all passes ~20.2 h | this session: {'kept_cap_time': 16, 'kept_gb_complete': 4183, 'kept_q_cap_time': 665, 'kill': 104086} | free disk 175 GB
+  [22:38 pass1] pass1: 111159 / 537230 (20.7%)  rate 12.97/s (last 10 min 13.01/s)  ETA this pass 9.1 h | all passes ~19.8 h | this session: {'kept_cap_time': 16, 'kept_gb_complete': 4253, 'kept_q_cap_time': 673, 'kill': 105681} | free disk 175 GB
+  [22:40 pass1] pass1: 112484 / 537230 (20.9%)  rate 12.95/s (last 10 min 12.68/s)  ETA this pass 9.3 h | all passes ~20.1 h | this session: {'kept_cap_time': 16, 'kept_gb_complete': 4293, 'kept_q_cap_time': 685, 'kill': 106954} | free disk 175 GB
+  [22:42 pass1] pass1: 113989 / 537230 (21.2%)  rate 12.94/s (last 10 min 12.48/s)  ETA this pass 9.4 h | all passes ~20.2 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4351, 'kept_q_cap_time': 696, 'kill': 108389} | free disk 175 GB
+  [22:44 pass1] pass1: 115648 / 537230 (21.5%)  rate 12.95/s (last 10 min 12.83/s)  ETA this pass 9.1 h | all passes ~19.9 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4422, 'kept_q_cap_time': 706, 'kill': 109967} | free disk 175 GB
+  [22:46 pass1] pass1: 116990 / 537230 (21.8%)  rate 12.93/s (last 10 min 12.13/s)  ETA this pass 9.6 h | all passes ~20.4 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4474, 'kept_q_cap_time': 715, 'kill': 111248} | free disk 174 GB
+  [22:48 pass1] pass1: 118481 / 537230 (22.1%)  rate 12.92/s (last 10 min 12.47/s)  ETA this pass 9.3 h | all passes ~20.1 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4534, 'kept_q_cap_time': 724, 'kill': 112670} | free disk 174 GB
+  [22:50 pass1] pass1: 119997 / 537230 (22.3%)  rate 12.92/s (last 10 min 12.49/s)  ETA this pass 9.3 h | all passes ~20.1 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4588, 'kept_q_cap_time': 734, 'kill': 114122} | free disk 174 GB
+  [22:52 pass1] pass1: 121458 / 537230 (22.6%)  rate 12.91/s (last 10 min 12.07/s)  ETA this pass 9.6 h | all passes ~20.4 h | this session: {'kept_cap_time': 17, 'kept_gb_complete': 4631, 'kept_q_cap_time': 746, 'kill': 115528} | free disk 174 GB
+  [22:54 pass1] pass1: 122836 / 537230 (22.9%)  rate 12.89/s (last 10 min 12.15/s)  ETA this pass 9.5 h | all passes ~20.3 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4674, 'kept_q_cap_time': 754, 'kill': 116854} | free disk 174 GB
+  [22:56 pass1] pass1: 124313 / 537230 (23.1%)  rate 12.88/s (last 10 min 12.13/s)  ETA this pass 9.5 h | all passes ~20.3 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4735, 'kept_q_cap_time': 765, 'kill': 118259} | free disk 174 GB
+  [22:58 pass1] pass1: 125884 / 537230 (23.4%)  rate 12.88/s (last 10 min 12.25/s)  ETA this pass 9.3 h | all passes ~20.2 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4783, 'kept_q_cap_time': 775, 'kill': 119772} | free disk 174 GB
+  [23:00 pass1] pass1: 127478 / 537230 (23.7%)  rate 12.89/s (last 10 min 12.53/s)  ETA this pass 9.1 h | all passes ~19.9 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4845, 'kept_q_cap_time': 780, 'kill': 121299} | free disk 174 GB
+  [23:02 pass1] pass1: 129158 / 537230 (24.0%)  rate 12.90/s (last 10 min 13.16/s)  ETA this pass 8.6 h | all passes ~19.4 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4915, 'kept_q_cap_time': 792, 'kill': 122897} | free disk 173 GB
+  [23:04 pass1] pass1: 130826 / 537230 (24.4%)  rate 12.91/s (last 10 min 13.56/s)  ETA this pass 8.3 h | all passes ~19.1 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 4970, 'kept_q_cap_time': 802, 'kill': 124500} | free disk 173 GB
+  [23:06 pass1] pass1: 132335 / 537230 (24.6%)  rate 12.91/s (last 10 min 13.43/s)  ETA this pass 8.4 h | all passes ~19.2 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5027, 'kept_q_cap_time': 817, 'kill': 125937} | free disk 173 GB
+  [23:08 pass1] pass1: 133898 / 537230 (24.9%)  rate 12.91/s (last 10 min 13.37/s)  ETA this pass 8.4 h | all passes ~19.2 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5081, 'kept_q_cap_time': 825, 'kill': 127438} | free disk 173 GB
+  [23:10 pass1] pass1: 135410 / 537230 (25.2%)  rate 12.91/s (last 10 min 13.02/s)  ETA this pass 8.6 h | all passes ~19.5 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5132, 'kept_q_cap_time': 838, 'kill': 128886} | free disk 173 GB
+  [23:12 pass1] pass1: 136828 / 537230 (25.5%)  rate 12.89/s (last 10 min 12.49/s)  ETA this pass 8.9 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5205, 'kept_q_cap_time': 849, 'kill': 130220} | free disk 173 GB
+  [23:14 pass1] pass1: 138339 / 537230 (25.8%)  rate 12.89/s (last 10 min 12.50/s)  ETA this pass 8.9 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5265, 'kept_q_cap_time': 864, 'kill': 131656} | free disk 173 GB
+  [23:16 pass1] pass1: 139973 / 537230 (26.1%)  rate 12.90/s (last 10 min 12.64/s)  ETA this pass 8.7 h | all passes ~19.6 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5324, 'kept_q_cap_time': 870, 'kill': 133225} | free disk 173 GB
+  [23:18 pass1] pass1: 141398 / 537230 (26.3%)  rate 12.89/s (last 10 min 12.45/s)  ETA this pass 8.8 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5371, 'kept_q_cap_time': 885, 'kill': 134588} | free disk 172 GB
+  [23:20 pass1] pass1: 142833 / 537230 (26.6%)  rate 12.88/s (last 10 min 12.49/s)  ETA this pass 8.8 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5420, 'kept_q_cap_time': 900, 'kill': 135959} | free disk 172 GB
+  [23:22 pass1] pass1: 144300 / 537230 (26.9%)  rate 12.87/s (last 10 min 12.40/s)  ETA this pass 8.8 h | all passes ~19.9 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5478, 'kept_q_cap_time': 917, 'kill': 137351} | free disk 172 GB
+  [23:24 pass1] pass1: 145648 / 537230 (27.1%)  rate 12.85/s (last 10 min 11.82/s)  ETA this pass 9.2 h | all passes ~20.3 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5518, 'kept_q_cap_time': 929, 'kill': 138647} | free disk 172 GB
+  [23:26 pass1] pass1: 147179 / 537230 (27.4%)  rate 12.85/s (last 10 min 12.04/s)  ETA this pass 9.0 h | all passes ~20.1 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5567, 'kept_q_cap_time': 937, 'kill': 140121} | free disk 172 GB
+  [23:28 pass1] pass1: 148794 / 537230 (27.7%)  rate 12.86/s (last 10 min 12.41/s)  ETA this pass 8.7 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5621, 'kept_q_cap_time': 943, 'kill': 141676} | free disk 172 GB
+  [23:30 pass1] pass1: 150258 / 537230 (28.0%)  rate 12.85/s (last 10 min 12.40/s)  ETA this pass 8.7 h | all passes ~19.8 h | this session: {'kept_cap_time': 18, 'kept_gb_complete': 5678, 'kept_q_cap_time': 958, 'kill': 143068} | free disk 172 GB
+  [23:32 pass1] pass1: 151872 / 537230 (28.3%)  rate 12.86/s (last 10 min 12.96/s)  ETA this pass 8.3 h | all passes ~19.3 h | this session: {'kept_cap_time': 19, 'kept_gb_complete': 5735, 'kept_q_cap_time': 964, 'kill': 144618} | free disk 172 GB
+  [23:34 pass1] pass1: 153418 / 537230 (28.6%)  rate 12.86/s (last 10 min 12.99/s)  ETA this pass 8.2 h | all passes ~19.3 h | this session: {'kept_cap_time': 20, 'kept_gb_complete': 5786, 'kept_q_cap_time': 971, 'kill': 146105} | free disk 171 GB
+  [23:36 pass1] pass1: 154979 / 537230 (28.8%)  rate 12.86/s (last 10 min 12.87/s)  ETA this pass 8.2 h | all passes ~19.3 h | this session: {'kept_cap_time': 20, 'kept_gb_complete': 5844, 'kept_q_cap_time': 981, 'kill': 147598} | free disk 171 GB
+  [23:38 pass1] pass1: 156434 / 537230 (29.1%)  rate 12.85/s (last 10 min 12.85/s)  ETA this pass 8.2 h | all passes ~19.3 h | this session: {'kept_cap_time': 20, 'kept_gb_complete': 5886, 'kept_q_cap_time': 995, 'kill': 148997} | free disk 171 GB
+  [23:40 pass1] pass1: 157932 / 537230 (29.4%)  rate 12.85/s (last 10 min 12.60/s)  ETA this pass 8.4 h | all passes ~19.5 h | this session: {'kept_cap_time': 21, 'kept_gb_complete': 5947, 'kept_q_cap_time': 1004, 'kill': 150424} | free disk 171 GB
+  [23:42 pass1] pass1: 159380 / 537230 (29.7%)  rate 12.84/s (last 10 min 12.39/s)  ETA this pass 8.5 h | all passes ~19.6 h | this session: {'kept_cap_time': 21, 'kept_gb_complete': 6011, 'kept_q_cap_time': 1015, 'kill': 151797} | free disk 171 GB
+  [23:44 pass1] pass1: 160834 / 537230 (29.9%)  rate 12.83/s (last 10 min 12.17/s)  ETA this pass 8.6 h | all passes ~19.7 h | this session: {'kept_cap_time': 21, 'kept_gb_complete': 6073, 'kept_q_cap_time': 1026, 'kill': 153178} | free disk 171 GB
+  [23:46 pass1] pass1: 162428 / 537230 (30.2%)  rate 12.84/s (last 10 min 12.45/s)  ETA this pass 8.4 h | all passes ~19.4 h | this session: {'kept_cap_time': 21, 'kept_gb_complete': 6125, 'kept_q_cap_time': 1029, 'kill': 154717} | free disk 171 GB
+  [23:48 pass1] pass1: 163879 / 537230 (30.5%)  rate 12.83/s (last 10 min 12.37/s)  ETA this pass 8.4 h | all passes ~19.5 h | this session: {'kept_cap_time': 22, 'kept_gb_complete': 6186, 'kept_q_cap_time': 1041, 'kill': 156094} | free disk 171 GB
+  [23:50 pass1] pass1: 165731 / 537230 (30.8%)  rate 12.85/s (last 10 min 13.22/s)  ETA this pass 7.8 h | all passes ~18.9 h | this session: {'kept_cap_time': 22, 'kept_gb_complete': 6276, 'kept_q_cap_time': 1049, 'kill': 157848} | free disk 170 GB
+  [23:52 pass1] pass1: 167270 / 537230 (31.1%)  rate 12.85/s (last 10 min 13.40/s)  ETA this pass 7.7 h | all passes ~18.7 h | this session: {'kept_cap_time': 22, 'kept_gb_complete': 6334, 'kept_q_cap_time': 1055, 'kill': 159323} | free disk 170 GB
+  [23:54 pass1] pass1: 168875 / 537230 (31.4%)  rate 12.86/s (last 10 min 13.42/s)  ETA this pass 7.6 h | all passes ~18.6 h | this session: {'kept_cap_time': 22, 'kept_gb_complete': 6383, 'kept_q_cap_time': 1062, 'kill': 160872} | free disk 170 GB
+  [23:56 pass1] pass1: 170462 / 537230 (31.7%)  rate 12.86/s (last 10 min 13.70/s)  ETA this pass 7.4 h | all passes ~18.4 h | this session: {'kept_cap_time': 23, 'kept_gb_complete': 6443, 'kept_q_cap_time': 1069, 'kill': 162391} | free disk 170 GB
+  [23:58 pass1] pass1: 172063 / 537230 (32.0%)  rate 12.86/s (last 10 min 13.18/s)  ETA this pass 7.7 h | all passes ~18.7 h | this session: {'kept_cap_time': 23, 'kept_gb_complete': 6506, 'kept_q_cap_time': 1077, 'kill': 163921} | free disk 170 GB
+  [00:00 pass1] pass1: 173661 / 537230 (32.3%)  rate 12.87/s (last 10 min 13.30/s)  ETA this pass 7.6 h | all passes ~18.5 h | this session: {'kept_cap_time': 23, 'kept_gb_complete': 6565, 'kept_q_cap_time': 1082, 'kill': 165455} | free disk 170 GB
+  [00:02 pass1] pass1: 175313 / 537230 (32.6%)  rate 12.88/s (last 10 min 13.40/s)  ETA this pass 7.5 h | all passes ~18.5 h | this session: {'kept_cap_time': 23, 'kept_gb_complete': 6623, 'kept_q_cap_time': 1095, 'kill': 167036} | free disk 170 GB
+  [00:04 pass1] pass1: 176839 / 537230 (32.9%)  rate 12.87/s (last 10 min 13.28/s)  ETA this pass 7.5 h | all passes ~18.5 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6690, 'kept_q_cap_time': 1103, 'kill': 168486} | free disk 170 GB
+  [00:06 pass1] pass1: 178290 / 537230 (33.2%)  rate 12.87/s (last 10 min 12.97/s)  ETA this pass 7.7 h | all passes ~18.6 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6751, 'kept_q_cap_time': 1113, 'kill': 169866} | free disk 169 GB
+  [00:08 pass1] pass1: 179862 / 537230 (33.5%)  rate 12.87/s (last 10 min 12.91/s)  ETA this pass 7.7 h | all passes ~18.7 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6805, 'kept_q_cap_time': 1124, 'kill': 171373} | free disk 169 GB
+  [00:10 pass1] pass1: 181320 / 537230 (33.8%)  rate 12.86/s (last 10 min 12.50/s)  ETA this pass 7.9 h | all passes ~18.9 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6854, 'kept_q_cap_time': 1136, 'kill': 172770} | free disk 169 GB
+  [00:12 pass1] pass1: 182848 / 537230 (34.0%)  rate 12.86/s (last 10 min 12.51/s)  ETA this pass 7.9 h | all passes ~18.9 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6907, 'kept_q_cap_time': 1149, 'kill': 174232} | free disk 169 GB
+  [00:14 pass1] pass1: 184306 / 537230 (34.3%)  rate 12.86/s (last 10 min 12.52/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 6979, 'kept_q_cap_time': 1160, 'kill': 175607} | free disk 169 GB
+  [00:16 pass1] pass1: 185769 / 537230 (34.6%)  rate 12.85/s (last 10 min 12.29/s)  ETA this pass 7.9 h | all passes ~18.9 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7034, 'kept_q_cap_time': 1167, 'kill': 177008} | free disk 169 GB
+  [00:18 pass1] pass1: 187289 / 537230 (34.9%)  rate 12.85/s (last 10 min 12.43/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7098, 'kept_q_cap_time': 1173, 'kill': 178458} | free disk 169 GB
+  [00:20 pass1] pass1: 188822 / 537230 (35.1%)  rate 12.85/s (last 10 min 12.43/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7147, 'kept_q_cap_time': 1184, 'kill': 179931} | free disk 169 GB
+  [00:22 pass1] pass1: 190305 / 537230 (35.4%)  rate 12.84/s (last 10 min 12.49/s)  ETA this pass 7.7 h | all passes ~18.7 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7192, 'kept_q_cap_time': 1188, 'kill': 181365} | free disk 168 GB
+  [00:24 pass1] pass1: 191801 / 537230 (35.7%)  rate 12.84/s (last 10 min 12.56/s)  ETA this pass 7.6 h | all passes ~18.6 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7236, 'kept_q_cap_time': 1194, 'kill': 182811} | free disk 168 GB
+  [00:26 pass1] pass1: 193349 / 537230 (36.0%)  rate 12.84/s (last 10 min 12.62/s)  ETA this pass 7.6 h | all passes ~18.5 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7304, 'kept_q_cap_time': 1204, 'kill': 184281} | free disk 168 GB
+  [00:28 pass1] pass1: 194796 / 537230 (36.3%)  rate 12.84/s (last 10 min 12.44/s)  ETA this pass 7.6 h | all passes ~18.6 h | this session: {'kept_cap_time': 24, 'kept_gb_complete': 7374, 'kept_q_cap_time': 1213, 'kill': 185649} | free disk 168 GB
+  [00:30 pass1] pass1: 196227 / 537230 (36.5%)  rate 12.83/s (last 10 min 12.33/s)  ETA this pass 7.7 h | all passes ~18.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7435, 'kept_q_cap_time': 1226, 'kill': 187005} | free disk 168 GB
+  [00:32 pass1] pass1: 197705 / 537230 (36.8%)  rate 12.82/s (last 10 min 12.29/s)  ETA this pass 7.7 h | all passes ~18.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7487, 'kept_q_cap_time': 1237, 'kill': 188420} | free disk 168 GB
+  [00:34 pass1] pass1: 199233 / 537230 (37.1%)  rate 12.82/s (last 10 min 12.25/s)  ETA this pass 7.7 h | all passes ~18.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7543, 'kept_q_cap_time': 1247, 'kill': 189882} | free disk 168 GB
+  [00:36 pass1] pass1: 200720 / 537230 (37.4%)  rate 12.82/s (last 10 min 12.33/s)  ETA this pass 7.6 h | all passes ~18.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7600, 'kept_q_cap_time': 1257, 'kill': 191302} | free disk 167 GB
+  [00:38 pass1] pass1: 201969 / 537230 (37.6%)  rate 12.80/s (last 10 min 11.96/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7639, 'kept_q_cap_time': 1267, 'kill': 192502} | free disk 167 GB
+  [00:40 pass1] pass1: 203424 / 537230 (37.9%)  rate 12.80/s (last 10 min 11.90/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7709, 'kept_q_cap_time': 1284, 'kill': 193870} | free disk 167 GB
+  [00:42 pass1] pass1: 204915 / 537230 (38.1%)  rate 12.79/s (last 10 min 11.82/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7764, 'kept_q_cap_time': 1292, 'kill': 195298} | free disk 167 GB
+  [00:44 pass1] pass1: 206396 / 537230 (38.4%)  rate 12.79/s (last 10 min 11.81/s)  ETA this pass 7.8 h | all passes ~18.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7810, 'kept_q_cap_time': 1302, 'kill': 196723} | free disk 167 GB
+  [00:46 pass1] pass1: 207864 / 537230 (38.7%)  rate 12.79/s (last 10 min 12.26/s)  ETA this pass 7.5 h | all passes ~18.5 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7853, 'kept_q_cap_time': 1315, 'kill': 198135} | free disk 167 GB
+  [00:48 pass1] pass1: 209463 / 537230 (39.0%)  rate 12.79/s (last 10 min 12.57/s)  ETA this pass 7.2 h | all passes ~18.3 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7904, 'kept_q_cap_time': 1324, 'kill': 199674} | free disk 167 GB
+  [00:50 pass1] pass1: 211071 / 537230 (39.3%)  rate 12.79/s (last 10 min 12.82/s)  ETA this pass 7.1 h | all passes ~18.1 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7939, 'kept_q_cap_time': 1337, 'kill': 201234} | free disk 167 GB
+  [00:52 pass1] pass1: 212765 / 537230 (39.6%)  rate 12.80/s (last 10 min 13.26/s)  ETA this pass 6.8 h | all passes ~17.9 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 7997, 'kept_q_cap_time': 1351, 'kill': 202856} | free disk 166 GB
+  [00:54 pass1] pass1: 214281 / 537230 (39.9%)  rate 12.80/s (last 10 min 13.37/s)  ETA this pass 6.7 h | all passes ~17.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8064, 'kept_q_cap_time': 1361, 'kill': 204295} | free disk 166 GB
+  [00:56 pass1] pass1: 215831 / 537230 (40.2%)  rate 12.80/s (last 10 min 13.26/s)  ETA this pass 6.7 h | all passes ~17.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8121, 'kept_q_cap_time': 1371, 'kill': 205778} | free disk 166 GB
+  [00:58 pass1] pass1: 217355 / 537230 (40.5%)  rate 12.80/s (last 10 min 13.08/s)  ETA this pass 6.8 h | all passes ~17.9 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8187, 'kept_q_cap_time': 1380, 'kill': 207227} | free disk 166 GB
+  [01:00 pass1] pass1: 218920 / 537230 (40.7%)  rate 12.80/s (last 10 min 12.81/s)  ETA this pass 6.9 h | all passes ~18.0 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8251, 'kept_q_cap_time': 1390, 'kill': 208718} | free disk 166 GB
+  [01:02 pass1] pass1: 220506 / 537230 (41.0%)  rate 12.81/s (last 10 min 12.95/s)  ETA this pass 6.8 h | all passes ~17.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8311, 'kept_q_cap_time': 1396, 'kill': 210238} | free disk 166 GB
+  [01:04 pass1] pass1: 221958 / 537230 (41.3%)  rate 12.80/s (last 10 min 12.75/s)  ETA this pass 6.9 h | all passes ~17.9 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8370, 'kept_q_cap_time': 1407, 'kill': 211620} | free disk 166 GB
+  [01:06 pass1] pass1: 223580 / 537230 (41.6%)  rate 12.81/s (last 10 min 12.96/s)  ETA this pass 6.7 h | all passes ~17.8 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8419, 'kept_q_cap_time': 1415, 'kill': 213185} | free disk 166 GB
+  [01:08 pass1] pass1: 225410 / 537230 (42.0%)  rate 12.82/s (last 10 min 13.51/s)  ETA this pass 6.4 h | all passes ~17.4 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8478, 'kept_q_cap_time': 1420, 'kill': 214951} | free disk 165 GB
+  [01:10 pass1] pass1: 226836 / 537230 (42.2%)  rate 12.82/s (last 10 min 13.18/s)  ETA this pass 6.5 h | all passes ~17.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8530, 'kept_q_cap_time': 1430, 'kill': 216315} | free disk 165 GB
+  [01:12 pass1] pass1: 228334 / 537230 (42.5%)  rate 12.81/s (last 10 min 13.27/s)  ETA this pass 6.5 h | all passes ~17.5 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8584, 'kept_q_cap_time': 1440, 'kill': 217749} | free disk 165 GB
+  [01:14 pass1] pass1: 229832 / 537230 (42.8%)  rate 12.81/s (last 10 min 13.01/s)  ETA this pass 6.6 h | all passes ~17.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8632, 'kept_q_cap_time': 1452, 'kill': 219187} | free disk 165 GB
+  [01:16 pass1] pass1: 231349 / 537230 (43.1%)  rate 12.81/s (last 10 min 12.36/s)  ETA this pass 6.9 h | all passes ~17.9 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8687, 'kept_q_cap_time': 1462, 'kill': 220639} | free disk 165 GB
+  [01:18 pass1] pass1: 232948 / 537230 (43.4%)  rate 12.81/s (last 10 min 12.72/s)  ETA this pass 6.6 h | all passes ~17.7 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8744, 'kept_q_cap_time': 1472, 'kill': 222171} | free disk 165 GB
+  [01:20 pass1] pass1: 234491 / 537230 (43.6%)  rate 12.81/s (last 10 min 12.82/s)  ETA this pass 6.6 h | all passes ~17.6 h | this session: {'kept_cap_time': 25, 'kept_gb_complete': 8780, 'kept_q_cap_time': 1481, 'kill': 223669} | free disk 165 GB
+  [01:22 pass1] pass1: 235988 / 537230 (43.9%)  rate 12.81/s (last 10 min 12.82/s)  ETA this pass 6.5 h | all passes ~17.6 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 8841, 'kept_q_cap_time': 1493, 'kill': 225091} | free disk 165 GB
+  [01:24 pass1] pass1: 237409 / 537230 (44.2%)  rate 12.81/s (last 10 min 12.62/s)  ETA this pass 6.6 h | all passes ~17.7 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 8880, 'kept_q_cap_time': 1503, 'kill': 226463} | free disk 164 GB
+  [01:26 pass1] pass1: 238975 / 537230 (44.5%)  rate 12.81/s (last 10 min 12.55/s)  ETA this pass 6.6 h | all passes ~17.7 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 8931, 'kept_q_cap_time': 1514, 'kill': 227967} | free disk 164 GB
+  [01:28 pass1] pass1: 240757 / 537230 (44.8%)  rate 12.82/s (last 10 min 13.05/s)  ETA this pass 6.3 h | all passes ~17.3 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 8988, 'kept_q_cap_time': 1521, 'kill': 229685} | free disk 164 GB
+  [01:30 pass1] pass1: 242278 / 537230 (45.1%)  rate 12.82/s (last 10 min 13.10/s)  ETA this pass 6.3 h | all passes ~17.3 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 9049, 'kept_q_cap_time': 1529, 'kill': 231137} | free disk 164 GB
+  [01:32 pass1] pass1: 243814 / 537230 (45.4%)  rate 12.82/s (last 10 min 13.34/s)  ETA this pass 6.1 h | all passes ~17.1 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 9098, 'kept_q_cap_time': 1540, 'kill': 232613} | free disk 164 GB
+  [01:34 pass1] pass1: 245213 / 537230 (45.6%)  rate 12.81/s (last 10 min 12.99/s)  ETA this pass 6.2 h | all passes ~17.3 h | this session: {'kept_cap_time': 27, 'kept_gb_complete': 9150, 'kept_q_cap_time': 1550, 'kill': 233950} | free disk 164 GB
+  [01:36 pass1] pass1: 246726 / 537230 (45.9%)  rate 12.81/s (last 10 min 12.43/s)  ETA this pass 6.5 h | all passes ~17.6 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9198, 'kept_q_cap_time': 1563, 'kill': 235401} | free disk 164 GB
+  [01:38 pass1] pass1: 248238 / 537230 (46.2%)  rate 12.81/s (last 10 min 12.41/s)  ETA this pass 6.5 h | all passes ~17.5 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9256, 'kept_q_cap_time': 1575, 'kill': 236843} | free disk 164 GB
+  [01:40 pass1] pass1: 249736 / 537230 (46.5%)  rate 12.81/s (last 10 min 12.34/s)  ETA this pass 6.5 h | all passes ~17.6 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9312, 'kept_q_cap_time': 1586, 'kill': 238274} | free disk 163 GB
+  [01:42 pass1] pass1: 251379 / 537230 (46.8%)  rate 12.81/s (last 10 min 12.84/s)  ETA this pass 6.2 h | all passes ~17.2 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9369, 'kept_q_cap_time': 1593, 'kill': 239853} | free disk 163 GB
+  [01:44 pass1] pass1: 252812 / 537230 (47.1%)  rate 12.81/s (last 10 min 12.67/s)  ETA this pass 6.2 h | all passes ~17.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9418, 'kept_q_cap_time': 1607, 'kill': 241223} | free disk 163 GB
+  [01:46 pass1] pass1: 254462 / 537230 (47.4%)  rate 12.81/s (last 10 min 12.96/s)  ETA this pass 6.1 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9470, 'kept_q_cap_time': 1616, 'kill': 242812} | free disk 163 GB
+  [01:48 pass1] pass1: 255909 / 537230 (47.6%)  rate 12.81/s (last 10 min 12.85/s)  ETA this pass 6.1 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9520, 'kept_q_cap_time': 1622, 'kill': 244203} | free disk 163 GB
+  [01:50 pass1] pass1: 257577 / 537230 (47.9%)  rate 12.81/s (last 10 min 12.91/s)  ETA this pass 6.0 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9568, 'kept_q_cap_time': 1630, 'kill': 245815} | free disk 163 GB
+  [01:52 pass1] pass1: 258943 / 537230 (48.2%)  rate 12.81/s (last 10 min 12.77/s)  ETA this pass 6.1 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9607, 'kept_q_cap_time': 1645, 'kill': 247127} | free disk 162 GB
+  [01:54 pass1] pass1: 260425 / 537230 (48.5%)  rate 12.80/s (last 10 min 12.42/s)  ETA this pass 6.2 h | all passes ~17.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9663, 'kept_q_cap_time': 1654, 'kill': 248544} | free disk 162 GB
+  [01:56 pass1] pass1: 261799 / 537230 (48.7%)  rate 12.80/s (last 10 min 12.27/s)  ETA this pass 6.2 h | all passes ~17.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9714, 'kept_q_cap_time': 1670, 'kill': 249851} | free disk 162 GB
+  [01:58 pass1] pass1: 263301 / 537230 (49.0%)  rate 12.79/s (last 10 min 11.92/s)  ETA this pass 6.4 h | all passes ~17.5 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9763, 'kept_q_cap_time': 1681, 'kill': 251293} | free disk 162 GB
+  [02:00 pass1] pass1: 264864 / 537230 (49.3%)  rate 12.79/s (last 10 min 12.33/s)  ETA this pass 6.1 h | all passes ~17.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9815, 'kept_q_cap_time': 1693, 'kill': 252792} | free disk 162 GB
+  [02:02 pass1] pass1: 266376 / 537230 (49.6%)  rate 12.79/s (last 10 min 12.39/s)  ETA this pass 6.1 h | all passes ~17.2 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9866, 'kept_q_cap_time': 1701, 'kill': 254245} | free disk 162 GB
+  [02:04 pass1] pass1: 267798 / 537230 (49.8%)  rate 12.79/s (last 10 min 12.49/s)  ETA this pass 6.0 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9909, 'kept_q_cap_time': 1713, 'kill': 255612} | free disk 162 GB
+  [02:06 pass1] pass1: 269272 / 537230 (50.1%)  rate 12.79/s (last 10 min 12.43/s)  ETA this pass 6.0 h | all passes ~17.1 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 9969, 'kept_q_cap_time': 1725, 'kill': 257014} | free disk 162 GB
+  [02:08 pass1] pass1: 270732 / 537230 (50.4%)  rate 12.78/s (last 10 min 12.22/s)  ETA this pass 6.1 h | all passes ~17.2 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10029, 'kept_q_cap_time': 1736, 'kill': 258403} | free disk 161 GB
+  [02:10 pass1] pass1: 271985 / 537230 (50.6%)  rate 12.77/s (last 10 min 11.68/s)  ETA this pass 6.3 h | all passes ~17.5 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10081, 'kept_q_cap_time': 1749, 'kill': 259591} | free disk 161 GB
+  [02:12 pass1] pass1: 273466 / 537230 (50.9%)  rate 12.77/s (last 10 min 11.80/s)  ETA this pass 6.2 h | all passes ~17.4 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10132, 'kept_q_cap_time': 1762, 'kill': 261008} | free disk 161 GB
+  [02:14 pass1] pass1: 275224 / 537230 (51.2%)  rate 12.78/s (last 10 min 12.39/s)  ETA this pass 5.9 h | all passes ~17.0 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10197, 'kept_q_cap_time': 1771, 'kill': 262692} | free disk 161 GB
+  [02:16 pass1] pass1: 276853 / 537230 (51.5%)  rate 12.78/s (last 10 min 12.74/s)  ETA this pass 5.7 h | all passes ~16.8 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10252, 'kept_q_cap_time': 1777, 'kill': 264260} | free disk 161 GB
+  [02:18 pass1] pass1: 278609 / 537230 (51.9%)  rate 12.79/s (last 10 min 13.79/s)  ETA this pass 5.2 h | all passes ~16.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10304, 'kept_q_cap_time': 1785, 'kill': 265956} | free disk 161 GB
+  [02:20 pass1] pass1: 280264 / 537230 (52.2%)  rate 12.80/s (last 10 min 14.16/s)  ETA this pass 5.0 h | all passes ~16.2 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10366, 'kept_q_cap_time': 1797, 'kill': 267537} | free disk 161 GB
+  [02:22 pass1] pass1: 281863 / 537230 (52.5%)  rate 12.80/s (last 10 min 13.82/s)  ETA this pass 5.1 h | all passes ~16.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10425, 'kept_q_cap_time': 1808, 'kill': 269066} | free disk 161 GB
+  [02:24 pass1] pass1: 283441 / 537230 (52.8%)  rate 12.80/s (last 10 min 13.71/s)  ETA this pass 5.1 h | all passes ~16.3 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10485, 'kept_q_cap_time': 1821, 'kill': 270571} | free disk 160 GB
+  [02:26 pass1] pass1: 284932 / 537230 (53.0%)  rate 12.80/s (last 10 min 13.15/s)  ETA this pass 5.3 h | all passes ~16.5 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10537, 'kept_q_cap_time': 1836, 'kill': 271995} | free disk 160 GB
+  [02:28 pass1] pass1: 286451 / 537230 (53.3%)  rate 12.80/s (last 10 min 12.87/s)  ETA this pass 5.4 h | all passes ~16.6 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10589, 'kept_q_cap_time': 1844, 'kill': 273454} | free disk 160 GB
+  [02:30 pass1] pass1: 287929 / 537230 (53.6%)  rate 12.80/s (last 10 min 12.62/s)  ETA this pass 5.5 h | all passes ~16.7 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10631, 'kept_q_cap_time': 1857, 'kill': 274877} | free disk 160 GB
+  [02:32 pass1] pass1: 289373 / 537230 (53.9%)  rate 12.79/s (last 10 min 12.35/s)  ETA this pass 5.6 h | all passes ~16.8 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10680, 'kept_q_cap_time': 1868, 'kill': 276261} | free disk 160 GB
+  [02:34 pass1] pass1: 290855 / 537230 (54.1%)  rate 12.79/s (last 10 min 12.33/s)  ETA this pass 5.6 h | all passes ~16.8 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10723, 'kept_q_cap_time': 1886, 'kill': 277682} | free disk 160 GB
+  [02:36 pass1] pass1: 292469 / 537230 (54.4%)  rate 12.79/s (last 10 min 12.53/s)  ETA this pass 5.4 h | all passes ~16.6 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10785, 'kept_q_cap_time': 1896, 'kill': 279224} | free disk 160 GB
+  [02:38 pass1] pass1: 293851 / 537230 (54.7%)  rate 12.79/s (last 10 min 12.33/s)  ETA this pass 5.5 h | all passes ~16.7 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10828, 'kept_q_cap_time': 1910, 'kill': 280549} | free disk 160 GB
+  [02:40 pass1] pass1: 295306 / 537230 (55.0%)  rate 12.78/s (last 10 min 12.36/s)  ETA this pass 5.4 h | all passes ~16.7 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10874, 'kept_q_cap_time': 1925, 'kill': 281943} | free disk 159 GB
+  [02:42 pass1] pass1: 296799 / 537230 (55.2%)  rate 12.78/s (last 10 min 12.38/s)  ETA this pass 5.4 h | all passes ~16.7 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10913, 'kept_q_cap_time': 1938, 'kill': 283384} | free disk 159 GB
+  [02:44 pass1] pass1: 298217 / 537230 (55.5%)  rate 12.78/s (last 10 min 11.97/s)  ETA this pass 5.5 h | all passes ~16.8 h | this session: {'kept_cap_time': 28, 'kept_gb_complete': 10959, 'kept_q_cap_time': 1949, 'kill': 284745} | free disk 159 GB
+  [02:46 pass1] pass1: 299489 / 537230 (55.7%)  rate 12.76/s (last 10 min 11.74/s)  ETA this pass 5.6 h | all passes ~16.9 h | this session: {'kept_cap_time': 29, 'kept_gb_complete': 10998, 'kept_q_cap_time': 1958, 'kill': 285968} | free disk 159 GB
+  [02:48 pass1] pass1: 300865 / 537230 (56.0%)  rate 12.76/s (last 10 min 11.56/s)  ETA this pass 5.7 h | all passes ~17.0 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11040, 'kept_q_cap_time': 1973, 'kill': 287286} | free disk 159 GB
+  [02:50 pass1] pass1: 302342 / 537230 (56.3%)  rate 12.76/s (last 10 min 11.53/s)  ETA this pass 5.7 h | all passes ~17.0 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11089, 'kept_q_cap_time': 1980, 'kill': 288707} | free disk 159 GB
+  [02:52 pass1] pass1: 303766 / 537230 (56.5%)  rate 12.75/s (last 10 min 11.55/s)  ETA this pass 5.6 h | all passes ~16.9 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11128, 'kept_q_cap_time': 1991, 'kill': 290081} | free disk 159 GB
+  [02:54 pass1] pass1: 305163 / 537230 (56.8%)  rate 12.75/s (last 10 min 11.81/s)  ETA this pass 5.5 h | all passes ~16.8 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11195, 'kept_q_cap_time': 2004, 'kill': 291398} | free disk 159 GB
+  [02:56 pass1] pass1: 306459 / 537230 (57.0%)  rate 12.74/s (last 10 min 11.64/s)  ETA this pass 5.5 h | all passes ~16.9 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11236, 'kept_q_cap_time': 2016, 'kill': 292641} | free disk 158 GB
+  [02:58 pass1] pass1: 307960 / 537230 (57.3%)  rate 12.73/s (last 10 min 11.69/s)  ETA this pass 5.4 h | all passes ~16.8 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11276, 'kept_q_cap_time': 2032, 'kill': 294086} | free disk 158 GB
+  [03:00 pass1] pass1: 309309 / 537230 (57.6%)  rate 12.73/s (last 10 min 11.53/s)  ETA this pass 5.5 h | all passes ~16.8 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11326, 'kept_q_cap_time': 2038, 'kill': 295379} | free disk 158 GB
+  [03:02 pass1] pass1: 310746 / 537230 (57.8%)  rate 12.72/s (last 10 min 11.62/s)  ETA this pass 5.4 h | all passes ~16.8 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11381, 'kept_q_cap_time': 2046, 'kill': 296753} | free disk 158 GB
+  [03:04 pass1] pass1: 312351 / 537230 (58.1%)  rate 12.73/s (last 10 min 12.27/s)  ETA this pass 5.1 h | all passes ~16.4 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11435, 'kept_q_cap_time': 2050, 'kill': 298300} | free disk 158 GB
+  [03:06 pass1] pass1: 313874 / 537230 (58.4%)  rate 12.73/s (last 10 min 12.31/s)  ETA this pass 5.0 h | all passes ~16.4 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11496, 'kept_q_cap_time': 2060, 'kill': 299752} | free disk 158 GB
+  [03:08 pass1] pass1: 315479 / 537230 (58.7%)  rate 12.73/s (last 10 min 12.84/s)  ETA this pass 4.8 h | all passes ~16.1 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11565, 'kept_q_cap_time': 2067, 'kill': 301281} | free disk 158 GB
+  [03:10 pass1] pass1: 317200 / 537230 (59.0%)  rate 12.74/s (last 10 min 13.43/s)  ETA this pass 4.5 h | all passes ~15.8 h | this session: {'kept_cap_time': 30, 'kept_gb_complete': 11648, 'kept_q_cap_time': 2076, 'kill': 302910} | free disk 158 GB
+  [03:12 pass1] pass1: 318491 / 537230 (59.3%)  rate 12.73/s (last 10 min 12.78/s)  ETA this pass 4.8 h | all passes ~16.1 h | this session: {'kept_cap_time': 32, 'kept_gb_complete': 11706, 'kept_q_cap_time': 2087, 'kill': 304130} | free disk 157 GB
+  [03:14 pass1] pass1: 319850 / 537230 (59.5%)  rate 12.72/s (last 10 min 12.44/s)  ETA this pass 4.9 h | all passes ~16.2 h | this session: {'kept_cap_time': 33, 'kept_gb_complete': 11760, 'kept_q_cap_time': 2100, 'kill': 305421} | free disk 157 GB
+  [03:16 pass1] pass1: 321358 / 537230 (59.8%)  rate 12.72/s (last 10 min 12.24/s)  ETA this pass 4.9 h | all passes ~16.2 h | this session: {'kept_cap_time': 33, 'kept_gb_complete': 11806, 'kept_q_cap_time': 2111, 'kill': 306872} | free disk 157 GB
+  [03:18 pass1] pass1: 322819 / 537230 (60.1%)  rate 12.72/s (last 10 min 11.69/s)  ETA this pass 5.1 h | all passes ~16.4 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 11863, 'kept_q_cap_time': 2124, 'kill': 308262} | free disk 157 GB
+  [03:20 pass1] pass1: 324182 / 537230 (60.3%)  rate 12.71/s (last 10 min 11.84/s)  ETA this pass 5.0 h | all passes ~16.4 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 11904, 'kept_q_cap_time': 2136, 'kill': 309572} | free disk 157 GB
+  [03:22 pass1] pass1: 325686 / 537230 (60.6%)  rate 12.71/s (last 10 min 12.15/s)  ETA this pass 4.8 h | all passes ~16.2 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 11960, 'kept_q_cap_time': 2148, 'kill': 311008} | free disk 157 GB
+  [03:24 pass1] pass1: 327152 / 537230 (60.9%)  rate 12.71/s (last 10 min 12.06/s)  ETA this pass 4.8 h | all passes ~16.2 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12020, 'kept_q_cap_time': 2159, 'kill': 312403} | free disk 157 GB
+  [03:26 pass1] pass1: 328769 / 537230 (61.2%)  rate 12.71/s (last 10 min 12.38/s)  ETA this pass 4.7 h | all passes ~16.1 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12074, 'kept_q_cap_time': 2172, 'kill': 313953} | free disk 157 GB
+  [03:28 pass1] pass1: 330410 / 537230 (61.5%)  rate 12.72/s (last 10 min 12.97/s)  ETA this pass 4.4 h | all passes ~15.8 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12138, 'kept_q_cap_time': 2182, 'kill': 315520} | free disk 156 GB
+  [03:30 pass1] pass1: 331902 / 537230 (61.8%)  rate 12.71/s (last 10 min 12.92/s)  ETA this pass 4.4 h | all passes ~15.8 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12198, 'kept_q_cap_time': 2192, 'kill': 316942} | free disk 156 GB
+  [03:32 pass1] pass1: 333343 / 537230 (62.0%)  rate 12.71/s (last 10 min 12.87/s)  ETA this pass 4.4 h | all passes ~15.8 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12254, 'kept_q_cap_time': 2199, 'kill': 318320} | free disk 156 GB
+  [03:34 pass1] pass1: 334926 / 537230 (62.3%)  rate 12.71/s (last 10 min 12.80/s)  ETA this pass 4.4 h | all passes ~15.8 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12324, 'kept_q_cap_time': 2207, 'kill': 319825} | free disk 156 GB
+  [03:36 pass1] pass1: 336401 / 537230 (62.6%)  rate 12.71/s (last 10 min 12.46/s)  ETA this pass 4.5 h | all passes ~15.9 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12381, 'kept_q_cap_time': 2219, 'kill': 321231} | free disk 156 GB
+  [03:38 pass1] pass1: 337961 / 537230 (62.9%)  rate 12.71/s (last 10 min 12.61/s)  ETA this pass 4.4 h | all passes ~15.8 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12429, 'kept_q_cap_time': 2228, 'kill': 322734} | free disk 156 GB
+  [03:40 pass1] pass1: 339473 / 537230 (63.2%)  rate 12.71/s (last 10 min 12.76/s)  ETA this pass 4.3 h | all passes ~15.7 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12486, 'kept_q_cap_time': 2234, 'kill': 324183} | free disk 156 GB
+  [03:42 pass1] pass1: 340956 / 537230 (63.5%)  rate 12.71/s (last 10 min 12.55/s)  ETA this pass 4.3 h | all passes ~15.7 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12540, 'kept_q_cap_time': 2244, 'kill': 325602} | free disk 156 GB
+  [03:44 pass1] pass1: 342435 / 537230 (63.7%)  rate 12.71/s (last 10 min 12.55/s)  ETA this pass 4.3 h | all passes ~15.7 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12594, 'kept_q_cap_time': 2258, 'kill': 327013} | free disk 155 GB
+  [03:46 pass1] pass1: 344196 / 537230 (64.1%)  rate 12.72/s (last 10 min 12.97/s)  ETA this pass 4.1 h | all passes ~15.5 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12657, 'kept_q_cap_time': 2267, 'kill': 328702} | free disk 155 GB
+  [03:48 pass1] pass1: 345719 / 537230 (64.4%)  rate 12.72/s (last 10 min 13.00/s)  ETA this pass 4.1 h | all passes ~15.4 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12704, 'kept_q_cap_time': 2271, 'kill': 330174} | free disk 155 GB
+  [03:50 pass1] pass1: 347141 / 537230 (64.6%)  rate 12.71/s (last 10 min 12.87/s)  ETA this pass 4.1 h | all passes ~15.4 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12753, 'kept_q_cap_time': 2277, 'kill': 331541} | free disk 155 GB
+  [03:52 pass1] pass1: 348680 / 537230 (64.9%)  rate 12.71/s (last 10 min 13.00/s)  ETA this pass 4.0 h | all passes ~15.4 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12798, 'kept_q_cap_time': 2288, 'kill': 333024} | free disk 155 GB
+  [03:54 pass1] pass1: 350162 / 537230 (65.2%)  rate 12.71/s (last 10 min 12.42/s)  ETA this pass 4.2 h | all passes ~15.5 h | this session: {'kept_cap_time': 34, 'kept_gb_complete': 12844, 'kept_q_cap_time': 2304, 'kill': 334444} | free disk 155 GB
+  [03:56 pass1] pass1: 351634 / 537230 (65.5%)  rate 12.71/s (last 10 min 12.31/s)  ETA this pass 4.2 h | all passes ~15.5 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 12898, 'kept_q_cap_time': 2313, 'kill': 335852} | free disk 155 GB
+  [03:58 pass1] pass1: 352989 / 537230 (65.7%)  rate 12.70/s (last 10 min 12.17/s)  ETA this pass 4.2 h | all passes ~15.6 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 12939, 'kept_q_cap_time': 2327, 'kill': 337152} | free disk 155 GB
+  [04:00 pass1] pass1: 354485 / 537230 (66.0%)  rate 12.70/s (last 10 min 12.09/s)  ETA this pass 4.2 h | all passes ~15.6 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13003, 'kept_q_cap_time': 2335, 'kill': 338576} | free disk 154 GB
+  [04:02 pass1] pass1: 355992 / 537230 (66.3%)  rate 12.70/s (last 10 min 12.14/s)  ETA this pass 4.1 h | all passes ~15.5 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13069, 'kept_q_cap_time': 2345, 'kill': 340007} | free disk 154 GB
+  [04:04 pass1] pass1: 357788 / 537230 (66.6%)  rate 12.71/s (last 10 min 12.80/s)  ETA this pass 3.9 h | all passes ~15.2 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13141, 'kept_q_cap_time': 2351, 'kill': 341725} | free disk 154 GB
+  [04:06 pass1] pass1: 358997 / 537230 (66.8%)  rate 12.70/s (last 10 min 12.50/s)  ETA this pass 4.0 h | all passes ~15.3 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13180, 'kept_q_cap_time': 2367, 'kill': 342879} | free disk 154 GB
+  [04:08 pass1] pass1: 360556 / 537230 (67.1%)  rate 12.70/s (last 10 min 12.63/s)  ETA this pass 3.9 h | all passes ~15.3 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13239, 'kept_q_cap_time': 2384, 'kill': 344362} | free disk 154 GB
+  [04:10 pass1] pass1: 361978 / 537230 (67.4%)  rate 12.70/s (last 10 min 12.45/s)  ETA this pass 3.9 h | all passes ~15.3 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13283, 'kept_q_cap_time': 2394, 'kill': 345730} | free disk 154 GB
+  [04:12 pass1] pass1: 363612 / 537230 (67.7%)  rate 12.70/s (last 10 min 12.12/s)  ETA this pass 4.0 h | all passes ~15.4 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13335, 'kept_q_cap_time': 2406, 'kill': 347300} | free disk 154 GB
+  [04:14 pass1] pass1: 365104 / 537230 (68.0%)  rate 12.70/s (last 10 min 12.71/s)  ETA this pass 3.8 h | all passes ~15.1 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13385, 'kept_q_cap_time': 2412, 'kill': 348736} | free disk 154 GB
+  [04:16 pass1] pass1: 366556 / 537230 (68.2%)  rate 12.70/s (last 10 min 12.49/s)  ETA this pass 3.8 h | all passes ~15.2 h | this session: {'kept_cap_time': 35, 'kept_gb_complete': 13428, 'kept_q_cap_time': 2422, 'kill': 350135} | free disk 153 GB
+  [04:18 pass1] pass1: 368014 / 537230 (68.5%)  rate 12.69/s (last 10 min 12.57/s)  ETA this pass 3.7 h | all passes ~15.1 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13478, 'kept_q_cap_time': 2430, 'kill': 351534} | free disk 153 GB
+  [04:20 pass1] pass1: 369663 / 537230 (68.8%)  rate 12.70/s (last 10 min 12.60/s)  ETA this pass 3.7 h | all passes ~15.1 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13536, 'kept_q_cap_time': 2439, 'kill': 353116} | free disk 153 GB
+  [04:22 pass1] pass1: 371214 / 537230 (69.1%)  rate 12.70/s (last 10 min 12.73/s)  ETA this pass 3.6 h | all passes ~15.0 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13585, 'kept_q_cap_time': 2453, 'kill': 354604} | free disk 153 GB
+  [04:24 pass1] pass1: 372927 / 537230 (69.4%)  rate 12.71/s (last 10 min 13.27/s)  ETA this pass 3.4 h | all passes ~14.8 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13652, 'kept_q_cap_time': 2461, 'kill': 356242} | free disk 153 GB
+  [04:26 pass1] pass1: 374429 / 537230 (69.7%)  rate 12.71/s (last 10 min 13.36/s)  ETA this pass 3.4 h | all passes ~14.8 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13705, 'kept_q_cap_time': 2473, 'kill': 357679} | free disk 153 GB
+  [04:28 pass1] pass1: 375919 / 537230 (70.0%)  rate 12.70/s (last 10 min 13.03/s)  ETA this pass 3.4 h | all passes ~14.8 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13754, 'kept_q_cap_time': 2487, 'kill': 359106} | free disk 153 GB
+  [04:30 pass1] pass1: 377337 / 537230 (70.2%)  rate 12.70/s (last 10 min 12.75/s)  ETA this pass 3.5 h | all passes ~14.9 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13799, 'kept_q_cap_time': 2497, 'kill': 360469} | free disk 153 GB
+  [04:32 pass1] pass1: 378894 / 537230 (70.5%)  rate 12.70/s (last 10 min 12.43/s)  ETA this pass 3.5 h | all passes ~14.9 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13833, 'kept_q_cap_time': 2505, 'kill': 361984} | free disk 152 GB
+  [04:34 pass1] pass1: 380397 / 537230 (70.8%)  rate 12.70/s (last 10 min 12.43/s)  ETA this pass 3.5 h | all passes ~14.9 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13872, 'kept_q_cap_time': 2518, 'kill': 363435} | free disk 152 GB
+  [04:36 pass1] pass1: 382002 / 537230 (71.1%)  rate 12.70/s (last 10 min 12.67/s)  ETA this pass 3.4 h | all passes ~14.8 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13928, 'kept_q_cap_time': 2526, 'kill': 364976} | free disk 152 GB
+  [04:38 pass1] pass1: 383460 / 537230 (71.4%)  rate 12.70/s (last 10 min 12.75/s)  ETA this pass 3.3 h | all passes ~14.7 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 13977, 'kept_q_cap_time': 2530, 'kill': 366381} | free disk 152 GB
+  [04:40 pass1] pass1: 384966 / 537230 (71.7%)  rate 12.70/s (last 10 min 12.64/s)  ETA this pass 3.3 h | all passes ~14.7 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14031, 'kept_q_cap_time': 2540, 'kill': 367823} | free disk 152 GB
+  [04:42 pass1] pass1: 386410 / 537230 (71.9%)  rate 12.70/s (last 10 min 12.52/s)  ETA this pass 3.3 h | all passes ~14.7 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14087, 'kept_q_cap_time': 2551, 'kill': 369200} | free disk 152 GB
+  [04:44 pass1] pass1: 387892 / 537230 (72.2%)  rate 12.70/s (last 10 min 12.26/s)  ETA this pass 3.4 h | all passes ~14.7 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14151, 'kept_q_cap_time': 2557, 'kill': 370612} | free disk 152 GB
+  [04:46 pass1] pass1: 389360 / 537230 (72.5%)  rate 12.70/s (last 10 min 12.28/s)  ETA this pass 3.3 h | all passes ~14.7 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14197, 'kept_q_cap_time': 2563, 'kill': 372028} | free disk 151 GB
+  [04:48 pass1] pass1: 390975 / 537230 (72.8%)  rate 12.70/s (last 10 min 12.51/s)  ETA this pass 3.2 h | all passes ~14.6 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14262, 'kept_q_cap_time': 2578, 'kill': 373563} | free disk 151 GB
+  [04:50 pass1] pass1: 392409 / 537230 (73.0%)  rate 12.70/s (last 10 min 12.49/s)  ETA this pass 3.2 h | all passes ~14.6 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14312, 'kept_q_cap_time': 2587, 'kill': 374938} | free disk 151 GB
+  [04:52 pass1] pass1: 394123 / 537230 (73.4%)  rate 12.70/s (last 10 min 12.97/s)  ETA this pass 3.1 h | all passes ~14.4 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14375, 'kept_q_cap_time': 2593, 'kill': 376583} | free disk 151 GB
+  [04:54 pass1] pass1: 395766 / 537230 (73.7%)  rate 12.71/s (last 10 min 13.33/s)  ETA this pass 2.9 h | all passes ~14.3 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14429, 'kept_q_cap_time': 2608, 'kill': 378157} | free disk 151 GB
+  [04:56 pass1] pass1: 397384 / 537230 (74.0%)  rate 12.71/s (last 10 min 13.35/s)  ETA this pass 2.9 h | all passes ~14.3 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14488, 'kept_q_cap_time': 2617, 'kill': 379707} | free disk 151 GB
+  [04:58 pass1] pass1: 398967 / 537230 (74.3%)  rate 12.71/s (last 10 min 13.65/s)  ETA this pass 2.8 h | all passes ~14.2 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14550, 'kept_q_cap_time': 2625, 'kill': 381220} | free disk 151 GB
+  [05:00 pass1] pass1: 400530 / 537230 (74.6%)  rate 12.71/s (last 10 min 13.34/s)  ETA this pass 2.8 h | all passes ~14.2 h | this session: {'kept_cap_time': 36, 'kept_gb_complete': 14624, 'kept_q_cap_time': 2641, 'kill': 382693} | free disk 151 GB
+  [05:02 pass1] pass1: 401951 / 537230 (74.8%)  rate 12.71/s (last 10 min 12.87/s)  ETA this pass 2.9 h | all passes ~14.3 h | this session: {'kept_cap_time': 38, 'kept_gb_complete': 14673, 'kept_q_cap_time': 2656, 'kill': 384048} | free disk 151 GB
+  [05:04 pass1] pass1: 403428 / 537230 (75.1%)  rate 12.71/s (last 10 min 12.58/s)  ETA this pass 3.0 h | all passes ~14.3 h | this session: {'kept_cap_time': 38, 'kept_gb_complete': 14723, 'kept_q_cap_time': 2671, 'kill': 385460} | free disk 151 GB
+  [05:06 pass1] pass1: 404955 / 537230 (75.4%)  rate 12.71/s (last 10 min 12.46/s)  ETA this pass 2.9 h | all passes ~14.3 h | this session: {'kept_cap_time': 38, 'kept_gb_complete': 14798, 'kept_q_cap_time': 2683, 'kill': 386900} | free disk 150 GB
+  [05:08 pass1] pass1: 406301 / 537230 (75.6%)  rate 12.70/s (last 10 min 12.00/s)  ETA this pass 3.0 h | all passes ~14.5 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 14842, 'kept_q_cap_time': 2699, 'kill': 388185} | free disk 150 GB
+  [05:10 pass1] pass1: 407614 / 537230 (75.9%)  rate 12.69/s (last 10 min 11.78/s)  ETA this pass 3.1 h | all passes ~14.5 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 14890, 'kept_q_cap_time': 2711, 'kill': 389438} | free disk 150 GB
+  [05:12 pass1] pass1: 408977 / 537230 (76.1%)  rate 12.69/s (last 10 min 11.55/s)  ETA this pass 3.1 h | all passes ~14.5 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 14929, 'kept_q_cap_time': 2718, 'kill': 390755} | free disk 150 GB
+  [05:14 pass1] pass1: 410436 / 537230 (76.4%)  rate 12.69/s (last 10 min 11.41/s)  ETA this pass 3.1 h | all passes ~14.5 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 14985, 'kept_q_cap_time': 2729, 'kill': 392147} | free disk 150 GB
+  [05:16 pass1] pass1: 411889 / 537230 (76.7%)  rate 12.68/s (last 10 min 11.63/s)  ETA this pass 3.0 h | all passes ~14.4 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15042, 'kept_q_cap_time': 2742, 'kill': 393530} | free disk 150 GB
+  [05:18 pass1] pass1: 413389 / 537230 (76.9%)  rate 12.68/s (last 10 min 12.02/s)  ETA this pass 2.9 h | all passes ~14.3 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15100, 'kept_q_cap_time': 2753, 'kill': 394961} | free disk 150 GB
+  [05:20 pass1] pass1: 414771 / 537230 (77.2%)  rate 12.68/s (last 10 min 12.06/s)  ETA this pass 2.8 h | all passes ~14.3 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15148, 'kept_q_cap_time': 2766, 'kill': 396282} | free disk 150 GB
+  [05:22 pass1] pass1: 416281 / 537230 (77.5%)  rate 12.68/s (last 10 min 12.16/s)  ETA this pass 2.8 h | all passes ~14.2 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15214, 'kept_q_cap_time': 2776, 'kill': 397716} | free disk 149 GB
+  [05:24 pass1] pass1: 417806 / 537230 (77.8%)  rate 12.68/s (last 10 min 12.32/s)  ETA this pass 2.7 h | all passes ~14.1 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15275, 'kept_q_cap_time': 2783, 'kill': 399173} | free disk 149 GB
+  [05:26 pass1] pass1: 419259 / 537230 (78.0%)  rate 12.68/s (last 10 min 12.22/s)  ETA this pass 2.7 h | all passes ~14.1 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15325, 'kept_q_cap_time': 2789, 'kill': 400570} | free disk 149 GB
+  [05:28 pass1] pass1: 420692 / 537230 (78.3%)  rate 12.67/s (last 10 min 12.32/s)  ETA this pass 2.6 h | all passes ~14.1 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15392, 'kept_q_cap_time': 2795, 'kill': 401930} | free disk 149 GB
+  [05:30 pass1] pass1: 421978 / 537230 (78.5%)  rate 12.67/s (last 10 min 11.86/s)  ETA this pass 2.7 h | all passes ~14.1 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15444, 'kept_q_cap_time': 2803, 'kill': 403156} | free disk 149 GB
+  [05:32 pass1] pass1: 423700 / 537230 (78.9%)  rate 12.67/s (last 10 min 12.27/s)  ETA this pass 2.6 h | all passes ~14.0 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15510, 'kept_q_cap_time': 2810, 'kill': 404805} | free disk 149 GB
+  [05:34 pass1] pass1: 425326 / 537230 (79.2%)  rate 12.68/s (last 10 min 12.63/s)  ETA this pass 2.5 h | all passes ~13.9 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15567, 'kept_q_cap_time': 2815, 'kill': 406369} | free disk 149 GB
+  [05:36 pass1] pass1: 426794 / 537230 (79.4%)  rate 12.67/s (last 10 min 12.71/s)  ETA this pass 2.4 h | all passes ~13.8 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15628, 'kept_q_cap_time': 2830, 'kill': 407761} | free disk 149 GB
+  [05:38 pass1] pass1: 428242 / 537230 (79.7%)  rate 12.67/s (last 10 min 13.04/s)  ETA this pass 2.3 h | all passes ~13.7 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15684, 'kept_q_cap_time': 2841, 'kill': 409142} | free disk 148 GB
+  [05:40 pass1] pass1: 429665 / 537230 (80.0%)  rate 12.67/s (last 10 min 12.41/s)  ETA this pass 2.4 h | all passes ~13.8 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15736, 'kept_q_cap_time': 2855, 'kill': 410499} | free disk 148 GB
+  [05:42 pass1] pass1: 431103 / 537230 (80.2%)  rate 12.67/s (last 10 min 12.02/s)  ETA this pass 2.5 h | all passes ~13.9 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15787, 'kept_q_cap_time': 2874, 'kill': 411867} | free disk 148 GB
+  [05:44 pass1] pass1: 432638 / 537230 (80.5%)  rate 12.67/s (last 10 min 12.16/s)  ETA this pass 2.4 h | all passes ~13.8 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15847, 'kept_q_cap_time': 2883, 'kill': 413333} | free disk 148 GB
+  [05:46 pass1] pass1: 434247 / 537230 (80.8%)  rate 12.67/s (last 10 min 12.50/s)  ETA this pass 2.3 h | all passes ~13.7 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15913, 'kept_q_cap_time': 2891, 'kill': 414868} | free disk 148 GB
+  [05:48 pass1] pass1: 435873 / 537230 (81.1%)  rate 12.67/s (last 10 min 12.92/s)  ETA this pass 2.2 h | all passes ~13.6 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 15990, 'kept_q_cap_time': 2903, 'kill': 416405} | free disk 148 GB
+  [05:50 pass1] pass1: 437703 / 537230 (81.5%)  rate 12.68/s (last 10 min 13.74/s)  ETA this pass 2.0 h | all passes ~13.5 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16058, 'kept_q_cap_time': 2913, 'kill': 418157} | free disk 148 GB
+  [05:52 pass1] pass1: 439319 / 537230 (81.8%)  rate 12.68/s (last 10 min 13.91/s)  ETA this pass 2.0 h | all passes ~13.4 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16126, 'kept_q_cap_time': 2925, 'kill': 419693} | free disk 148 GB
+  [05:54 pass1] pass1: 440865 / 537230 (82.1%)  rate 12.69/s (last 10 min 13.78/s)  ETA this pass 1.9 h | all passes ~13.4 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16186, 'kept_q_cap_time': 2937, 'kill': 421167} | free disk 148 GB
+  [05:56 pass1] pass1: 442689 / 537230 (82.4%)  rate 12.69/s (last 10 min 14.20/s)  ETA this pass 1.8 h | all passes ~13.3 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16269, 'kept_q_cap_time': 2942, 'kill': 422903} | free disk 147 GB
+  [05:58 pass1] pass1: 444349 / 537230 (82.7%)  rate 12.70/s (last 10 min 13.84/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16343, 'kept_q_cap_time': 2947, 'kill': 424484} | free disk 147 GB
+  [06:00 pass1] pass1: 445859 / 537230 (83.0%)  rate 12.70/s (last 10 min 13.62/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 39, 'kept_gb_complete': 16406, 'kept_q_cap_time': 2953, 'kill': 425925} | free disk 147 GB
+  [06:02 pass1] pass1: 447326 / 537230 (83.3%)  rate 12.70/s (last 10 min 13.45/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16472, 'kept_q_cap_time': 2963, 'kill': 427315} | free disk 147 GB
+  [06:04 pass1] pass1: 448808 / 537230 (83.5%)  rate 12.69/s (last 10 min 12.74/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16527, 'kept_q_cap_time': 2972, 'kill': 428733} | free disk 147 GB
+  [06:06 pass1] pass1: 450332 / 537230 (83.8%)  rate 12.69/s (last 10 min 12.46/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16596, 'kept_q_cap_time': 2983, 'kill': 430177} | free disk 147 GB
+  [06:08 pass1] pass1: 451769 / 537230 (84.1%)  rate 12.69/s (last 10 min 12.30/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16661, 'kept_q_cap_time': 2991, 'kill': 431541} | free disk 147 GB
+  [06:10 pass1] pass1: 453289 / 537230 (84.4%)  rate 12.69/s (last 10 min 12.41/s)  ETA this pass 1.9 h | all passes ~13.3 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16730, 'kept_q_cap_time': 3003, 'kill': 432980} | free disk 146 GB
+  [06:12 pass1] pass1: 454887 / 537230 (84.7%)  rate 12.69/s (last 10 min 12.65/s)  ETA this pass 1.8 h | all passes ~13.2 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16799, 'kept_q_cap_time': 3010, 'kill': 434502} | free disk 146 GB
+  [06:14 pass1] pass1: 456382 / 537230 (85.0%)  rate 12.69/s (last 10 min 12.59/s)  ETA this pass 1.8 h | all passes ~13.2 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16872, 'kept_q_cap_time': 3017, 'kill': 435917} | free disk 146 GB
+  [06:16 pass1] pass1: 457926 / 537230 (85.2%)  rate 12.69/s (last 10 min 12.82/s)  ETA this pass 1.7 h | all passes ~13.1 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 16927, 'kept_q_cap_time': 3025, 'kill': 437398} | free disk 146 GB
+  [06:18 pass1] pass1: 459768 / 537230 (85.6%)  rate 12.70/s (last 10 min 13.49/s)  ETA this pass 1.6 h | all passes ~12.9 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17003, 'kept_q_cap_time': 3029, 'kill': 439160} | free disk 146 GB
+  [06:20 pass1] pass1: 461367 / 537230 (85.9%)  rate 12.70/s (last 10 min 13.49/s)  ETA this pass 1.6 h | all passes ~12.9 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17084, 'kept_q_cap_time': 3040, 'kill': 440667} | free disk 146 GB
+  [06:22 pass1] pass1: 462953 / 537230 (86.2%)  rate 12.71/s (last 10 min 13.69/s)  ETA this pass 1.5 h | all passes ~12.9 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17136, 'kept_q_cap_time': 3049, 'kill': 442192} | free disk 146 GB
+  [06:24 pass1] pass1: 464430 / 537230 (86.4%)  rate 12.71/s (last 10 min 13.55/s)  ETA this pass 1.5 h | all passes ~12.8 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17186, 'kept_q_cap_time': 3061, 'kill': 443607} | free disk 146 GB
+  [06:26 pass1] pass1: 466071 / 537230 (86.8%)  rate 12.71/s (last 10 min 13.13/s)  ETA this pass 1.5 h | all passes ~12.9 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17245, 'kept_q_cap_time': 3072, 'kill': 445178} | free disk 145 GB
+  [06:28 pass1] pass1: 467759 / 537230 (87.1%)  rate 12.71/s (last 10 min 13.31/s)  ETA this pass 1.4 h | all passes ~12.8 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17311, 'kept_q_cap_time': 3077, 'kill': 446795} | free disk 145 GB
+  [06:30 pass1] pass1: 469335 / 537230 (87.4%)  rate 12.71/s (last 10 min 13.29/s)  ETA this pass 1.4 h | all passes ~12.7 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17372, 'kept_q_cap_time': 3084, 'kill': 448303} | free disk 145 GB
+  [06:32 pass1] pass1: 470904 / 537230 (87.7%)  rate 12.72/s (last 10 min 13.49/s)  ETA this pass 1.4 h | all passes ~12.7 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17432, 'kept_q_cap_time': 3091, 'kill': 449805} | free disk 145 GB
+  [06:34 pass1] pass1: 472624 / 537230 (88.0%)  rate 12.72/s (last 10 min 13.65/s)  ETA this pass 1.3 h | all passes ~12.6 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17508, 'kept_q_cap_time': 3098, 'kill': 451442} | free disk 145 GB
+  [06:36 pass1] pass1: 474248 / 537230 (88.3%)  rate 12.72/s (last 10 min 13.51/s)  ETA this pass 1.3 h | all passes ~12.6 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17573, 'kept_q_cap_time': 3105, 'kill': 452994} | free disk 145 GB
+  [06:38 pass1] pass1: 475745 / 537230 (88.6%)  rate 12.72/s (last 10 min 13.34/s)  ETA this pass 1.3 h | all passes ~12.6 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17624, 'kept_q_cap_time': 3115, 'kill': 454430} | free disk 145 GB
+  [06:40 pass1] pass1: 477328 / 537230 (88.8%)  rate 12.72/s (last 10 min 13.37/s)  ETA this pass 1.2 h | all passes ~12.5 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17692, 'kept_q_cap_time': 3122, 'kill': 455938} | free disk 145 GB
+  [06:42 pass1] pass1: 479066 / 537230 (89.2%)  rate 12.73/s (last 10 min 13.40/s)  ETA this pass 1.2 h | all passes ~12.5 h | this session: {'kept_cap_time': 40, 'kept_gb_complete': 17759, 'kept_q_cap_time': 3129, 'kill': 457602} | free disk 144 GB
+  [06:44 pass1] pass1: 480644 / 537230 (89.5%)  rate 12.73/s (last 10 min 13.31/s)  ETA this pass 1.2 h | all passes ~12.5 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 17817, 'kept_q_cap_time': 3140, 'kill': 459110} | free disk 144 GB
+  [06:46 pass1] pass1: 482265 / 537230 (89.8%)  rate 12.73/s (last 10 min 13.57/s)  ETA this pass 1.1 h | all passes ~12.4 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 17896, 'kept_q_cap_time': 3151, 'kill': 460641} | free disk 144 GB
+  [06:48 pass1] pass1: 483828 / 537230 (90.1%)  rate 12.73/s (last 10 min 13.53/s)  ETA this pass 1.1 h | all passes ~12.4 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 17964, 'kept_q_cap_time': 3163, 'kill': 462124} | free disk 144 GB
+  [06:50 pass1] pass1: 485475 / 537230 (90.4%)  rate 12.74/s (last 10 min 13.34/s)  ETA this pass 1.1 h | all passes ~12.3 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18050, 'kept_q_cap_time': 3169, 'kill': 463679} | free disk 144 GB
+  [06:52 pass1] pass1: 487188 / 537230 (90.7%)  rate 12.74/s (last 10 min 13.62/s)  ETA this pass 1.0 h | all passes ~12.3 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18115, 'kept_q_cap_time': 3178, 'kill': 465318} | free disk 144 GB
+  [06:54 pass1] pass1: 488678 / 537230 (91.0%)  rate 12.74/s (last 10 min 13.35/s)  ETA this pass 1.0 h | all passes ~12.3 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18172, 'kept_q_cap_time': 3186, 'kill': 466743} | free disk 144 GB
+  [06:56 pass1] pass1: 490292 / 537230 (91.3%)  rate 12.74/s (last 10 min 13.46/s)  ETA this pass 58 min | all passes ~12.2 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18239, 'kept_q_cap_time': 3198, 'kill': 468278} | free disk 144 GB
+  [06:58 pass1] pass1: 491962 / 537230 (91.6%)  rate 12.75/s (last 10 min 13.51/s)  ETA this pass 56 min | all passes ~12.2 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18302, 'kept_q_cap_time': 3206, 'kill': 469877} | free disk 143 GB
+  [07:00 pass1] pass1: 493512 / 537230 (91.9%)  rate 12.75/s (last 10 min 13.17/s)  ETA this pass 55 min | all passes ~12.2 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18363, 'kept_q_cap_time': 3218, 'kill': 471354} | free disk 143 GB
+  [07:02 pass1] pass1: 495140 / 537230 (92.2%)  rate 12.75/s (last 10 min 13.45/s)  ETA this pass 52 min | all passes ~12.1 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18420, 'kept_q_cap_time': 3225, 'kill': 472918} | free disk 143 GB
+  [07:04 pass1] pass1: 496626 / 537230 (92.4%)  rate 12.75/s (last 10 min 13.19/s)  ETA this pass 51 min | all passes ~12.1 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18480, 'kept_q_cap_time': 3233, 'kill': 474336} | free disk 143 GB
+  [07:06 pass1] pass1: 498301 / 537230 (92.8%)  rate 12.75/s (last 10 min 13.20/s)  ETA this pass 49 min | all passes ~12.0 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18556, 'kept_q_cap_time': 3239, 'kill': 475929} | free disk 143 GB
+  [07:08 pass1] pass1: 499809 / 537230 (93.0%)  rate 12.75/s (last 10 min 13.11/s)  ETA this pass 48 min | all passes ~12.0 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18610, 'kept_q_cap_time': 3249, 'kill': 477373} | free disk 143 GB
+  [07:10 pass1] pass1: 501269 / 537230 (93.3%)  rate 12.75/s (last 10 min 12.76/s)  ETA this pass 47 min | all passes ~12.0 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18662, 'kept_q_cap_time': 3262, 'kill': 478768} | free disk 143 GB
+  [07:12 pass1] pass1: 502830 / 537230 (93.6%)  rate 12.75/s (last 10 min 12.92/s)  ETA this pass 44 min | all passes ~12.0 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18723, 'kept_q_cap_time': 3272, 'kill': 480258} | free disk 143 GB
+  [07:14 pass1] pass1: 504449 / 537230 (93.9%)  rate 12.75/s (last 10 min 12.81/s)  ETA this pass 43 min | all passes ~12.0 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18795, 'kept_q_cap_time': 3284, 'kill': 481793} | free disk 142 GB
+  [07:16 pass1] pass1: 506124 / 537230 (94.2%)  rate 12.76/s (last 10 min 13.15/s)  ETA this pass 39 min | all passes ~11.9 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18851, 'kept_q_cap_time': 3293, 'kill': 483403} | free disk 142 GB
+  [07:18 pass1] pass1: 507501 / 537230 (94.5%)  rate 12.75/s (last 10 min 12.98/s)  ETA this pass 38 min | all passes ~11.9 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18898, 'kept_q_cap_time': 3305, 'kill': 484721} | free disk 142 GB
+  [07:20 pass1] pass1: 508979 / 537230 (94.7%)  rate 12.75/s (last 10 min 12.80/s)  ETA this pass 37 min | all passes ~11.9 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 18968, 'kept_q_cap_time': 3316, 'kill': 486118} | free disk 142 GB
+  [07:22 pass1] pass1: 510616 / 537230 (95.0%)  rate 12.75/s (last 10 min 12.83/s)  ETA this pass 35 min | all passes ~11.8 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19037, 'kept_q_cap_time': 3328, 'kill': 487674} | free disk 142 GB
+  [07:24 pass1] pass1: 512215 / 537230 (95.3%)  rate 12.76/s (last 10 min 12.68/s)  ETA this pass 33 min | all passes ~11.8 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19109, 'kept_q_cap_time': 3336, 'kill': 489193} | free disk 142 GB
+  [07:26 pass1] pass1: 513815 / 537230 (95.6%)  rate 12.76/s (last 10 min 13.14/s)  ETA this pass 30 min | all passes ~11.7 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19174, 'kept_q_cap_time': 3347, 'kill': 490717} | free disk 142 GB
+  [07:28 pass1] pass1: 515464 / 537230 (95.9%)  rate 12.76/s (last 10 min 13.50/s)  ETA this pass 27 min | all passes ~11.7 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19239, 'kept_q_cap_time': 3357, 'kill': 492291} | free disk 142 GB
+  [07:30 pass1] pass1: 516816 / 537230 (96.2%)  rate 12.76/s (last 10 min 12.90/s)  ETA this pass 26 min | all passes ~11.7 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19307, 'kept_q_cap_time': 3363, 'kill': 493569} | free disk 141 GB
+  [07:32 pass1] pass1: 518328 / 537230 (96.5%)  rate 12.76/s (last 10 min 12.73/s)  ETA this pass 25 min | all passes ~11.6 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19387, 'kept_q_cap_time': 3372, 'kill': 494992} | free disk 141 GB
+  [07:34 pass1] pass1: 520008 / 537230 (96.8%)  rate 12.76/s (last 10 min 12.90/s)  ETA this pass 22 min | all passes ~11.6 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19466, 'kept_q_cap_time': 3380, 'kill': 496585} | free disk 141 GB
+  [07:36 pass1] pass1: 521597 / 537230 (97.1%)  rate 12.76/s (last 10 min 12.77/s)  ETA this pass 20 min | all passes ~11.6 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19533, 'kept_q_cap_time': 3387, 'kill': 498100} | free disk 141 GB
+  [07:38 pass1] pass1: 523324 / 537230 (97.4%)  rate 12.76/s (last 10 min 13.55/s)  ETA this pass 17 min | all passes ~11.5 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19590, 'kept_q_cap_time': 3393, 'kill': 499764} | free disk 141 GB
+  [07:40 pass1] pass1: 524932 / 537230 (97.7%)  rate 12.77/s (last 10 min 13.75/s)  ETA this pass 15 min | all passes ~11.4 h | this session: {'kept_cap_time': 41, 'kept_gb_complete': 19662, 'kept_q_cap_time': 3399, 'kill': 501294} | free disk 141 GB
+  [07:42 pass1] pass1: 526526 / 537230 (98.0%)  rate 12.77/s (last 10 min 13.57/s)  ETA this pass 13 min | all passes ~11.4 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 19733, 'kept_q_cap_time': 3409, 'kill': 502806} | free disk 141 GB
+  [07:44 pass1] pass1: 527979 / 537230 (98.3%)  rate 12.77/s (last 10 min 13.29/s)  ETA this pass 12 min | all passes ~11.4 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 19782, 'kept_q_cap_time': 3420, 'kill': 504199} | free disk 141 GB
+  [07:46 pass1] pass1: 529590 / 537230 (98.6%)  rate 12.77/s (last 10 min 13.05/s)  ETA this pass 10 min | all passes ~11.4 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 19849, 'kept_q_cap_time': 3437, 'kill': 505726} | free disk 140 GB
+  [07:48 pass1] pass1: 531226 / 537230 (98.9%)  rate 12.77/s (last 10 min 13.11/s)  ETA this pass 8 min | all passes ~11.3 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 19926, 'kept_q_cap_time': 3446, 'kill': 507276} | free disk 140 GB
+  [07:50 pass1] pass1: 532966 / 537230 (99.2%)  rate 12.78/s (last 10 min 13.41/s)  ETA this pass 5 min | all passes ~11.3 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 19997, 'kept_q_cap_time': 3448, 'kill': 508943} | free disk 140 GB
+  [07:52 pass1] pass1: 534457 / 537230 (99.5%)  rate 12.77/s (last 10 min 13.49/s)  ETA this pass 3 min | all passes ~11.2 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 20057, 'kept_q_cap_time': 3459, 'kill': 510363} | free disk 140 GB
+  [07:54 pass1] pass1: 535844 / 537230 (99.7%)  rate 12.77/s (last 10 min 13.02/s)  ETA this pass 2 min | all passes ~11.2 h | this session: {'kept_cap_time': 42, 'kept_gb_complete': 20107, 'kept_q_cap_time': 3471, 'kill': 511688} | free disk 140 GB
+  pass1: session finished in 11.7 h wall: {'kept_cap_time': 42, 'kept_gb_complete': 20163, 'kept_q_cap_time': 3476, 'kill': 513013} (killed workers 0, recycled 800, largest worker memory 503 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s
+========================================================================
+  pass 1 took 11.7 h wall; 3521 systems go to pass 2: {'kept_cap_time': 42, 'kept_q_cap_time': 3479}
+  projection: pass 2 at most 18.9 h (every system using its full 120 s), pass 3 ~2.3 h, pass 4 at most ~1.4 h -> total at most 34.3 h (rule: <= 40 h)
+  3521 systems, budget 120 s each (hard limit 300 s)
+  pass2: 3521 systems in 71 chunks; already done: 0 systems (0 chunks finished)
+  [07:58 pass2] pass2: 34 / 3521 (1.0%)  rate 0.28/s (last 10 min 0.28/s)  ETA this pass 3.4 h | all passes ~7.2 h | this session: {'kill': 34} | free disk 140 GB
+  [08:00 pass2] pass2: 66 / 3521 (1.9%)  rate 0.27/s (last 10 min 0.27/s)  ETA this pass 3.6 h | all passes ~7.3 h | this session: {'kill': 66} | free disk 140 GB
+  [08:02 pass2] pass2: 98 / 3521 (2.8%)  rate 0.27/s (last 10 min 0.27/s)  ETA this pass 3.6 h | all passes ~7.3 h | this session: {'kept_gb_complete': 1, 'kill': 97} | free disk 140 GB
+  [08:04 pass2] pass2: 127 / 3521 (3.6%)  rate 0.26/s (last 10 min 0.26/s)  ETA this pass 3.7 h | all passes ~7.4 h | this session: {'kept_gb_complete': 1, 'kill': 126} | free disk 140 GB
+  [08:06 pass2] pass2: 157 / 3521 (4.5%)  rate 0.26/s (last 10 min 0.26/s)  ETA this pass 3.7 h | all passes ~7.4 h | this session: {'kept_gb_complete': 1, 'kill': 156} | free disk 140 GB
+  [08:08 pass2] pass2: 188 / 3521 (5.3%)  rate 0.26/s (last 10 min 0.25/s)  ETA this pass 3.7 h | all passes ~7.4 h | this session: {'kept_gb_complete': 1, 'kill': 187} | free disk 139 GB
+  [08:10 pass2] pass2: 217 / 3521 (6.2%)  rate 0.26/s (last 10 min 0.25/s)  ETA this pass 3.7 h | all passes ~7.4 h | this session: {'kept_gb_complete': 1, 'kill': 216} | free disk 139 GB
+  [08:12 pass2] pass2: 241 / 3521 (6.8%)  rate 0.25/s (last 10 min 0.24/s)  ETA this pass 3.8 h | all passes ~7.6 h | this session: {'kept_gb_complete': 1, 'kill': 240} | free disk 139 GB
+  [08:14 pass2] pass2: 280 / 3521 (8.0%)  rate 0.26/s (last 10 min 0.26/s)  ETA this pass 3.5 h | all passes ~7.2 h | this session: {'kept_gb_complete': 1, 'kill': 279} | free disk 139 GB
+  [08:16 pass2] pass2: 310 / 3521 (8.8%)  rate 0.26/s (last 10 min 0.25/s)  ETA this pass 3.5 h | all passes ~7.2 h | this session: {'kept_gb_complete': 1, 'kill': 309} | free disk 139 GB
+  [08:18 pass2] pass2: 336 / 3521 (9.5%)  rate 0.25/s (last 10 min 0.25/s)  ETA this pass 3.6 h | all passes ~7.3 h | this session: {'kept_gb_complete': 1, 'kill': 335} | free disk 139 GB
+  [08:20 pass2] pass2: 366 / 3521 (10.4%)  rate 0.25/s (last 10 min 0.26/s)  ETA this pass 3.4 h | all passes ~7.1 h | this session: {'kept_gb_complete': 1, 'kill': 365} | free disk 139 GB
+  [08:22 pass2] pass2: 397 / 3521 (11.3%)  rate 0.25/s (last 10 min 0.24/s)  ETA this pass 3.6 h | all passes ~7.3 h | this session: {'kept_gb_complete': 1, 'kill': 396} | free disk 139 GB
+  [08:24 pass2] pass2: 410 / 3521 (11.6%)  rate 0.24/s (last 10 min 0.21/s)  ETA this pass 4.2 h | all passes ~7.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 2, 'kill': 407} | free disk 139 GB
+  [08:26 pass2] pass2: 433 / 3521 (12.3%)  rate 0.24/s (last 10 min 0.20/s)  ETA this pass 4.3 h | all passes ~8.0 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 2, 'kill': 430} | free disk 139 GB
+  [08:28 pass2] pass2: 452 / 3521 (12.8%)  rate 0.23/s (last 10 min 0.18/s)  ETA this pass 4.8 h | all passes ~8.5 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 2, 'kill': 449} | free disk 139 GB
+  [08:30 pass2] pass2: 470 / 3521 (13.3%)  rate 0.23/s (last 10 min 0.15/s)  ETA this pass 5.6 h | all passes ~9.3 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 2, 'kill': 467} | free disk 139 GB
+  [08:32 pass2] pass2: 500 / 3521 (14.2%)  rate 0.23/s (last 10 min 0.19/s)  ETA this pass 4.5 h | all passes ~8.2 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 2, 'kill': 497} | free disk 139 GB
+  [08:34 pass2] pass2: 520 / 3521 (14.8%)  rate 0.23/s (last 10 min 0.18/s)  ETA this pass 4.6 h | all passes ~8.3 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 3, 'kill': 516} | free disk 139 GB
+  [08:36 pass2] pass2: 546 / 3521 (15.5%)  rate 0.23/s (last 10 min 0.20/s)  ETA this pass 4.2 h | all passes ~8.0 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 3, 'kill': 542} | free disk 139 GB
+  [08:38 pass2] pass2: 572 / 3521 (16.2%)  rate 0.23/s (last 10 min 0.21/s)  ETA this pass 3.9 h | all passes ~7.6 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 3, 'kill': 568} | free disk 139 GB
+  [08:40 pass2] pass2: 599 / 3521 (17.0%)  rate 0.23/s (last 10 min 0.21/s)  ETA this pass 3.9 h | all passes ~7.7 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 3, 'kill': 595} | free disk 139 GB
+  [08:42 pass2] pass2: 619 / 3521 (17.6%)  rate 0.22/s (last 10 min 0.21/s)  ETA this pass 3.9 h | all passes ~7.6 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 3, 'kill': 615} | free disk 139 GB
+  [08:44 pass2] pass2: 637 / 3521 (18.1%)  rate 0.22/s (last 10 min 0.19/s)  ETA this pass 4.2 h | all passes ~8.0 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 4, 'kill': 632} | free disk 139 GB
+  [08:46 pass2] pass2: 658 / 3521 (18.7%)  rate 0.22/s (last 10 min 0.18/s)  ETA this pass 4.4 h | all passes ~8.2 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 4, 'kill': 653} | free disk 139 GB
+  [08:48 pass2] pass2: 681 / 3521 (19.3%)  rate 0.22/s (last 10 min 0.17/s)  ETA this pass 4.6 h | all passes ~8.4 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 4, 'kill': 676} | free disk 139 GB
+  [08:50 pass2] pass2: 697 / 3521 (19.8%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 4.8 h | all passes ~8.6 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 4, 'kill': 692} | free disk 139 GB
+  [08:52 pass2] pass2: 715 / 3521 (20.3%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 4.8 h | all passes ~8.5 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 708} | free disk 139 GB
+  [08:54 pass2] pass2: 736 / 3521 (20.9%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 4.8 h | all passes ~8.5 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 729} | free disk 139 GB
+  [08:56 pass2] pass2: 757 / 3521 (21.5%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 4.9 h | all passes ~8.6 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 750} | free disk 138 GB
+  [08:58 pass2] pass2: 783 / 3521 (22.2%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 4.3 h | all passes ~8.0 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 776} | free disk 138 GB
+  [09:00 pass2] pass2: 802 / 3521 (22.8%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 4.2 h | all passes ~7.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 795} | free disk 138 GB
+  [09:02 pass2] pass2: 822 / 3521 (23.3%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 4.2 h | all passes ~7.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 815} | free disk 138 GB
+  [09:04 pass2] pass2: 856 / 3521 (24.3%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 3.6 h | all passes ~7.3 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 849} | free disk 138 GB
+  [09:06 pass2] pass2: 885 / 3521 (25.1%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 3.5 h | all passes ~7.2 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 878} | free disk 138 GB
+  [09:08 pass2] pass2: 913 / 3521 (25.9%)  rate 0.21/s (last 10 min 0.23/s)  ETA this pass 3.1 h | all passes ~6.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 906} | free disk 138 GB
+  [09:11 pass2] pass2: 932 / 3521 (26.5%)  rate 0.21/s (last 10 min 0.23/s)  ETA this pass 3.1 h | all passes ~6.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 6, 'kill': 925} | free disk 138 GB
+  [09:13 pass2] pass2: 964 / 3521 (27.4%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 3.2 h | all passes ~6.9 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 7, 'kill': 956} | free disk 138 GB
+  [09:15 pass2] pass2: 997 / 3521 (28.3%)  rate 0.21/s (last 10 min 0.23/s)  ETA this pass 3.0 h | all passes ~6.7 h | this session: {'kept_gb_complete': 1, 'kept_q_cap_time': 7, 'kill': 989} | free disk 138 GB
+  [09:17 pass2] pass2: 1034 / 3521 (29.4%)  rate 0.21/s (last 10 min 0.25/s)  ETA this pass 2.7 h | all passes ~6.5 h | this session: {'kept_gb_complete': 5, 'kept_q_cap_time': 7, 'kill': 1022} | free disk 138 GB
+  [09:19 pass2] pass2: 1062 / 3521 (30.2%)  rate 0.22/s (last 10 min 0.27/s)  ETA this pass 2.5 h | all passes ~6.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 7, 'kill': 1049} | free disk 138 GB
+  [09:21 pass2] pass2: 1096 / 3521 (31.1%)  rate 0.22/s (last 10 min 0.27/s)  ETA this pass 2.5 h | all passes ~6.2 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 7, 'kill': 1083} | free disk 138 GB
+  [09:23 pass2] pass2: 1122 / 3521 (31.9%)  rate 0.22/s (last 10 min 0.26/s)  ETA this pass 2.6 h | all passes ~6.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 7, 'kill': 1109} | free disk 138 GB
+  [09:25 pass2] pass2: 1147 / 3521 (32.6%)  rate 0.22/s (last 10 min 0.23/s)  ETA this pass 2.8 h | all passes ~6.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 7, 'kill': 1134} | free disk 138 GB
+  [09:27 pass2] pass2: 1164 / 3521 (33.1%)  rate 0.22/s (last 10 min 0.21/s)  ETA this pass 3.1 h | all passes ~6.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 10, 'kill': 1148} | free disk 138 GB
+  [09:29 pass2] pass2: 1189 / 3521 (33.8%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 3.4 h | all passes ~7.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 10, 'kill': 1173} | free disk 138 GB
+  [09:31 pass2] pass2: 1219 / 3521 (34.6%)  rate 0.22/s (last 10 min 0.20/s)  ETA this pass 3.2 h | all passes ~6.9 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 10, 'kill': 1203} | free disk 138 GB
+  [09:33 pass2] pass2: 1249 / 3521 (35.5%)  rate 0.22/s (last 10 min 0.21/s)  ETA this pass 3.0 h | all passes ~6.7 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 10, 'kill': 1233} | free disk 138 GB
+  [09:35 pass2] pass2: 1267 / 3521 (36.0%)  rate 0.22/s (last 10 min 0.21/s)  ETA this pass 2.9 h | all passes ~6.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 11, 'kill': 1250} | free disk 138 GB
+  [09:37 pass2] pass2: 1301 / 3521 (36.9%)  rate 0.22/s (last 10 min 0.23/s)  ETA this pass 2.6 h | all passes ~6.4 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 11, 'kill': 1284} | free disk 138 GB
+  [09:39 pass2] pass2: 1325 / 3521 (37.6%)  rate 0.22/s (last 10 min 0.22/s)  ETA this pass 2.8 h | all passes ~6.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 12, 'kill': 1307} | free disk 137 GB
+  [09:41 pass2] pass2: 1341 / 3521 (38.1%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 3.2 h | all passes ~6.9 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 14, 'kill': 1321} | free disk 137 GB
+  [09:43 pass2] pass2: 1358 / 3521 (38.6%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 3.2 h | all passes ~6.9 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 17, 'kill': 1335} | free disk 137 GB
+  [09:45 pass2] pass2: 1382 / 3521 (39.3%)  rate 0.21/s (last 10 min 0.17/s)  ETA this pass 3.5 h | all passes ~7.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 18, 'kill': 1358} | free disk 137 GB
+  [09:47 pass2] pass2: 1410 / 3521 (40.0%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 3.3 h | all passes ~7.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 20, 'kill': 1384} | free disk 137 GB
+  [09:49 pass2] pass2: 1429 / 3521 (40.6%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 3.2 h | all passes ~6.9 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 22, 'kill': 1401} | free disk 137 GB
+  [09:51 pass2] pass2: 1447 / 3521 (41.1%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 3.1 h | all passes ~6.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 22, 'kill': 1419} | free disk 137 GB
+  [09:53 pass2] pass2: 1455 / 3521 (41.3%)  rate 0.21/s (last 10 min 0.15/s)  ETA this pass 3.8 h | all passes ~7.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 26, 'kill': 1423} | free disk 137 GB
+  [09:55 pass2] pass2: 1472 / 3521 (41.8%)  rate 0.21/s (last 10 min 0.13/s)  ETA this pass 4.4 h | all passes ~8.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 27, 'kill': 1439} | free disk 137 GB
+  [09:57 pass2] pass2: 1499 / 3521 (42.6%)  rate 0.21/s (last 10 min 0.15/s)  ETA this pass 3.9 h | all passes ~7.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 29, 'kill': 1464} | free disk 137 GB
+  [09:59 pass2] pass2: 1525 / 3521 (43.3%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 3.4 h | all passes ~7.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 29, 'kill': 1490} | free disk 137 GB
+  [10:01 pass2] pass2: 1551 / 3521 (44.0%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.7 h | all passes ~6.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 30, 'kill': 1515} | free disk 137 GB
+  [10:03 pass2] pass2: 1583 / 3521 (45.0%)  rate 0.21/s (last 10 min 0.23/s)  ETA this pass 2.3 h | all passes ~6.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 30, 'kill': 1547} | free disk 137 GB
+  [10:05 pass2] pass2: 1612 / 3521 (45.8%)  rate 0.21/s (last 10 min 0.24/s)  ETA this pass 2.3 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 30, 'kill': 1576} | free disk 137 GB
+  [10:07 pass2] pass2: 1641 / 3521 (46.6%)  rate 0.21/s (last 10 min 0.24/s)  ETA this pass 2.2 h | all passes ~5.9 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 30, 'kill': 1605} | free disk 137 GB
+  [10:09 pass2] pass2: 1655 / 3521 (47.0%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 2.4 h | all passes ~6.1 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 31, 'kill': 1618} | free disk 137 GB
+  [10:11 pass2] pass2: 1678 / 3521 (47.7%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.6 h | all passes ~6.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 31, 'kill': 1641} | free disk 137 GB
+  [10:13 pass2] pass2: 1695 / 3521 (48.1%)  rate 0.21/s (last 10 min 0.17/s)  ETA this pass 2.9 h | all passes ~6.7 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 32, 'kill': 1657} | free disk 137 GB
+  [10:15 pass2] pass2: 1720 / 3521 (48.8%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 3.0 h | all passes ~6.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 34, 'kill': 1680} | free disk 137 GB
+  [10:17 pass2] pass2: 1742 / 3521 (49.5%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 2.7 h | all passes ~6.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 36, 'kill': 1700} | free disk 137 GB
+  [10:19 pass2] pass2: 1764 / 3521 (50.1%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 2.7 h | all passes ~6.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 37, 'kill': 1721} | free disk 137 GB
+  [10:21 pass2] pass2: 1790 / 3521 (50.8%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.4 h | all passes ~6.2 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 37, 'kill': 1747} | free disk 137 GB
+  [10:23 pass2] pass2: 1819 / 3521 (51.7%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 2.3 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 37, 'kill': 1776} | free disk 137 GB
+  [10:25 pass2] pass2: 1842 / 3521 (52.3%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 2.2 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 37, 'kill': 1799} | free disk 137 GB
+  [10:27 pass2] pass2: 1869 / 3521 (53.1%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 2.1 h | all passes ~5.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 38, 'kill': 1825} | free disk 137 GB
+  [10:29 pass2] pass2: 1897 / 3521 (53.9%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 2.0 h | all passes ~5.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 38, 'kill': 1853} | free disk 136 GB
+  [10:31 pass2] pass2: 1914 / 3521 (54.4%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.3 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 40, 'kill': 1868} | free disk 136 GB
+  [10:33 pass2] pass2: 1936 / 3521 (55.0%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.3 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 42, 'kill': 1888} | free disk 136 GB
+  [10:35 pass2] pass2: 1968 / 3521 (55.9%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 2.1 h | all passes ~5.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 43, 'kill': 1919} | free disk 136 GB
+  [10:37 pass2] pass2: 1988 / 3521 (56.5%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 2.2 h | all passes ~6.0 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 43, 'kill': 1939} | free disk 136 GB
+  [10:39 pass2] pass2: 2018 / 3521 (57.3%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 1.9 h | all passes ~5.7 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 5, 'kept_q_cap_time': 43, 'kill': 1969} | free disk 136 GB
+  [10:41 pass2] pass2: 2040 / 3521 (57.9%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 1.9 h | all passes ~5.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 11, 'kept_q_cap_time': 44, 'kill': 1984} | free disk 136 GB
+  [10:43 pass2] pass2: 2064 / 3521 (58.6%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 2.0 h | all passes ~5.8 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 11, 'kept_q_cap_time': 44, 'kill': 2008} | free disk 136 GB
+  [10:45 pass2] pass2: 2095 / 3521 (59.5%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 1.8 h | all passes ~5.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 11, 'kept_q_cap_time': 45, 'kill': 2038} | free disk 136 GB
+  [10:47 pass2] pass2: 2118 / 3521 (60.2%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 1.9 h | all passes ~5.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 11, 'kept_q_cap_time': 45, 'kill': 2061} | free disk 136 GB
+  [10:49 pass2] pass2: 2140 / 3521 (60.8%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 1.8 h | all passes ~5.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 12, 'kept_q_cap_time': 47, 'kill': 2080} | free disk 136 GB
+  [10:51 pass2] pass2: 2163 / 3521 (61.4%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 1.8 h | all passes ~5.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 48, 'kill': 2098} | free disk 136 GB
+  [10:53 pass2] pass2: 2185 / 3521 (62.1%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 2.0 h | all passes ~5.7 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 49, 'kill': 2119} | free disk 136 GB
+  [10:55 pass2] pass2: 2208 / 3521 (62.7%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 2.0 h | all passes ~5.7 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 49, 'kill': 2142} | free disk 136 GB
+  [10:57 pass2] pass2: 2234 / 3521 (63.4%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 1.8 h | all passes ~5.6 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 49, 'kill': 2168} | free disk 136 GB
+  [10:59 pass2] pass2: 2260 / 3521 (64.2%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 1.7 h | all passes ~5.5 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 49, 'kill': 2194} | free disk 136 GB
+  [11:01 pass2] pass2: 2290 / 3521 (65.0%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 1.6 h | all passes ~5.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 16, 'kept_q_cap_time': 49, 'kill': 2224} | free disk 136 GB
+  [11:03 pass2] pass2: 2317 / 3521 (65.8%)  rate 0.21/s (last 10 min 0.23/s)  ETA this pass 1.5 h | all passes ~5.2 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 17, 'kept_q_cap_time': 49, 'kill': 2250} | free disk 136 GB
+  [11:05 pass2] pass2: 2337 / 3521 (66.4%)  rate 0.21/s (last 10 min 0.21/s)  ETA this pass 1.5 h | all passes ~5.3 h | this session: {'kept_cap_time': 1, 'kept_gb_complete': 22, 'kept_q_cap_time': 50, 'kill': 2264} | free disk 136 GB
+  [11:07 pass2] pass2: 2366 / 3521 (67.2%)  rate 0.21/s (last 10 min 0.22/s)  ETA this pass 1.5 h | all passes ~5.2 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 50, 'kill': 2290} | free disk 136 GB
+  [11:09 pass2] pass2: 2385 / 3521 (67.7%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 1.6 h | all passes ~5.3 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 50, 'kill': 2309} | free disk 136 GB
+  [11:11 pass2] pass2: 2411 / 3521 (68.5%)  rate 0.21/s (last 10 min 0.20/s)  ETA this pass 1.6 h | all passes ~5.3 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 50, 'kill': 2335} | free disk 136 GB
+  [11:13 pass2] pass2: 2426 / 3521 (68.9%)  rate 0.21/s (last 10 min 0.19/s)  ETA this pass 1.6 h | all passes ~5.4 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 50, 'kill': 2350} | free disk 136 GB
+  [11:15 pass2] pass2: 2444 / 3521 (69.4%)  rate 0.21/s (last 10 min 0.16/s)  ETA this pass 1.8 h | all passes ~5.6 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 51, 'kill': 2367} | free disk 136 GB
+  [11:17 pass2] pass2: 2471 / 3521 (70.2%)  rate 0.21/s (last 10 min 0.18/s)  ETA this pass 1.6 h | all passes ~5.4 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 51, 'kill': 2394} | free disk 136 GB
+  [11:19 pass2] pass2: 2492 / 3521 (70.8%)  rate 0.21/s (last 10 min 0.17/s)  ETA this pass 1.7 h | all passes ~5.4 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 51, 'kill': 2415} | free disk 135 GB
+  [11:21 pass2] pass2: 2512 / 3521 (71.3%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 1.6 h | all passes ~5.3 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 24, 'kept_q_cap_time': 52, 'kill': 2434} | free disk 135 GB
+  [11:23 pass2] pass2: 2531 / 3521 (71.9%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 1.5 h | all passes ~5.2 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 52, 'kill': 2452} | free disk 135 GB
+  [11:25 pass2] pass2: 2552 / 3521 (72.5%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 1.6 h | all passes ~5.3 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 54, 'kill': 2471} | free disk 135 GB
+  [11:27 pass2] pass2: 2574 / 3521 (73.1%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 1.5 h | all passes ~5.3 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 54, 'kill': 2493} | free disk 135 GB
+  [11:29 pass2] pass2: 2598 / 3521 (73.8%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 1.4 h | all passes ~5.2 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 54, 'kill': 2517} | free disk 135 GB
+  [11:31 pass2] pass2: 2628 / 3521 (74.6%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 1.2 h | all passes ~5.0 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 54, 'kill': 2547} | free disk 135 GB
+  [11:33 pass2] pass2: 2646 / 3521 (75.1%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 1.2 h | all passes ~5.0 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 55, 'kill': 2564} | free disk 135 GB
+  [11:35 pass2] pass2: 2668 / 3521 (75.8%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 1.2 h | all passes ~4.9 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 25, 'kept_q_cap_time': 55, 'kill': 2586} | free disk 135 GB
+  [11:37 pass2] pass2: 2692 / 3521 (76.5%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 1.2 h | all passes ~4.9 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 26, 'kept_q_cap_time': 55, 'kill': 2609} | free disk 135 GB
+  [11:39 pass2] pass2: 2708 / 3521 (76.9%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 1.4 h | all passes ~5.1 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 56, 'kill': 2623} | free disk 135 GB
+  [11:41 pass2] pass2: 2735 / 3521 (77.7%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 1.2 h | all passes ~4.9 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 57, 'kill': 2649} | free disk 135 GB
+  [11:43 pass2] pass2: 2756 / 3521 (78.3%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 1.2 h | all passes ~4.9 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 58, 'kill': 2669} | free disk 135 GB
+  [11:45 pass2] pass2: 2774 / 3521 (78.8%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 1.2 h | all passes ~4.9 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 59, 'kill': 2686} | free disk 135 GB
+  [11:47 pass2] pass2: 2803 / 3521 (79.6%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 1.0 h | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 62, 'kill': 2712} | free disk 135 GB
+  [11:49 pass2] pass2: 2829 / 3521 (80.3%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 59 min | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 62, 'kill': 2738} | free disk 135 GB
+  [11:51 pass2] pass2: 2854 / 3521 (81.1%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 55 min | all passes ~4.6 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 63, 'kill': 2762} | free disk 135 GB
+  [11:53 pass2] pass2: 2872 / 3521 (81.6%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 53 min | all passes ~4.6 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 64, 'kill': 2779} | free disk 135 GB
+  [11:55 pass2] pass2: 2889 / 3521 (82.1%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 59 min | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 65, 'kill': 2795} | free disk 135 GB
+  [11:57 pass2] pass2: 2913 / 3521 (82.7%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 58 min | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 65, 'kill': 2819} | free disk 135 GB
+  [11:59 pass2] pass2: 2933 / 3521 (83.3%)  rate 0.20/s (last 10 min 0.16/s)  ETA this pass 60 min | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 66, 'kill': 2838} | free disk 135 GB
+  [12:01 pass2] pass2: 2953 / 3521 (83.9%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 56 min | all passes ~4.7 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 66, 'kill': 2858} | free disk 135 GB
+  [12:03 pass2] pass2: 2975 / 3521 (84.5%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 51 min | all passes ~4.6 h | this session: {'kept_cap_time': 2, 'kept_gb_complete': 27, 'kept_q_cap_time': 66, 'kill': 2880} | free disk 135 GB
+  [12:05 pass2] pass2: 2990 / 3521 (84.9%)  rate 0.20/s (last 10 min 0.16/s)  ETA this pass 55 min | all passes ~4.6 h | this session: {'kept_cap_time': 3, 'kept_gb_complete': 27, 'kept_q_cap_time': 66, 'kill': 2894} | free disk 135 GB
+  [12:07 pass2] pass2: 3005 / 3521 (85.3%)  rate 0.20/s (last 10 min 0.15/s)  ETA this pass 57 min | all passes ~4.7 h | this session: {'kept_cap_time': 3, 'kept_gb_complete': 30, 'kept_q_cap_time': 68, 'kill': 2904} | free disk 135 GB
+  [12:09 pass2] pass2: 3029 / 3521 (86.0%)  rate 0.20/s (last 10 min 0.16/s)  ETA this pass 52 min | all passes ~4.6 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 68, 'kill': 2926} | free disk 135 GB
+  [12:11 pass2] pass2: 3052 / 3521 (86.7%)  rate 0.20/s (last 10 min 0.16/s)  ETA this pass 49 min | all passes ~4.5 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 68, 'kill': 2949} | free disk 135 GB
+  [12:13 pass2] pass2: 3077 / 3521 (87.4%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 41 min | all passes ~4.4 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 68, 'kill': 2974} | free disk 134 GB
+  [12:15 pass2] pass2: 3098 / 3521 (88.0%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 36 min | all passes ~4.3 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 69, 'kill': 2994} | free disk 134 GB
+  [12:17 pass2] pass2: 3126 / 3521 (88.8%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 33 min | all passes ~4.3 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 71, 'kill': 3020} | free disk 134 GB
+  [12:19 pass2] pass2: 3143 / 3521 (89.3%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 33 min | all passes ~4.3 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 71, 'kill': 3037} | free disk 134 GB
+  [12:21 pass2] pass2: 3167 / 3521 (89.9%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 32 min | all passes ~4.3 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 31, 'kept_q_cap_time': 71, 'kill': 3061} | free disk 134 GB
+  [12:23 pass2] pass2: 3187 / 3521 (90.5%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 30 min | all passes ~4.2 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 71, 'kill': 3080} | free disk 134 GB
+  [12:25 pass2] pass2: 3213 / 3521 (91.3%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 28 min | all passes ~4.2 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 72, 'kill': 3105} | free disk 134 GB
+  [12:27 pass2] pass2: 3241 / 3521 (92.0%)  rate 0.20/s (last 10 min 0.20/s)  ETA this pass 23 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 72, 'kill': 3133} | free disk 134 GB
+  [12:29 pass2] pass2: 3259 / 3521 (92.6%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 23 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3149} | free disk 134 GB
+  [12:31 pass2] pass2: 3279 / 3521 (93.1%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 21 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3169} | free disk 134 GB
+  [12:33 pass2] pass2: 3303 / 3521 (93.8%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 19 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3193} | free disk 134 GB
+  [12:35 pass2] pass2: 3322 / 3521 (94.3%)  rate 0.20/s (last 10 min 0.17/s)  ETA this pass 20 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3212} | free disk 134 GB
+  [12:37 pass2] pass2: 3335 / 3521 (94.7%)  rate 0.20/s (last 10 min 0.16/s)  ETA this pass 20 min | all passes ~4.1 h | this session: {'kept_cap_time': 4, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3225} | free disk 134 GB
+  [12:39 pass2] pass2: 3364 / 3521 (95.5%)  rate 0.20/s (last 10 min 0.18/s)  ETA this pass 15 min | all passes ~4.0 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 32, 'kept_q_cap_time': 74, 'kill': 3253} | free disk 134 GB
+  [12:41 pass2] pass2: 3394 / 3521 (96.4%)  rate 0.20/s (last 10 min 0.19/s)  ETA this pass 11 min | all passes ~3.9 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 33, 'kept_q_cap_time': 74, 'kill': 3282} | free disk 134 GB
+  [12:43 pass2] pass2: 3422 / 3521 (97.2%)  rate 0.20/s (last 10 min 0.21/s)  ETA this pass 8 min | all passes ~3.9 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 33, 'kept_q_cap_time': 75, 'kill': 3309} | free disk 134 GB
+  [12:45 pass2] pass2: 3446 / 3521 (97.9%)  rate 0.20/s (last 10 min 0.23/s)  ETA this pass 5 min | all passes ~3.8 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 34, 'kept_q_cap_time': 75, 'kill': 3332} | free disk 134 GB
+  [12:47 pass2] pass2: 3470 / 3521 (98.6%)  rate 0.20/s (last 10 min 0.22/s)  ETA this pass 4 min | all passes ~3.8 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 34, 'kept_q_cap_time': 75, 'kill': 3356} | free disk 134 GB
+  [12:49 pass2] pass2: 3502 / 3521 (99.5%)  rate 0.20/s (last 10 min 0.22/s)  ETA this pass 1 min | all passes ~3.8 h | this session: {'kept_cap_time': 5, 'kept_gb_complete': 35, 'kept_q_cap_time': 75, 'kill': 3387} | free disk 134 GB
+  pass2: session finished in 4.9 h wall: {'kept_cap_time': 5, 'kept_gb_complete': 37, 'kept_q_cap_time': 76, 'kill': 3403} (killed workers 0, recycled 1, largest worker memory 984 MB)
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills6.txt.gz : 516925 patterns   content SHA-256 5f5241b8700698a15877aebbeb439653b6e29f8688f8422e943a488757319b9e   (local .gz file hash 9cf5bff4be5c981ecf99fc8b0b0548d7a340041606f0233d1c62a13a67dde2d0, not comparable across machines)
+  L6.txt        : 20305 patterns   content SHA-256 fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b   (file hash fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b)
+  recipes6.jsonl: 0 recipes    content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855   (file hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+  stored certificates: 516925 in certs6\ (49.80 GB on disk); recipe-only: 0
+
+========================================================================
+PASS 3  independent re-check (p04_verify6.py, separate program; its own log: .\p04_verify6.log)
+========================================================================
+  running: C:\Users\bakea\anaconda3\envs\c7\python.exe "C:\Users\bakea\Desktop\big money problems\Erdős 132\P04\p04_verify6.py" --dir "C:\Users\bakea\Desktop\big money problems\Erdős 132\P04" --workers 7 --ram-gb 7.0
+  p04_verify6.py result: PASS
+  verified kills: 516925 (stored 516925, from recipes 0); certificates failing: 0
+  [OK]   kill list: pass 3 content hash 5f5241b8700698a15877aebbeb439653b6e29f8688f8422e943a488757319b9e = this script's
+  [OK]   L6       : pass 3 content hash fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 4611686018427387847 and mod 9223372036854775783 (2^62-57, 2^63-25), cap 15 s each, for all 20305 kept patterns; already done: 0
+  [15:04 pass4a] 7247 / 20305
+  [15:06 pass4a] 10836 / 20305
+  [15:08 pass4a] 14600 / 20305
+  [15:10 pass4a] 16702 / 20305
+  [15:12 pass4a] 18363 / 20305
+  [15:14 pass4a] 20014 / 20305
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261129): 1000 patterns, already done 0
+  [15:17 pass4b] 995 done
+  E1 sample: {'gb_complete': 989, 'hard_timeout': 9, 'kill': 2} ; mean 0.86 s per pattern (95% CI 0.63..1.10) -> all 20305 kept patterns: 41 min wall
+  -> within 8 h (and the 40 h total): running E1 on ALL kept patterns
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on all kept patterns: 20305 patterns, already done 1000
+  [15:19 pass4b] 7262 done
+  [15:21 pass4b] 9625 done
+  [15:23 pass4b] 11590 done
+  [15:25 pass4b] 13122 done
+  [15:27 pass4b] 13544 done
+  [15:29 pass4b] 14193 done
+  [15:31 pass4b] 15406 done
+  [15:33 pass4b] 16306 done
+  [15:35 pass4b] 16736 done
+  [15:37 pass4b] 17073 done
+  [15:39 pass4b] 17627 done
+  [15:41 pass4b] 18122 done
+  [15:43 pass4b] 18545 done
+  [15:45 pass4b] 19008 done
+  [15:47 pass4b] 19073 done
+  [15:49 pass4b] 19294 done
+  [15:51 pass4b] 19476 done
+  [15:53 pass4b] 19744 done
+  [15:55 pass4b] 19840 done
+  [15:57 pass4b] 20091 done
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status6.tsv   : 537230 lines + header   content SHA-256 98514fae316976a5728d3f90ccd85a049f8395c3cd8f28151ffb1541c9405419   (file hash 98514fae316976a5728d3f90ccd85a049f8395c3cd8f28151ffb1541c9405419)
+  L6_labels.tsv : 20305 lines + header   content SHA-256 f3e112b5a493cb37302880ceaf21ccb39b4bd01f62bb6e75569e1d2fb197ebfc   (file hash f3e112b5a493cb37302880ceaf21ccb39b4bd01f62bb6e75569e1d2fb197ebfc)
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 6)
+========================================================================
+  patterns tested: 537230   (SzO Table 9, #CGM at n = 6: 537,230)
+  KILL_CERT      :  516925   (certificate verified in pass 3)
+  kept (|L6|)    :   20305   (SzO Table 9, '#CGM up to (5)' at n = 6: 20,229; difference +76)
+    SURV_PROVED_Q:   20013   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :     208   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :      84
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          3 |         7 |          0 |      7 |        7 |       0 |         0
+          4 |      4939 |       4835 |    104 |      104 |       0 |         0
+          5 |    117807 |     116298 |   1509 |     1509 |       0 |         0
+          6 |    414477 |     395792 |  18685 |    18393 |     208 |        84
+
+  UNDECIDED by final pipeline outcome: {'kept_q_cap_time': 76, 'kept_cap_time': 1, 'kept_gb_complete': 7} ; by mod-p triage: {'kill': 76, 'cap_time': 1, 'gb_complete': 7}
+  UNDECIDED where E1 over Q found a constant (1 in the ideal, but NO checked certificate, so kept): 69
+  positive controls in this pattern list: 341, killed: 0  (pass 0 checked all 341)
+  wall time per pass on this PC: pass0 0 min, pass1 11.7 h, pass2 4.9 h, pass3 2.2 h, pass4 57 min
+  summary6.json written (content SHA-256 2d6f7167e399b96acfb65e7d689209ee353b35eb9e7a1bea9b4a5be11d8d0d44   (file hash 2d6f7167e399b96acfb65e7d689209ee353b35eb9e7a1bea9b4a5be11d8d0d44))
+  keep-awake: released
+RESULT: PASS

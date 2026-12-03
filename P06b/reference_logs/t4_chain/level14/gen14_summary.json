@@ -1,0 +1,18 @@
+{
+ "C_content_sha256": "23cb4a84907e3a125322f85f2df405c2c8bf1df282b431487d75b577097df635",
+ "C_lines_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "by_colours": {},
+ "controls": null,
+ "engine": "p06b_gen.py",
+ "input": "/home/claude/clean/Erdos 132/P06b/recert13/L13_v2.txt",
+ "input_content_sha256": "fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17",
+ "level": 14,
+ "n_C": 0,
+ "n_input": 3,
+ "stats": {
+  "candidates": 18,
+  "rejected_signature": 18
+ },
+ "szo_C": 0,
+ "wall_s": 0.6690852642059326
+}

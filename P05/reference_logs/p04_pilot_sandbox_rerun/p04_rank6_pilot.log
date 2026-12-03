@@ -1,0 +1,340 @@
+========================================================================
+p04_rank6.py  (Erdos #132, worker prompt P04, task T1)  mode: PILOT
+started  : 2026-11-28 20:32:30
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint: 0.9.0
+psutil   : 7.2.2
+sympy    : not installed
+numpy    : 2.5.3
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text; file SHA-256 = bytes on disk):
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p04_rank6.py       content f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3  file f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_hashes.py      content e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee  file e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  log file: /home/claude/sbx/Erdős 132/P04/pilot/p04_rank6_pilot.log (appended on every start)
+  keep-awake: not Windows, nothing to do
+
+========================================================================
+INPUT
+========================================================================
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba   (local .gz file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802, not comparable across machines)
+  [OK]   C6 content hash = 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba (the orchestrator's value)
+  [OK]   |C6| = 537,230, sorted, no duplicates
+  L5.txt: content SHA-256 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794   (file hash 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794)
+  controls6.txt: content SHA-256 748d263455800aafc26255a74c9fea1661994af1134dad4084a6e5069b873055   (file hash b7970f674e3aeb8c3482d521c13514af061bb7f5143fc34f04a8ab55e869ec4f) ; 341 control patterns
+  [OK]   341 positive-control patterns, all in C6
+  p03_core.py in P04 is identical to the P03 copy
+  p03_cert_check.py in P04 is identical to the P03 copy
+  chunks: 1075 fixed chunks of C6 (chunk j = every 1075th pattern of the sorted list, starting at j)
+  PILOT: chunks c0000, c0537 -> 1000 patterns (2 of them positive controls)
+
+========================================================================
+SETUP
+========================================================================
+  PILOT stores certificates with policy S3 (recipes above 300 KB), so that the recipe path is
+  tested on this PC too.  The policy the FULL run would choose on this disk:
+  storage need, P03 bench on this PC (upper 95% bounds): S1 (keep all certificates) 54.8 GB, S3 (recipes above 300 KB) 14.5 GB
+  free disk space on this drive: 32.2 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: NONE (not enough disk space: the full run would refuse to start)
+  run folder: /home/claude/sbx/Erdős 132/P04/pilot
+  workers 2, RAM budget 4.0 GB in total (per worker: hard limit 2048 MB, a task stops if it grows by 1434 MB)
+  storage policy: S3 (S3 threshold 300000 bytes gzip)
+  free disk: 32.2 GB
+
+========================================================================
+PASS 0  the 341 positive controls (exact planar sets: must NEVER be killed)
+========================================================================
+  outcomes: {'kept_cap_time': 4, 'kept_gb_complete': 337}
+  [OK]   no positive control was killed
+  [OK]   the mod-p triage never said 'kill' for a control
+
+========================================================================
+PASS 1  E2 pipeline, budget 10 s per system (hard limit 60 s), 2 workers
+========================================================================
+  pass1: 1000 systems in 2 chunks; already done: 0 systems (0 chunks finished)
+  [20:35 pass1] pass1: 322 / 1000 (32.2%)  rate 2.68/s (last 10 min 2.68/s)  ETA this pass 4 min | all passes ~32 min | this session: {'kept_gb_complete': 16, 'kept_q_cap_time': 5, 'kill': 301} | free disk 32 GB
+  [20:37 pass1] pass1: 479 / 1000 (47.9%)  rate 1.99/s (last 10 min 1.31/s)  ETA this pass 7 min | all passes ~37 min | this session: {'kept_gb_complete': 22, 'kept_q_cap_time': 8, 'kill': 449} | free disk 32 GB
+  [20:39 pass1] pass1: 782 / 1000 (78.2%)  rate 2.17/s (last 10 min 1.92/s)  ETA this pass 2 min | all passes ~30 min | this session: {'kept_gb_complete': 33, 'kept_q_cap_time': 11, 'kill': 738} | free disk 32 GB
+  pass1: session finished in 8 min wall: {'kept_gb_complete': 43, 'kept_q_cap_time': 13, 'kill': 944} (killed workers 0, recycled 0, largest worker memory 373 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s
+========================================================================
+  pass 1 took 8 min wall; 13 systems go to pass 2: {'kept_q_cap_time': 13}
+  projection: pass 2 at most 15 min (every system using its full 120 s), pass 3 ~5 min, pass 4 at most ~4.2 h -> total at most 4.6 h (rule: <= 40 h)
+  13 systems, budget 120 s each (hard limit 300 s)
+  pass2: 13 systems in 1 chunks; already done: 0 systems (0 chunks finished)
+  [20:42 pass2] pass2: 7 / 13 (53.8%)  rate 0.06/s (last 10 min 0.06/s)  ETA this pass 2 min | all passes ~4.3 h | this session: {'kill': 7} | free disk 32 GB
+  [20:44 pass2] pass2: 11 / 13 (84.6%)  rate 0.05/s (last 10 min 0.03/s)  ETA this pass 1 min | all passes ~4.3 h | this session: {'kept_q_cap_time': 1, 'kill': 10} | free disk 32 GB
+  pass2: session finished in 5 min wall: {'kept_q_cap_time': 1, 'kill': 12} (killed workers 0, recycled 0, largest worker memory 91 MB)
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills6.txt.gz : 956 patterns   content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7   (local .gz file hash 6e1ac4fd6231579cd3a14c35a091f91acb08ca8cd51c5cfd4fb5179b58f94021, not comparable across machines)
+  L6.txt        : 44 patterns   content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd   (file hash 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd)
+  recipes6.jsonl: 97 recipes    content SHA-256 c626f853fa343de42ddc54139ea372ed91fd56974c2db287f714af16ca43c344   (file hash c626f853fa343de42ddc54139ea372ed91fd56974c2db287f714af16ca43c344)
+  stored certificates: 859 in certs6\ (0.03 GB on disk); recipe-only: 97
+
+========================================================================
+PASS 3  independent re-check (p04_verify6.py, separate program; its own log: pilot/p04_verify6.log)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/sbx/Erdős 132/P04/p04_verify6.py" --dir "/home/claude/sbx/Erdős 132/P04/pilot" --workers 2 --ram-gb 4.0
+  p04_verify6.py result: PASS
+  verified kills: 956 (stored 859, from recipes 97); certificates failing: 0
+  [OK]   kill list: pass 3 content hash 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7 = this script's
+  [OK]   L6       : pass 3 content hash 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 4611686018427387847 and mod 9223372036854775783 (2^62-57, 2^63-25), cap 15 s each, for all 44 kept patterns; already done: 0
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261129): 44 patterns, already done 0
+  E1 sample: {'gb_complete': 43, 'kill': 1} ; mean 0.18 s per pattern (95% CI 0.09..0.28) -> all 44 kept patterns: 0 min wall
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status6.tsv   : 1000 lines + header   content SHA-256 cc7af6cd8d8e9983abd470a20da858b9af4a0de6020af86ba60d60c536203cce   (file hash cc7af6cd8d8e9983abd470a20da858b9af4a0de6020af86ba60d60c536203cce)
+  L6_labels.tsv : 44 lines + header   content SHA-256 03754d9dbd1ce6238108ad7c06e51cf4dad09c79582eb119a75b528b7255f5f1   (file hash 03754d9dbd1ce6238108ad7c06e51cf4dad09c79582eb119a75b528b7255f5f1)
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 6)  --  PILOT (2 chunks only; numbers are NOT the level-6 result)
+========================================================================
+  patterns tested: 1000 (pilot)
+  KILL_CERT      :     956   (certificate verified in pass 3)
+  kept (|L6|)    :      44   
+    SURV_PROVED_Q:      43   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :       0   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :       1
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          3 |         1 |          0 |      1 |        1 |       0 |         0
+          4 |         3 |          3 |      0 |        0 |       0 |         0
+          5 |       212 |        205 |      7 |        7 |       0 |         0
+          6 |       784 |        748 |     36 |       35 |       0 |         1
+
+  UNDECIDED by final pipeline outcome: {'kept_q_cap_time': 1} ; by mod-p triage: {'kill': 1}
+  UNDECIDED where E1 over Q found a constant (1 in the ideal, but NO checked certificate, so kept): 1
+  positive controls in this pattern list: 2, killed: 0  (pass 0 checked all 341)
+  wall time per pass on this PC: pass0 1 min, pass1 8 min, pass2 5 min, pass3 7 min, pass4 0 min
+  summary6.json written (content SHA-256 ee0d67d8fe33268e51c130c903c99634b66a631075cd743317273f0363a59487   (file hash ee0d67d8fe33268e51c130c903c99634b66a631075cd743317273f0363a59487))
+
+========================================================================
+PILOT -> PROJECTION FOR THE FULL RUN (537,230 systems, 2 workers on this PC)
+========================================================================
+  pass 1: mean 0.917 s per system (95% CI 0.801..1.042) -> 68.4 h (CI 59.8 h..77.7 h); measured throughput -> 68.6 h
+  pass 2: 13 of 1000 pilot systems (1.30%) -> ~6983 systems; pilot mean 43.1 s per system -> 41.8 h
+          P03 bench data on this PC (1200 systems, cap 60 s): 0.42% need pass 2, mean 60.2 s -> 18.7 h
+          worst case (the larger fraction, every system using its full 120 s): 130.9 h
+  pass 3: pilot checker CPU 172 s for all 956 certificates; this pilot's pass 3 (S3): 33 s stored + 698 s regenerating 97 recipes -> full run S1: 14.2 h, S3: 60.0 h
+  pass 4: (a) two primes 31 min; (b) E1 on all kept ~35 min (run on all only if <= 8 h)
+
+  storage: 956 kills in the pilot (95.60%), mean certificate 94 KB (gzip)
+    S1 (all certificates): 48.2 GB (95% CI 40.5..56.4 GB)   [P03 bench: 47.2 GB, upper 54.8 GB]
+    S3 (recipes above 300 KB): 13.8 GB (upper 15.6 GB)        [P03 bench: 12.9 GB, upper 14.5 GB]
+  storage need, P03 bench on this PC (upper 95% bounds): S1 (keep all certificates) 54.8 GB, S3 (recipes above 300 KB) 14.5 GB
+  free disk space on this drive: 32.1 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: NONE (not enough disk space: the full run would refuse to start)
+
+  PROJECTED FULL RUN on this PC (2 workers), storage policy None:
+    pass 1 68.6 h | pass 2 41.8 h (worst case 130.9 h) | pass 3 60.0 h | pass 4 1.1 h
+    TOTAL about 171.5 h  (with the pass-2 worst case: 260.6 h)   rule: <= 40 h -> ABOVE the rule
+
+PILOT FINISHED. Do NOT start the full run (--go) until the orchestrator says GO.
+RESULT: PASS

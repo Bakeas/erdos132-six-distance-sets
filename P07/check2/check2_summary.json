@@ -1,0 +1,204 @@
+{
+ "certificates": 527992,
+ "cpu_seconds": 16859.0,
+ "design": "A",
+ "lists": {
+  "L6_v3": {
+   "n": 20229,
+   "sha": "171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67"
+  },
+  "L7_v2": {
+   "n": 4667,
+   "sha": "89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8"
+  },
+  "kills4": {
+   "n": 1,
+   "sha": "2f1ab4cf0adb400efabfa05a6c1ca3791de7c1d2edadfba882dc9c8dba1992bb"
+  },
+  "kills5": {
+   "n": 271,
+   "sha": "730f82188656cfb153b3be9aa1b66b308a0841e5d547fa65d3725db47421b77d"
+  }
+ },
+ "mode": "go",
+ "per_source": {
+  "P03 level-5 expanded (cof)": {
+   "bytes": 22409300,
+   "certs": 272,
+   "cpu": 2.3125,
+   "files": 1,
+   "ok": 272
+  },
+  "P04 full run": {
+   "bytes": 125828822770,
+   "certs": 516925,
+   "cpu": 16416.0625,
+   "files": 1146,
+   "ok": 516925
+  },
+  "P04 full run (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P05 recert6": {
+   "bytes": 5855038852,
+   "certs": 75,
+   "cpu": 253.375,
+   "files": 75,
+   "ok": 75
+  },
+  "P06 full run": {
+   "bytes": 1311615151,
+   "certs": 10065,
+   "cpu": 173.34375,
+   "files": 32,
+   "ok": 10065
+  },
+  "P06 full run (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06 pilot7": {
+   "bytes": 49441585,
+   "certs": 623,
+   "cpu": 7.109375,
+   "files": 2,
+   "ok": 623
+  },
+  "P06 pilot7 (recipes)": {
+   "bytes": 37464205,
+   "certs": 31,
+   "cpu": 3.984375,
+   "files": 0,
+   "ok": 31
+  },
+  "P06 recert6b": {
+   "bytes": 12752293,
+   "certs": 1,
+   "cpu": 2.8125,
+   "files": 1,
+   "ok": 1
+  },
+  "P06b pilot8": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 2,
+   "ok": 0
+  },
+  "P06b pilot8 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b pilot9": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 2,
+   "ok": 0
+  },
+  "P06b pilot9 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank10": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank10 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank11": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank11 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank12": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank12 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank13": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank13 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank8": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank8 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  },
+  "P06b rank9": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 32,
+   "ok": 0
+  },
+  "P06b rank9 (recipes)": {
+   "bytes": 0,
+   "certs": 0,
+   "cpu": 0.0,
+   "files": 0,
+   "ok": 0
+  }
+ },
+ "rejected": [],
+ "result": "PASS",
+ "wall_seconds": 2932.893304347992
+}

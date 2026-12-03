@@ -1,0 +1,6 @@
+== 001102334545342 replay-normal-RAB
+{"method": "replay-normal-RAB", "t_modp": 0.07282808699994803, "modp_status": "kill", "t_replay": 50.59239491200003, "need": 74, "basis_modp": 96, "lm_mismatch": 0, "max_terms": 721, "t_cert": 163.95441711, "status": "fail", "why": "certificate text too large (968251432 bytes)", "t": 214.61966187500002, "cert_len": null, "maxrss_mb": 2526.28515625}
+exit 0
+== 001123230231245 replay-normal-RAB
+{"method": "replay-normal-RAB", "t_modp": 0.04650856000000658, "modp_status": "kill", "t_replay": 27.211715570000024, "need": 82, "basis_modp": 104, "lm_mismatch": 0, "max_terms": 721, "t_cert": 98.90408967799999, "status": "fail", "why": "certificate text too large (832656635 bytes)", "t": 126.162348296, "cert_len": null, "maxrss_mb": 2233.8125}
+exit 0

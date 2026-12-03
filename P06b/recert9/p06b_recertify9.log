@@ -1,0 +1,139 @@
+========================================================================
+p06b_recertify.py --level 9  (Erdos #132, worker prompt P06b, T1/T4)
+started  : 2026-12-01 02:03:30
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p06b_util.py           0765659ba24f7cb9eff407b260763e688318d94b8e5d87d71992d52ce64c99aa
+  p06b_rankn.py          2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a
+  p06b_verifyn.py        d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p06b_regenn.py         1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06b_recertify.py      d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139
+  p06b_verify_recert.py  8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf
+  p06b_gen.py            a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7
+  p06b_gen_validate.py   8296a864ad98058e10228a233859a56f0d5b8d4604340ebdf6f170760cab1745
+  p06b_chain.py          ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8
+  p06b_controls.py       4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8
+  p06b_checker_tests.py  7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  [OK]   p03_core.py, p03_cert_check.py, p05_engine.py and p06_engine.py are the unchanged P03/P05/P06 files (content hashes)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+
+========================================================================
+INPUT
+========================================================================
+  [OK]   summary9.json: level 9, pass 3 (engine-free re-check) PASS
+  [OK]   L9.txt content SHA-256 6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e = summary9.json
+  [OK]   status9.tsv content SHA-256 6d09e2b4814d5b83a2516a9c224d7322095684aff731ca529166335253abf7a6 = summary9.json
+  [OK]   kills9.txt.gz content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = summary9.json
+  [OK]   controls9.txt content hash (157 controls)
+  base list L9.txt: 635 patterns; labels {'SURV_PROVED_Q': 635}
+  stage 1 (E1 upgrade) targets: 0 (SURV_3PRIMES 0, UNDECIDED without an E1 constant 0)
+  UNDECIDED with an E1 constant (stage 2 targets in any case): 0 []
+  [OK]   base_list.txt in the output folder = L9.txt (content hash)
+
+========================================================================
+STAGE 1  survivor upgrade: E1 (python-flint Buchberger over Q) with a longer time limit
+========================================================================
+  0 targets, cap 180 s per pattern (hard stop by the pool), 7 workers -> at most 0 s (rule: <= 1.5 h)
+  stage 1 results: {} -> upgraded to SURV_PROVED_Q: 0; new E1 constants (stage-2 targets): 0
+
+========================================================================
+STAGE 2  certificates for the UNDECIDED patterns (every method is its own task with its own time limit)
+========================================================================
+  0 targets: []
+  budget 300 s per pattern, 7 workers, 7.0 GB in total; methods in this order (share of the remaining time):
+    replay-normal-RABQ (25%), replay-normal-RABQ-p2 (10%), replay-sugar-RABQ (10%), replay-normal-RAB (15%), replay-normal-RAB-p2 (10%), replay-sugar-RAB (10%), q-normal-RABQ (10%), q-sugar-reduced-RAB (10%)
+  projection (every target using its full budget): 0 s  (rule: <= 8 h)
+  already done: 0 of 0
+
+========================================================================
+LISTS (this script's own result; the independent re-check must reproduce them)
+========================================================================
+  kills9_add.txt: 0 patterns   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L9_v2.txt: 635 patterns   content SHA-256 6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e   (= 635 - 0)
+  [OK]   no control among the new kills
+
+========================================================================
+INDEPENDENT RE-CHECK: p06b_verify_recert.py (separate program; its own log in C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\recert9)
+========================================================================
+  running: C:\Users\bakea\anaconda3\envs\c7\python.exe "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\p06b_verify_recert.py" --dir "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\recert9" --workers 7
+  p06b_verify_recert.py: PASS ; verified kills 0 ; certificates failing 0
+  [OK]   the independent re-check passed
+  [OK]   kills9_add.txt: re-check content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = this script's
+  [OK]   L9_v2.txt: re-check content hash 6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e = this script's
+  L9_v2_labels.tsv: 635 lines + header   content SHA-256 f314b4c394b66a1cec924acfdc5d5ab5f326065564ca2eedef0bf2e15401ca1b
+  upgrade9.tsv: 0 lines + header   content SHA-256 76f0c54cfab8b5d88461c866e99edf28b9167230641f931c8406b5cbfe63bec7
+  recert9.tsv: 0 lines + header   content SHA-256 439ef110fbeb804dfd1d0b5c2dd4eed6f204b44b2b65e7a132715be2cd2e2484
+
+  SUMMARY (level 9)
+    stage 1: 0 targets -> {}
+    stage 2: 0 targets -> 0 newly verified kills; outcomes {}
+    |L9_v2.txt| = 635   (SzO Table 9 has no '#CGM up to (5)' count at n = 9; their #CGM at n = 9 is 635)
+    labels: {'SURV_PROVED_Q': 635}
+    by number of colours: {4: {'SURV_PROVED_Q': 4}, 5: {'SURV_PROVED_Q': 53}, 6: {'SURV_PROVED_Q': 578}}
+
+========================================================================
+COMPARISON WITH SZO TABLE 9 (level 9) -- numbers only, not interpreted
+========================================================================
+  - |C9| = 635 (SzO Table 9, #CGM at n = 9: 635)
+  - |L9_v2| = 635 (SzO Table 9 gives no '#CGM up to (5)' count at n = 9; see P06b_report.md, T4, for what their #CGM at n = 10 is compared with)
+  - labels: {'SURV_PROVED_Q': 635}
+  - fully decided in our sense (every kept pattern SURV_PROVED_Q): YES; SURV_PROVED_Q rests on python-flint: [GAP]
+  - seeded sample of 0 level-9 kills (seed 20261201) for the second certificate path: second_path_sample200_L9.txt (content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+  [OK]   no red flags (0)
+  keep-awake: released
+RESULT: PASS

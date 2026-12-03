@@ -1,0 +1,38 @@
+{
+ "L6_v2_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "budget_s": 300.0,
+ "by_method": {
+  "replay-normal-RAB": 13
+ },
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p05_engine.py": "ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874",
+  "p05_gen.py": "9f17a588f0cade3682e38e954e61c1688ca9b139b8b740f7c162c3e14acf581a",
+  "p05_gen_ref.py": "036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c",
+  "p05_l6_analysis.py": "c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138",
+  "p05_recertify.py": "99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e",
+  "p05_util.py": "79e200245e13974e284819a112865617e622db422013f6861322a2c015439092",
+  "p05_verify_recert.py": "f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345"
+ },
+ "finished": "2026-11-28 21:26:24",
+ "kills_add_content_sha256": "36cf0920879a38351fc997758207ff2ff07ec49fa2286224bcd07747d951dadf",
+ "n_L6_v2": 0,
+ "n_base": 13,
+ "new_kills": 13,
+ "outcomes": {
+  "cert_ok": 13
+ },
+ "source": {
+  "L6_content_sha256": "36cf0920879a38351fc997758207ff2ff07ec49fa2286224bcd07747d951dadf",
+  "L6_path": null,
+  "mode": "test",
+  "targets_file": "/home/claude/sbx/t2_pass2_targets.txt"
+ },
+ "targets": 13,
+ "verify": {
+  "n_failed": 0,
+  "n_verified": 13,
+  "result": "PASS"
+ }
+}

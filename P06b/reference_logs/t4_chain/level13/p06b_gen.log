@@ -1,0 +1,56 @@
+========================================================================
+p06b_gen.py --level 13  (Erdos #132, worker prompt P06b, task T3)
+started  : 2026-11-30 21:04:19
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p06b_util.py           0765659ba24f7cb9eff407b260763e688318d94b8e5d87d71992d52ce64c99aa
+  p06b_rankn.py          2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a
+  p06b_verifyn.py        d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p06b_regenn.py         1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06b_recertify.py      d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139
+  p06b_verify_recert.py  8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf
+  p06b_gen.py            a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7
+  p06b_gen_validate.py   8296a864ad98058e10228a233859a56f0d5b8d4604340ebdf6f170760cab1745
+  p06b_chain.py          ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8
+  p06b_controls.py       4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8
+  p06b_checker_tests.py  7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   L12_v2.txt (content SHA-256 0ad687526380688862d78590597207688919c8c708cf74d87acd1b64cd0bd26b) is the list recomputed by the engine-free re-check (recert12/verify_recert_summary.json: PASS)
+  [OK]   L12_v2.txt: content hash = recert12_summary.json, whose re-check passed
+  [OK]   the level-12 run (rank12/summary12.json) is a FULL run, its pass 3 passed, and its L12.txt is the base of the recertification
+  L_12 = /home/claude/clean/Erdos 132/P06b/recert12/L12_v2.txt (15 patterns)  [recert12/L12_v2.txt (re-check PASS) from the full level-12 run rank12/summary12.json]
+  [OK]   controls13.txt: 3 control patterns, content SHA-256 fb0a3f12f5be5950... (the shipped file)
+  generator: this file's own generator (plain Python)
+  keep-awake: not Windows, nothing to do
+  input: /home/claude/clean/Erdos 132/P06b/recert12/L12_v2.txt  (15 patterns of 12 points; content SHA-256 0ad687526380688862d78590597207688919c8c708cf74d87acd1b64cd0bd26b)
+  [OK]   input: sorted, distinct, 66 entries each
+  [OK]   every input pattern is canonical (own recursive canonical form; 1 s)
+  [OK]   extension table state.pickle unchanged since it was built (61 prefixes, 92 columns; 0 s)
+  1 chunks of up to 25 parents; already done: 0
+  generation: 1 s wall this session (1 workers)
+  [OK]   per-parent counts for all 15 parents
+  [OK]   sum of per-parent counts = 3 children
+  [OK]   the children are sorted and distinct
+  [OK]   every child has 78 entries
+  C13.txt.gz: 3 patterns   content SHA-256 a32230d8b69904d0f35b0de5d7036b36e27b24f1aa5b09e087e28bbd364a4b04   (local .gz file hash df6c88dbd3ae608ab749ad2f7d00b1eb29ba358b8ba18a5b96b78621b79aeb62, not comparable across machines)
+  (pattern lines only, without the 3 header lines: content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17)
+  by number of colours: {6: 3}
+  statistics: {'candidates': 198, 'children': 3, 'rejected_not_canonical': 3, 'rejected_signature': 192}
+  per-parent child counts: 12 parents with 0 children; max 1; full table in perparent13.tsv (content SHA-256 91133a07f9dfdcf032981c6ca5fe971c17f9c96a293c150af0f90a6c347cee47)
+  [OK]   every control pattern of controls13.txt (3) is in the output (0 missing)
+
+  RESULT (numbers only)
+  |L_12| = 15;  |C13| = 3   (SzO Table 9, #CGM at n = 13: 3)
+  total wall time 2 s
+RESULT: PASS

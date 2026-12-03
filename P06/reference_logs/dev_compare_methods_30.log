@@ -1,0 +1,30 @@
+{"p": "001012021324514254413", "triage": "kill", "t_tri": 0.04, "replay-normal-RAB": ["cert_ok", 0.36, 816131, 2122962], "t_factor": 0.07, "replay-normal-RABQ": ["cert_ok", 1.07, 463272, 1076280], "q-normal-RABQ": ["cert_ok", 3.14, 463272, 1076280]}
+{"p": "001102234532541335544", "triage": "kill", "t_tri": 0.03, "replay-normal-RAB": ["cert_ok", 0.1, 9413, 59109], "replay-normal-RABQ": ["cert_ok", 0.09, 9413, 59109], "q-normal-RABQ": ["cert_ok", 0.09, 9413, 59109]}
+{"p": "001023032110404410350", "triage": "gb_complete", "t_tri": 0.03}
+{"p": "001102234032042551144", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.13, 108152, 409900], "t_factor": 0.03, "replay-normal-RABQ": ["cert_ok", 0.11, 79106, 204782], "q-normal-RABQ": ["cert_ok", 0.22, 79106, 204782]}
+{"p": "001102120342325432525", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.09, 18941, 84537], "replay-normal-RABQ": ["cert_ok", 0.13, 18941, 84537], "q-normal-RABQ": ["cert_ok", 0.11, 18941, 84537]}
+{"p": "001012021340325430522", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.07, 10100, 54542], "replay-normal-RABQ": ["cert_ok", 0.08, 10100, 54542], "q-normal-RABQ": ["cert_ok", 0.11, 10100, 54542]}
+{"p": "001012021324503254301", "triage": "kill", "t_tri": 0.03, "replay-normal-RAB": ["cert_ok", 0.14, 12496, 83580], "replay-normal-RABQ": ["cert_ok", 0.13, 12496, 83580], "q-normal-RABQ": ["cert_ok", 0.12, 12496, 83580]}
+{"p": "001012113434051345002", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.09, 24280, 88815], "replay-normal-RABQ": ["cert_ok", 0.11, 24280, 88815], "q-normal-RABQ": ["cert_ok", 0.12, 24280, 88815]}
+{"p": "001102233432435445500", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 1.57, 4970608, 11645229], "t_factor": 0.18, "replay-normal-RABQ": ["cert_ok", 0.54, 205585, 493727], "q-normal-RABQ": ["cert_ok", 0.38, 205585, 493727]}
+{"p": "001023032414505154505", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.06, 2560, 23506], "replay-normal-RABQ": ["cert_ok", 0.12, 2560, 23506], "q-normal-RABQ": ["cert_ok", 0.1, 2560, 23506]}
+{"p": "000012034121514340321", "triage": "gb_complete", "t_tri": 0.01}
+{"p": "000012023041325432324", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.05, 3545, 22663], "replay-normal-RABQ": ["cert_ok", 0.06, 3545, 22663], "q-normal-RABQ": ["cert_ok", 0.06, 3545, 22663]}
+{"p": "001102132431420445533", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.09, 14547, 72922], "replay-normal-RABQ": ["cert_ok", 0.11, 14547, 72922], "q-normal-RABQ": ["cert_ok", 0.12, 14547, 72922]}
+{"p": "001012130213204430055", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.04, 2214, 21523], "replay-normal-RABQ": ["cert_ok", 0.07, 2214, 21523], "q-normal-RABQ": ["cert_ok", 0.06, 2214, 21523]}
+{"p": "001012021342534452431", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 2.42, 4668778, 10589287], "t_factor": 0.03, "replay-normal-RABQ": ["cert_ok", 0.19, 112431, 293726], "q-normal-RABQ": ["cert_ok", 0.2, 112431, 293726]}
+{"p": "001023102420433335252", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.03, 6772, 33968], "replay-normal-RABQ": ["cert_ok", 0.04, 6772, 33968], "q-normal-RABQ": ["cert_ok", 0.04, 6772, 33968]}
+{"p": "001023101411050240253", "triage": "gb_complete", "t_tri": 0.05}
+{"p": "001102123421431225544", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.07, 18346, 84003], "replay-normal-RABQ": ["cert_ok", 0.09, 18346, 84003], "q-normal-RABQ": ["cert_ok", 0.11, 18346, 84003]}
+{"p": "000012023041532432155", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.07, 12603, 62312], "replay-normal-RABQ": ["cert_ok", 0.08, 12603, 62312], "q-normal-RABQ": ["cert_ok", 0.09, 12603, 62312]}
+{"p": "000011101234215432513", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.09, 10226, 62334], "replay-normal-RABQ": ["cert_ok", 0.1, 10226, 62334], "q-normal-RABQ": ["cert_ok", 0.11, 10226, 62334]}
+{"p": "001012021321345231543", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.11, 45868, 228409], "t_factor": 0.04, "replay-normal-RABQ": ["cert_ok", 0.11, 10687, 72968], "q-normal-RABQ": ["cert_ok", 0.12, 10687, 72968]}
+{"p": "000012132223403355150", "triage": "gb_complete", "t_tri": 0.02}
+{"p": "000012021133452343252", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.03, 1940, 13045], "replay-normal-RABQ": ["cert_ok", 0.04, 1940, 13045], "q-normal-RABQ": ["cert_ok", 0.04, 1940, 13045]}
+{"p": "000011101223405324504", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.07, 8288, 51571], "replay-normal-RABQ": ["cert_ok", 0.11, 8288, 51571], "q-normal-RABQ": ["cert_ok", 0.1, 8288, 51571]}
+{"p": "001012230424235341411", "triage": "gb_complete", "t_tri": 0.03}
+{"p": "001102134031040551122", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.05, 8260, 49837], "replay-normal-RABQ": ["cert_ok", 0.06, 8260, 49837], "q-normal-RABQ": ["cert_ok", 0.07, 8260, 49837]}
+{"p": "001123132420351230154", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.84, 2379339, 5781970], "t_factor": 0.15, "replay-normal-RABQ": ["cert_ok", 3.21, 861344, 1893207], "q-normal-RABQ": ["cert_ok", 3.19, 861344, 1893207]}
+{"p": "001023404541350525103", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.06, 3531, 30738], "replay-normal-RABQ": ["cert_ok", 0.07, 3531, 30738], "q-normal-RABQ": ["cert_ok", 0.08, 3531, 30738]}
+{"p": "001023102421250425303", "triage": "kill", "t_tri": 0.02, "replay-normal-RAB": ["cert_ok", 0.17, 17714, 93650], "replay-normal-RABQ": ["cert_ok", 0.13, 17714, 93650], "q-normal-RABQ": ["cert_ok", 0.12, 17714, 93650]}
+{"p": "000001123412433421425", "triage": "kill", "t_tri": 0.01, "replay-normal-RAB": ["cert_ok", 0.03, 994, 8035], "replay-normal-RABQ": ["cert_ok", 0.04, 994, 8035], "q-normal-RABQ": ["cert_ok", 0.03, 994, 8035]}

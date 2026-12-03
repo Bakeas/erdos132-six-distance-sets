@@ -1,0 +1,52 @@
+========================================================================
+p06b_gen.py --level 14  (Erdos #132, worker prompt P06b, task T3)
+started  : 2026-12-01 03:23:32
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p06b_util.py           0765659ba24f7cb9eff407b260763e688318d94b8e5d87d71992d52ce64c99aa
+  p06b_rankn.py          2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a
+  p06b_verifyn.py        d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p06b_regenn.py         1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06b_recertify.py      d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139
+  p06b_verify_recert.py  8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf
+  p06b_gen.py            a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7
+  p06b_gen_validate.py   8296a864ad98058e10228a233859a56f0d5b8d4604340ebdf6f170760cab1745
+  p06b_chain.py          ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8
+  p06b_controls.py       4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8
+  p06b_checker_tests.py  7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  TEST MODE: input C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\szo_convention\C13_unfiltered.txt, output C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\szo_convention\gen14
+  generator: this file's own generator (plain Python)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+  input: C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\szo_convention\C13_unfiltered.txt  (3 patterns of 13 points; content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17)
+  [OK]   input: sorted, distinct, 78 entries each
+  [OK]   every input pattern is canonical (own recursive canonical form; 1 s)
+  [OK]   extension table state.pickle unchanged since it was built (6 prefixes, 6 columns; 0 s)
+  1 chunks of up to 25 parents; already done: 0
+  generation: 0 s wall this session (1 workers)
+  [OK]   per-parent counts for all 3 parents
+  [OK]   sum of per-parent counts = 0 children
+  [OK]   the children are sorted and distinct
+  [OK]   every child has 91 entries
+  C14.txt.gz: 0 patterns   content SHA-256 f748ac9575f8e34d21ef96d22cb7e51ba637f21d833df767ebd326c7fc4614ba   (local .gz file hash fef26638669d3b2fa1cbf489abd38ebc541a9377c9b5ea9186663232d805e193, not comparable across machines)
+  (pattern lines only, without the 3 header lines: content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+  by number of colours: {}
+  statistics: {'candidates': 18, 'rejected_signature': 18}
+  per-parent child counts: 3 parents with 0 children; max 0; full table in perparent14.tsv (content SHA-256 1225dafea246fdcabe6a37ff978a9a642b2d74801fbe74e668261ac6bfff8ba1)
+
+  RESULT (numbers only)
+  |L_13| = 3;  |C14| = 0   (SzO Table 9, #CGM at n = 14: 0)
+  keep-awake: released
+  total wall time 1 s
+RESULT: PASS

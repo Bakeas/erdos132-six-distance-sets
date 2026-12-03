@@ -1,0 +1,24 @@
+{
+ "C_content_sha256": "56573ba2cc6022a65787c43b817ddbd571f52f30f4dddd580ed8505f3587f27c",
+ "C_lines_sha256": "57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a",
+ "by_colours": {
+  "5": 19,
+  "6": 209
+ },
+ "controls": "controls10.txt",
+ "engine": "p06b_gen.py",
+ "input": "C:\\Users\\bakea\\Desktop\\big money problems\\Erdos 132\\P06b\\recert9\\L9_v2.txt",
+ "input_content_sha256": "6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e",
+ "level": 10,
+ "n_C": 228,
+ "n_input": 635,
+ "stats": {
+  "candidates": 30462,
+  "children": 228,
+  "rejected_heredity": 4,
+  "rejected_not_canonical": 1877,
+  "rejected_signature": 28353
+ },
+ "szo_C": 228,
+ "wall_s": 5.150301694869995
+}

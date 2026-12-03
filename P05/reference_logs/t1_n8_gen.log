@@ -1,0 +1,252 @@
+========================================================================
+p05_gen.py  (Erdos #132, worker prompt P05, task T1)
+started  : 2026-11-28 21:42:44
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : not installed
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           3d2ec0c84361d08a40fe98d167b7963870df1c01d7d2afff4180a30aba649d2c
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  input: ctrlC7.txt  (351 patterns of 7 points; list content SHA-256 ba81c40b06f96555d27459fb4358ea2e35ba8486f9bfe74287a9e8ea4347fb27)
+  relabelling table T_7 built: 351 members x 5040 relabellings -> 1401338 distinct keys, 16.8 MB, 1.1 s
+  351 chunks of up to 1 parents; already done: 0
+  workers: largest memory at the end of a task 76 MB; pool samples 0 MB; reported peak 433 MB (on Linux a spawned worker's reported peak includes its parent's); killed 0
+  generation: 1 s wall this session
+  peak memory of this (main) process: 433 MB
+  [OK]   per-parent counts for all 351 parents
+  [OK]   sum of per-parent counts = 267 children
+  [OK]   the children are sorted and distinct
+  [OK]   every child has 28 entries
+  C8.txt.gz: 267 patterns   content SHA-256 69d4c54d9b1884178357b9d405b989450fed8ea2ce6487f4b3f0755c06e15fe7   (local .gz file hash 6d4b7d7e778a92a3821e16cccb33bb38eea6450365ec468f1e7bdee988a2daf1, not comparable across machines)
+  (pattern lines only, without the 3 header lines: content SHA-256 f262c2a88b7830fbf792f4e6f577d43de56d5993fb3cbfa548223a9bcadcfe65)
+  by number of colours: {4: 11, 5: 94, 6: 162}
+  pruning statistics: {'candidates_complete': 333, 'children': 267, 'parents_with_automorphisms': 42, 'rows_level1': 2077, 'rows_level2': 12348, 'rows_level3': 73638, 'rows_level4': 429780, 'rows_level5': 756340, 'rows_level6': 160490, 'rows_level7': 12449, 'tie_checks': 154}
+  per-parent child counts: 199 parents with 0 children; max 10; full table in perparent8.tsv (content SHA-256 84c7b4da9d492d588d9c11edf97c20088539e1abab420e9d9420e92e59c525af)
+  distribution (children: parents): {0: 199, 1: 92, 2: 33, 3: 12, 4: 9, 5: 4, 7: 1, 10: 1}
+  parents with at least one child (152), as parent:count:
+    000001010201201021100:4  000001010201201033445:5  000001010201201034545:1  000001010201201100223:10  000001010201201120303:7  000001010201201132302:5
+    000001010201201201133:2  000001010201201210314:4  000001010201201231403:1  000001010201201312345:1  000001010201201333445:5  000001010201201343535:3
+    000001010201201344553:1  000001010203344034350:4  000001010203344045351:1  000001010203435043531:1  000001010210022123034:3  000001010210203120304:3
+    000001010210203123031:4  000001010210203132304:1  000001010210203133224:1  000001010212303132304:2  000001010212303133221:3  000001010212303201133:2
+    000001010212303213040:1  000001010212303234130:1  000001010213322213043:1  000001010213322234130:1  000001010220113210312:3  000001010220113213042:2
+    000001010220113231405:2  000001010220113312340:2  000001010220113321431:1  000001010221304312344:1  000001010233344334353:2  000001010233344345350:2
+    000001010233435343530:2  000001010233435345353:1  000001010233435354534:1  000001010234455345433:1  000001021103345034350:2  000001021103345043540:3
+    000001021103345045341:1  000001021112032123024:1  000001021112032132301:4  000001021112032133204:2  000001021112032201143:2  000001021112032210330:3
+    000001021112032231410:2  000001021112032321452:1  000001021113230133201:2  000001021113230210333:1  000001021113230231410:1  000001021113230234113:1
+    000001021121033231412:1  000001021121033321450:1  000001021133345345340:2  000001021133345354530:1  000001021134354345344:1  000001022302320043415:1
+    000001022303240034215:1  000001120313231133241:2  000001120313231210303:2  000001120313231231400:1  000001120313324231403:1  000001120321030231402:1
+    000001122312321321420:1  000001222323420243400:1  000001222323420244332:1  000001222323420423401:1  000001223323242245330:2  000001232423423243420:2
+    000001232423423243520:5  000001232423423322404:3  000001232423423322420:3  000001232423423342321:1  000001232423423423504:1  000001232424352245303:4
+    000001232424352322420:2  000001232424352324204:2  000001232424352423505:1  000001232424530322424:1  000001232424530324200:1  000001232424530423501:1
+    000001234523544324551:1  000011012003245033540:2  000011023403240045251:1  000012013402150031054:1  000012021010223120324:1  000012021010223123021:2
+    000012021010223201340:1  000012021010223213130:2  000012021010223234013:1  000012021010234124421:2  000012021010234143205:1  000012021010234413542:1
+    000012021012332314530:1  000012021033344345350:1  000012023012042142201:2  000012102212301213100:1  000012102212301234030:1  000012102212301313403:1
+    000012102312441214140:1  000012102312441413520:1  000012102314325413523:1  000012120313221201331:1  000012120313221231030:2  000012120313221243130:1
+    000012120313304231303:1  000012120314302201331:1  000012120314302314210:1  000012120314305231030:2  000012120314305341324:1  000012120323103341321:1
+    000012123013224234003:1  000012123313421213100:1  000012123313421314504:1  000012132214301341304:1  000111234124313324120:2  000112121021100345345:4
+    000112121034534354431:2  000112121034534435351:3  000112121034534453530:1  000112121034534453531:1  000112345335441435310:3  000112345335441453501:1
+    000112345335441534402:1  000112345343531453502:1  000123132221310231013:1  001012021103344034341:1  001012021110033103032:1  001012021202211033445:1
+    001012021203344034351:2  001012021203435043532:1  001012021302313032312:1  001012021302314032415:3  001012021302314043525:1  001012100313032203314:1
+    001100223323230323201:1  001100234524353325420:2  001100234532542452351:1  001100234535240425301:1  001101110022334232430:1  001101223323240324201:1
+    001101232432421342301:1  001102120321304231404:2  001102120321304231405:4  001102120321304342515:4  001102120321304453524:1  001102120332415342514:1
+    001102120332415435250:1  001102231434250453410:1
+  total wall time 2 s
+RESULT: PASS

@@ -1,0 +1,745 @@
+========================================================================
+p04_verify6.py  (Erdos #132, worker prompt P04, task T2: independent pass 3)
+started  : 2026-11-28 19:16:24
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no engine code)
+code files (content SHA-256 / file SHA-256):
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | pyflakes==4.1.0
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+
+run folder: /home/claude/ref/Erdős 132/P04/pilot  (mode pilot)
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba  (local file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802)
+  [OK]   C6 content hash is the expected 8f8e8379...0aba
+  [OK]   |C6| = 537,230 distinct patterns
+  pilot: pattern list recomputed here = chunks [0, 537] of 1075 (every 1075-th pattern) -> 1000 patterns
+  [OK]   341 positive controls read
+
+STORED CERTIFICATES: 3 files in certs6\ (0.025 GB)
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+    genuine (000001121334135, 215 steps)                       -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                   -> rejected (inexact division in step 130)
+    divisor of a middle step changed                           -> rejected (inexact division in step 107)
+    divisor 0 in the last step                                 -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                           -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    step refers to itself                                      -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                 -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist           -> rejected (bad pattern string)
+    same certificate for exact planar control 000001010203435  -> rejected (inexact division in step 55)
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+  checking 3 files (0 already checked earlier), 2 worker processes
+  stored certificates: 859 accepted, 0 rejected, check CPU time 30 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   no pattern has two stored certificates
+  [OK]   every stored certificate has the content hash recorded when the kill was made (859 compared)
+
+RECIPES (kills whose certificate was not stored): 97
+  4 batches of up to 25; 4 still to do; regenerating with p04_regen6.py (separate engine processes)
+
+Interrupted (Ctrl+C). Run the same command again to continue.
+RESULT: FAIL interrupted
+========================================================================
+p04_verify6.py  (Erdos #132, worker prompt P04, task T2: independent pass 3)
+started  : 2026-11-28 19:17:21
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no engine code)
+code files (content SHA-256 / file SHA-256):
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | pyflakes==4.1.0
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+
+run folder: /home/claude/ref/Erdős 132/P04/pilot  (mode pilot)
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba  (local file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802)
+  [OK]   C6 content hash is the expected 8f8e8379...0aba
+  [OK]   |C6| = 537,230 distinct patterns
+  pilot: pattern list recomputed here = chunks [0, 537] of 1075 (every 1075-th pattern) -> 1000 patterns
+  [OK]   341 positive controls read
+
+STORED CERTIFICATES: 3 files in certs6\ (0.025 GB)
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+    genuine (000001121334135, 215 steps)                       -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                   -> rejected (inexact division in step 130)
+    divisor of a middle step changed                           -> rejected (inexact division in step 107)
+    divisor 0 in the last step                                 -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                           -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    step refers to itself                                      -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                 -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist           -> rejected (bad pattern string)
+    same certificate for exact planar control 000001010203435  -> rejected (inexact division in step 55)
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+  checking 0 files (3 already checked earlier), 2 worker processes
+  stored certificates: 859 accepted, 0 rejected, check CPU time 30 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   no pattern has two stored certificates
+  [OK]   every stored certificate has the content hash recorded when the kill was made (859 compared)
+
+RECIPES (kills whose certificate was not stored): 97
+  4 batches of up to 25; 4 still to do; regenerating with p04_regen6.py (separate engine processes)
+  [19:22 pass3 recipes] 4 / 4 batches, 332 s
+  recipes: 97 regenerated, checked and hash-matched; 0 failed; CPU 626 s
+  [OK]   every recipe regenerates a certificate that the checker accepts, with the recorded content hash
+  recipe self-test (on the smallest recipe, 001123240555441; at most 120 s per tampered recipe):
+    recipe with one Rabinowitsch factor removed/added       -> rejected
+    recipe with a wrong certificate hash                    -> rejected
+  [OK]   tampered recipes are rejected
+
+KILL LIST AND L6 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 956   content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7
+  L6 = list minus kills: 44   content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  p04_rank6's kills6.txt.gz: content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7 (local file hash 6e1ac4fd6231579cd3a14c35a091f91acb08ca8cd51c5cfd4fb5179b58f94021)
+  p04_rank6's L6.txt       : content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  [OK]   kill list: identical content hash
+  [OK]   L6: identical content hash
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 334.5 s
+RESULT: PASS
+========================================================================
+p04_verify6.py  (Erdos #132, worker prompt P04, task T2: independent pass 3)
+started  : 2026-11-28 19:23:26
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no engine code)
+code files (content SHA-256 / file SHA-256):
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | pyflakes==4.1.0
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+
+run folder: /home/claude/ref/Erdős 132/P04/pilot  (mode pilot)
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba  (local file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802)
+  [OK]   C6 content hash is the expected 8f8e8379...0aba
+  [OK]   |C6| = 537,230 distinct patterns
+  pilot: pattern list recomputed here = chunks [0, 537] of 1075 (every 1075-th pattern) -> 1000 patterns
+  [OK]   341 positive controls read
+
+STORED CERTIFICATES: 3 files in certs6\ (0.025 GB)
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+    genuine (000001121334135, 215 steps)                       -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                   -> rejected (inexact division in step 130)
+    divisor of a middle step changed                           -> rejected (inexact division in step 107)
+    divisor 0 in the last step                                 -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                           -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    step refers to itself                                      -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                 -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist           -> rejected (bad pattern string)
+    same certificate for exact planar control 000001010203435  -> rejected (inexact division in step 55)
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+  checking 0 files (3 already checked earlier), 2 worker processes
+  stored certificates: 859 accepted, 0 rejected, check CPU time 30 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   no pattern has two stored certificates
+  [OK]   every stored certificate has the content hash recorded when the kill was made (859 compared)
+
+RECIPES (kills whose certificate was not stored): 97
+  4 batches of up to 25; 0 still to do; regenerating with p04_regen6.py (separate engine processes)
+  recipes: 97 regenerated, checked and hash-matched; 0 failed; CPU 626 s
+  [OK]   every recipe regenerates a certificate that the checker accepts, with the recorded content hash
+  recipe self-test (on the smallest recipe, 001123240555441; at most 120 s per tampered recipe):
+    recipe with one Rabinowitsch factor removed/added       -> rejected
+    recipe with a wrong certificate hash                    -> rejected
+  [OK]   tampered recipes are rejected
+
+KILL LIST AND L6 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 956   content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7
+  L6 = list minus kills: 44   content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  p04_rank6's kills6.txt.gz: content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7 (local file hash 6e1ac4fd6231579cd3a14c35a091f91acb08ca8cd51c5cfd4fb5179b58f94021)
+  p04_rank6's L6.txt       : content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  [OK]   kill list: identical content hash
+  [OK]   L6: identical content hash
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 2.1 s
+RESULT: PASS

@@ -1,0 +1,132 @@
+p03_n5_certified.py  (Erdos #132, worker prompt P03, task T1)
+Python  : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform: Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint: 0.9.0
+sympy   : 1.14.0 (not used by P03)
+CPU threads reported by os.cpu_count(): 2
+workers = 2, time cap per system = 5.00 s, hard timeout = 60 s, RAM budget 7.0 GB (per worker 3584 MB)
+
+========================================================================
+PART A  orderly generation of patterns with <= 6 colours, n = 2..5
+========================================================================
+  counts n = 2..5: [1, 3, 25, 1205]   (0.3 s)
+  [OK]   orderly counts = SzO Table 3 row s=6: [1, 3, 25, 1205]
+
+========================================================================
+PART B  level 4: certified rank test on the 25 four-point patterns
+========================================================================
+  n=4: 25 systems, 0 already in checkpoint, 25 to run, 2 workers, time cap 5.00 s
+  n=4: finished in 0.4 s (worker restarts after hard timeouts: 0)
+  certified kills at n = 4: ['000000']
+  [OK]   no engine kill at n=4 was rejected by the checker
+  [OK]   |L4| = 24 = SzO Table 9 (#CGM up to (5), n = 4)
+  [OK]   the only kill at n=4 is the monochromatic K4 (4 equidistant points)
+
+========================================================================
+PART C  level 5: hereditary test, then certified rank test
+========================================================================
+  5-point patterns whose 4-point sub-patterns are all in L4: 1193
+  [OK]   |C5| = 1193 = SzO Table 9 (#CGM, n = 5)
+  [OK]   second count: 1205 - (patterns with a monochromatic K4 = 12) = 1193
+  n=5: 1193 systems, 0 already in checkpoint, 1193 to run, 2 workers, time cap 5.00 s
+    progress n=5: 405 / 1193 done, 60 s elapsed
+    progress n=5: 554 / 1193 done, 121 s elapsed
+    progress n=5: 613 / 1193 done, 181 s elapsed
+    progress n=5: 656 / 1193 done, 241 s elapsed
+    progress n=5: 758 / 1193 done, 302 s elapsed
+    progress n=5: 809 / 1193 done, 362 s elapsed
+    progress n=5: 867 / 1193 done, 422 s elapsed
+    progress n=5: 899 / 1193 done, 482 s elapsed
+    progress n=5: 950 / 1193 done, 543 s elapsed
+    progress n=5: 974 / 1193 done, 603 s elapsed
+    progress n=5: 1004 / 1193 done, 663 s elapsed
+    progress n=5: 1030 / 1193 done, 724 s elapsed
+    progress n=5: 1058 / 1193 done, 784 s elapsed
+    progress n=5: 1093 / 1193 done, 844 s elapsed
+    progress n=5: 1123 / 1193 done, 904 s elapsed
+    progress n=5: 1155 / 1193 done, 965 s elapsed
+    progress n=5: 1187 / 1193 done, 1025 s elapsed
+  n=5: finished in 1035.6 s (worker restarts after hard timeouts: 0)
+  certified kills: 271   kept: 922   (of the kept: 587 with a complete Groebner basis without constants = decided survivors, 335 undecided at the cap, 0 errors)
+  [OK]   no engine kill was rejected by the independent checker
+  [OK]   no worker errors
+  [OK]   number of certified kills = 271
+  [OK]   |L5| = 922 = SzO Table 9 (#CGM up to (5), n = 5)
+  saved L5.txt  SHA-256 = 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794
+  saved certs_n5.jsonl.gz (272 certificates incl. the n=4 one)  SHA-256 = 553cb5b67d04010dd52b68883d160a51213ed897242deace691c1ac52b54eb59
+  re-check of the saved file with p03_cert_check: 272 ok, 0 failed (4.3 s)
+  [OK]   every saved certificate re-verifies, and they are exactly the killed patterns
+  [OK]   L5 = C5 minus the patterns with a verified certificate
+
+  Kill statistics at n = 5 (271 kills):
+    engine time to kill     : median 0.0009 s, 90% 0.0065 s, max 0.2389 s
+    Buchberger steps to kill: median 11, 90% 28, max 43
+    certificate extraction  : median 0.0005 s, max 0.3153 s
+    certificate size, terms : median 174, 90% 2574, max 134861
+    largest coefficient     : median 22 bits, max 1566 bits
+    certificate text        : median 4411 bytes, max 4509228 bytes, total 22.41 MB
+    independent check time  : median 0.0010 s, max 1.1411 s, total 3.8 s
+    time cap / slowest kill = 21  (info: a large ratio means the kill set does not depend on machine speed; if a kill were missed, the 922 check above would fail)
+    decided survivors (complete basis): 587, time median 0.016 s, max 4.924 s
+    peak RAM of a worker process: 532 MB
+
+========================================================================
+PART D  positive controls (exact planar point sets with <= 6 distances)
+========================================================================
+    R5                                             5 points, 2 distances
+    R6                                             6 points, 3 distances
+    R7                                             7 points, 3 distances
+    R8                                             8 points, 4 distances
+    R9                                             9 points, 4 distances
+    R10                                           10 points, 5 distances
+    R11                                           11 points, 5 distances
+    R12                                           12 points, 6 distances
+    R13                                           13 points, 6 distances
+    R5+centre                                      6 points, 3 distances
+    R6+centre                                      7 points, 3 distances
+    R7+centre                                      8 points, 4 distances
+    R8+centre                                      9 points, 5 distances
+    R9+centre                                     10 points, 5 distances
+    R10+centre                                    11 points, 6 distances
+    R11+centre                                    12 points, 6 distances
+    R12+centre                                    13 points, 6 distances
+    H13 (hexagram+centre)                         13 points, 6 distances
+    E12 (12-point 5-distance lattice set)         12 points, 5 distances
+    random triangular-lattice set #0 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #1 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #2 (8 pts)       8 points, 6 distances
+    random triangular-lattice set #3 (7 pts)       7 points, 5 distances
+    random triangular-lattice set #4 (7 pts)       7 points, 3 distances
+    random triangular-lattice set #5 (7 pts)       7 points, 6 distances
+    random triangular-lattice set #6 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #7 (7 pts)       7 points, 5 distances
+    random triangular-lattice set #8 (7 pts)       7 points, 6 distances
+    random triangular-lattice set #9 (9 pts)       9 points, 5 distances
+    random square-lattice set #0 (8 pts)           8 points, 5 distances
+    random square-lattice set #1 (8 pts)           8 points, 5 distances
+    random square-lattice set #2 (7 pts)           7 points, 4 distances
+    random square-lattice set #3 (8 pts)           8 points, 6 distances
+    random square-lattice set #4 (7 pts)           7 points, 4 distances
+  distinct 5-point control patterns: 175
+  [OK]   all control patterns are in C5 (no monochromatic K4, as it must be)
+  [OK]   no control pattern was killed (all 175 are in L5)
+  [OK]   all 23 distinct 4-point control patterns are in L4
+  control patterns by number of colours: {2: 1, 3: 9, 4: 48, 5: 81, 6: 36}
+
+========================================================================
+PART E  self-test of the independent checker (tampered certificates must FAIL)
+========================================================================
+    genuine certificate (0000010011)             -> accepted (ok: sum c_k f_k = D = 3 (3 generators used))
+    D changed by +1                              -> rejected (identity fails (1 terms left))
+    D = 0                                        -> rejected (D = 0)
+    one cofactor coefficient doubled             -> rejected (identity fails (3 terms left))
+    first generator and its cofactor removed     -> rejected (identity fails (4 terms left))
+    two Rabinowitsch polynomials                 -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed form) -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    Rabinowitsch product replaced by x1 alone    -> rejected (identity fails (3 terms left))
+    minor with an index outside the matrix       -> rejected (bad minor index set (0, 1, 4))
+    same certificate for a proved survivor 0011011100 -> rejected (identity fails (6 terms left))
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+Total runtime: 1042.8 s
+RESULT: PASS

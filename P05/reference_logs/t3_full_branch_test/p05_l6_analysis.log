@@ -1,0 +1,356 @@
+========================================================================
+p05_l6_analysis.py  (Erdos #132, worker prompt P05, task T3)
+started  : 2026-11-28 21:24:32
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : not installed
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           9f17a588f0cade3682e38e954e61c1688ca9b139b8b740f7c162c3e14acf581a
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+
+========================================================================
+1. INPUT FILES AND HASH CHECKS (read-only; nothing in P04 is changed)
+========================================================================
+  P04 folder: /home/claude/sbx/Erdős 132/P04/pilot
+  DEBUG TEST: treated as a full run, reference count replaced by 100 (sandbox test only)
+  summary6.json: mode full, finished 2026-11-28 20:52:40, content SHA-256 ee0d67d8fe33268e51c130c903c99634b66a631075cd743317273f0363a59487
+  [OK]   status6.tsv    content SHA-256 cc7af6cd8d8e9983abd470a20da858b9af4a0de6020af86ba60d60c536203cce = summary6.json
+  [OK]   L6.txt         content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd = summary6.json
+  [OK]   kills6.txt.gz  content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7 = summary6.json
+  [OK]   L6_labels.tsv  content SHA-256 03754d9dbd1ce6238108ad7c06e51cf4dad09c79582eb119a75b528b7255f5f1 = summary6.json
+  [OK]   label counts in status6.tsv = summary6.json: {'KILL_CERT': 956, 'SURV_PROVED_Q': 43, 'UNDECIDED': 1}
+  [OK]   status6.tsv has 1000 patterns = summary6.json n_patterns
+  [OK]   colour column = largest colour + 1 in every row
+  [OK]   patterns distinct and sorted
+  [OK]   kept = 44 = summary6.json 'kept'
+  [OK]   L6.txt = the patterns of status6.tsv not labelled KILL_CERT
+  [OK]   kills6.txt.gz = the patterns labelled KILL_CERT
+  [OK]   summary6.json: controls_killed = 0
+  red flags recorded by p04_rank6.py: 0
+  res6\: 2 pass-1 chunk files (1000 records), 1 pass-2 chunk files (13 records)
+  [OK]   every status6 pattern has exactly one pass-1 record in res6\
+  [OK]   pass-2 records in res6\ = the 13 patterns with a pass-2 status
+  [OK]   statuses in res6\ agree with status6.tsv (0 disagreements)
+
+========================================================================
+2. (a) COUNTS
+========================================================================
+  patterns: 1000
+    KILL_CERT           956
+    SURV_PROVED_Q        43
+    SURV_3PRIMES          0
+    UNDECIDED             1
+  kept |L6| = 44
+  SzO Table 9 (#CGM up to (5), n = 6): 100 ;  difference ours - SzO = -56  (we keep FEWER)
+
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          3 |         1 |          0 |      1 |        1 |       0 |         0
+          4 |         3 |          3 |      0 |        0 |       0 |         0
+          5 |       212 |        205 |      7 |        7 |       0 |         0
+          6 |       784 |        748 |     36 |       35 |       0 |         1
+
+  UNDECIDED: 1 (E1 over Q found a constant: 1; other: 0)
+  undecided6.txt written (T2 targets; the E1-constant ones first): content SHA-256 47a3ede3ab38ee27de97ce65e69b78ddf6d684f393dcbacd98fc66aea6cbbd65
+
+========================================================================
+3. (b) TIME PROFILE OF THE CERTIFIED KILLS (weak evidence only)
+========================================================================
+
+  (i) total pipeline time, pass 1 + pass 2:
+     T (s) | kills slower than T | |L6| + that | vs 100
+         1 |                 190 |         234 | +134
+        10 |                  23 |          67 | -33
+        60 |                   3 |          47 | -53
+       120 |                   1 |          45 | -55
+    -> |L6| + (kills slower than T) = 100 exactly when T is just below 4.092 s (the 56-th slowest kill).
+    slowest kill 120.895 s; 99th percentile 20.922 s; 90th 2.849 s; median 0.227 s
+    kills slower than 10 s by number of colours: {6: 23}
+
+  (ii) our Q-stage time (Buchberger over Q, deciding pass):
+     T (s) | kills slower than T | |L6| + that | vs 100
+         1 |                  87 |         131 | +31
+        10 |                   9 |          53 | -47
+        60 |                   1 |          45 | -55
+       120 |                   0 |          44 | -56
+    -> |L6| + (kills slower than T) = 100 exactly when T is just below 1.640 s (the 56-th slowest kill).
+    slowest kill 87.694 s; 99th percentile 9.479 s; 90th 0.871 s; median 0.066 s
+
+  (iii) mod-p Groebner time (deciding pass; time to reach the constant):
+     T (s) | kills slower than T | |L6| + that | vs 100
+         1 |                   0 |          44 | -56
+        10 |                   0 |          44 | -56
+        60 |                   0 |          44 | -56
+       120 |                   0 |          44 | -56
+    -> |L6| + (kills slower than T) = 100 exactly when T is just below 0.083 s (the 56-th slowest kill).
+    slowest kill 0.524 s; 99th percentile 0.246 s; 90th 0.066 s; median 0.024 s
+
+  How to read this (WEAK evidence at best):
+  - If SzO kept every system their computation did not finish within some time limit,
+    their count would be |L6| + (our kills that are 'hard' for THEIR engine).  We can only
+    measure hardness for OUR engines; CoCoALib (SzO's ref. [1]) on their hardware orders
+    systems differently, and SzO report no time limits at all.
+  - So a T with |L6| + (kills slower than T) close to 20,229 is consistent with the
+    'time-limit' hypothesis but does not show it; and no such T does not refute it.
+  - (iii) is the closest we have to an engine-independent hardness measure: a mod-p
+    Groebner computation of the same system, no certificate bookkeeping.
+
+========================================================================
+4. (c) DESIGN: an independent second certificate path for a sample of kills
+========================================================================
+  seeded random sample of 200 kills (seed 20261130) written to second_path_sample200.txt: content SHA-256 ef8b5cd88c5ff3ad11d3b12aaa8091ed8363ebd11a75677f53318f87c4220de4
+
+  Goal: test the possibility that OUR kills are unsound (a checker bug, or an encoding of
+  the system that is stronger than planar realisability) with code that shares nothing
+  with the first path.
+
+  Formulation 2 (recommended): Cayley-Menger / principal-minor system.
+    For a symmetric matrix the rank equals the size of its largest non-singular PRINCIPAL
+    submatrix (any field).  So rank C <= 2 iff every principal minor of order 3, 4, 5
+    vanishes, i.e. iff the Cayley-Menger determinants of all 4-, 5- and 6-point subsets
+    vanish (CM(S u {b}) = +-det C_S).  Generators: the 15 + 6 + 1 = 22 CM determinants
+    built directly from the squared distances (bordered matrices, no base point), colour 0
+    normalised to 1, and the same Rabinowitsch product.  Its zero set equals ours, so by
+    the Nullstellensatz it kills EXACTLY the same patterns -- but the polynomials, the
+    construction code and the certificates are different.
+  Engine 2: Buchberger over Q in a different code path (or Singular/msolve in WSL if the
+    orchestrator approves installing them); certificates in the "cof" or "chain" format.
+  Checker 2: a new pure-Python checker that rebuilds the CM determinants by its own
+    Laplace expansion of the bordered matrices (no code from p03_cert_check.py).
+  Alternative formulation: pinned isotropic coordinates (z, w) = (x+iy, x-iy),
+    points 0 and 1 pinned at 0 and (1, 1); (z_i - z_j)(w_i - w_j) = d(colour).  Also
+    equivalent over C (complex orthogonal group acts transitively on vectors of norm 1),
+    but P02 found it slower.
+  Cost estimate [CONJECTURE]: see P05_report.md, section T3(c) (sandbox measurements on
+    a small sample); the run on 200 kills is planned at under 2 h on Bakeas's PC.
+  Expected outcome if our kills are sound: every sampled kill is either re-certified
+    by path 2 or path 2 runs out of time (undecided).  A complete Groebner basis WITHOUT
+    a constant in path 2 for a pattern we killed would be a contradiction: stop and report.
+
+========================================================================
+5. (d) POSSIBLE EXPLANATIONS AND THE TESTS THAT SEPARATE THEM
+========================================================================
+  Our |L6| = 44 is BELOW 100 by 56.  Every one of our kills has a certificate verified by the pure checker, and every condition we impose is necessary for a planar configuration (P04 §7).
+
+  (a) SzO kept systems WITHOUT a solution (e.g. aborted or time-limited computations;
+      Prop. 12 is applied as "keep unless the basis is {1}").
+      Tests: section 3 (weak); T4(b): if (a) holds and SzO decided level 7 exactly, our
+      FULLY decided |L7| = 4,667 and C8 from it has 1,565 members.  Also our |C7| should
+      then be at most SzO's 14,732 when our L6 is contained in theirs.
+  (b) The two C6 lists differ although both have 537,230 members.
+      Tests: an independent second generation path for C6 (P08: other canonical form,
+      closure generation), the Burnside count (done in P03), the reference generator of
+      P05 T1(e); a C6 difference would also show up at level 7 (|C7|, |L7| vs Table 9).
+  (c) Our kills are unsound: a checker bug, or our system is stronger than planar
+      realisability.
+      Tests: section 4 (independent second certificate path on 200 sampled kills); the
+      341 controls (never killed) and controls7 at level 7; the formulation audit
+      (P04 §7); T4(a) shows unsolvability is hereditary, so an unsound level-6 kill of a
+      pattern that extends to a solvable 7-point pattern would make our fully decided
+      |L7| SMALLER than 4,667.
+  (d) Something else: e.g. an extra filter in SzO that is not stated in Prop. 12, a typo
+      in Table 9, a different colour bound.
+      Test: re-read SzO Sec. 3-4 for any further rule; compare levels 7 and 8; ask nobody
+      outside the project (no public action) unless the orchestrator decides so.
+
+  p05_l6_analysis.md written
+
+  outputs in /home/claude/sbx/Erdős 132/P05/analysis6_debugfull
+RESULT: PASS

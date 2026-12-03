@@ -1,0 +1,22 @@
+{
+ "C_content_sha256": "5aa6dd177b3aea40f0457e0ccab813fa4d6bc1576902eb2ca692886dd713096e",
+ "C_lines_sha256": "fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17",
+ "by_colours": {
+  "6": 3
+ },
+ "controls": "controls13.txt",
+ "engine": "p06b_gen.py",
+ "input": "C:\\Users\\bakea\\Desktop\\big money problems\\Erdos 132\\P06b\\szo_convention\\C12_unfiltered.txt",
+ "input_content_sha256": "0ad687526380688862d78590597207688919c8c708cf74d87acd1b64cd0bd26b",
+ "level": 13,
+ "n_C": 3,
+ "n_input": 15,
+ "stats": {
+  "candidates": 198,
+  "children": 3,
+  "rejected_not_canonical": 3,
+  "rejected_signature": 192
+ },
+ "szo_C": 3,
+ "wall_s": 3.678317070007324
+}

@@ -1,0 +1,3 @@
+  (journal c0000: 2 finished systems had a missing or damaged certificate on disk; they are run again)
+dropped: 2 done: ['p00', 'p01', 'p03', 'p04']
+RESULT: PASS

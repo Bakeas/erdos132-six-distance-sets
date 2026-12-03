@@ -1,0 +1,27 @@
+{
+ "base_count": 3,
+ "base_list": null,
+ "budget": 300.0,
+ "controls_path": "/home/claude/sbx/Erd\u0151s 132/P03/controls6.txt",
+ "controls_smoke": false,
+ "method_cap": null,
+ "source": {
+  "L6_content_sha256": "a2472ceeeaaa4f1ae18bd595588c89ce97e211d8c555f38b759df3b6d0f7355f",
+  "L6_path": null,
+  "mode": "test",
+  "targets_file": "/home/claude/sbx/t2_mem_targets.txt"
+ },
+ "stop_if_proper": true,
+ "targets": [
+  "001122134520344",
+  "001023114523115",
+  "001012324543311"
+ ],
+ "targets_content_sha256": "68a31bb0f5039846646edbbd3ba71ef3c37305245ffbcc4ec76d6f70eaf1836c",
+ "why": {
+  "001012324543311": "TEST",
+  "001023114523115": "TEST",
+  "001122134520344": "TEST"
+ },
+ "workers": 3
+}

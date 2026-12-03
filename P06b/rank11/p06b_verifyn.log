@@ -1,0 +1,68 @@
+========================================================================
+p06b_verifyn.py  (Erdos #132, worker prompt P06b, task T1: independent pass 3 of a level-n run)
+started  : 2026-12-01 02:06:52
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no numpy, no engine code)
+code files (content SHA-256):
+  p06b_verifyn.py    d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p03_cert_check.py  7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p06b_regenn.py     1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06_engine.py      b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py      ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py        cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+========================================================================
+  keep-awake: ON
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+run folder: C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\rank11  (level 11, mode full)
+  [OK]   C11 content hash 124f95d24a458b63f78ad326e3c7860796577b444e022cd3973d169d00b51cf5 = the hash recorded when the run started
+  [OK]   |C11| = 62 distinct 11-point patterns
+  [OK]   L_10 (L10_v2.txt) content hash = the hash recorded when the run started
+  [OK]   controls11.txt content hash c62dcb43a94fe844... (the shipped list of level 11)
+  [OK]   24 positive controls read
+
+SELF-TEST of the checker at level 11 (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert11.json present with its recorded content hash
+    genuine (1001100000001021101003313143110100133353413234454334545, 284 steps) -> accepted (ok: chain of 284 steps ends in a nonzero constan)
+    one coefficient in a middle step changed                           -> rejected (inexact division in step 236)
+    divisor of a middle step changed                                   -> rejected (inexact division in step 142)
+    divisor 0 in the last step                                         -> rejected (B = 0 in step 283)
+    a second Rabinowitsch polynomial                                   -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                        -> rejected (factor ['xx', 2, 1] is not a forbidden linear fo)
+    step refers to itself                                              -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 10x10 matrix (column 10)           -> rejected (bad minor index set (0, 1, 10))
+    minor with row indices 10, 11, 12 (outside the matrix)             -> rejected (bad minor index set (10, 11, 12))
+    pattern string with a colour that does not exist                   -> rejected (bad pattern string)
+    the same certificate for its own first 10 points (a 10-point pattern) -> rejected (bad minor index set (0, 2, 9))
+    the last 3 steps removed                                           -> rejected (last step is not a nonzero constant (3 terms))
+    same certificate for the controls pattern 0000010102012010211000334455034354500435354010453534102 -> rejected (inexact division in step 51)
+  [OK]   the checker accepts the genuine level-11 certificate and rejects all 12 tampered versions
+
+STORED CERTIFICATES: 32 files in certs11\ (0.000 GB)
+  checking 32 files (0 already checked earlier), 7 worker processes
+  stored certificates: 0 accepted, 0 rejected, check CPU time 0 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   every stored certificate has the content hash recorded when the kill was made (0 compared)
+
+RECIPES (kills whose certificate was not stored): 0
+
+KILL LIST AND L11 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 0   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L11 = list minus kills: 62   content SHA-256 ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1
+  p06b_rankn's kills11.txt.gz: content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  p06b_rankn's L11.txt       : content SHA-256 ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1
+  [OK]   kill list: identical content hash
+  [OK]   L11: identical content hash
+
+HEREDITY CHECK: every 10-point sub-pattern of every L11 pattern (canonical form by this file's own exact search) is in L_10
+  62 patterns x 11 sub-patterns checked in 0 s; failures: 0 []
+  [OK]   heredity: all 682 sub-patterns are in L_10
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 0.7 s
+RESULT: PASS

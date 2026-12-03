@@ -1,0 +1,58 @@
+
+====================================================================================================
+log started 2026-12-02 19:12:06
+p07_agree.py  (Erdos #132, P07 T2: agreement of the two checkers)
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-02 19:12:06
+  python 3.12.16 on Windows-10-10.0.19045-SP0 (AMD64)
+  executable C:\Users\bakea\anaconda3\envs\c7\python.exe
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.4
+  psutil        7.2.2
+  zlib 1.3.2 (runtime 1.3.2)
+  cpu_count 8
+  code p07_agree.py                 content SHA-256 b80b43ecbd33c34a113e5862aba0bfac3c909edf74447defe574100733c02181
+  code p07_check2.py                content SHA-256 4df4cded1e4429e8768fac525e41b1a5e10a93b4e163afcc9662211eeca2921f
+  code p07_util.py                  content SHA-256 8865d4f5a8c02004046ba9f890fa0c6fcf24d9db59cc7591d42f90dca967a35e
+  code p03_cert_check.py            content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+seeded sample of 8 of the 1146 files in ..\P04\certs6
+seeded sample of 4 of the 32 files in ..\P06\certs7
+genuine certificates available: 5057 (from 12 files)
+texts to judge: 5009 genuine, 3552 tampered (from 209 certificates), 836 edge cases
+bundle agree_win\bundle.jsonl.gz: content SHA-256 6c4e1884e072656072105a654f3b1709a7088e67f0e3c83cbbde8b3b65fbc49b
+  [OK  ] the first checker ran in its own process (exit code 0)
+  [OK  ] the second checker ran in its own process (exit code 0)
+  [OK  ] first checker process: the other checker / engine modules were not loaded (none)
+  [OK  ] second checker process: the other checker / engine modules were not loaded (none)
+  [OK  ] the two checkers agree on every one of the 9397 texts (0 disagreements)
+  [OK  ] all 5009 genuine certificates accepted by both
+  [OK  ] all 2716 tampered certificates of a structural kind rejected by both (0 accepted)
+  tampered certificates of a semantic kind that are STILL VALID proofs (accepted by both checkers, 0 of 836):
+  edge cases: 836 (still valid proofs or harmless changes; both verdicts per kind below)
+    EDGE: rows and columns of one minor swapped (the same polynomial: C is symmetric first: True / second: True
+    EDGE: sign of the last divisor changed (still a nonzero constant)                first: True / second: True
+    EDGE: one extra step 2*E_last (still a nonzero constant)                         first: True / second: True
+    EDGE: an unknown extra key                                                       first: True / second: True
+  tampered versions by kind (count, rejected by first, rejected by second):
+    Rabinowitsch factor x2 - x1 (not allowed)                        209   209   209
+    a colour that does not exist (character 6)                       209   209   209
+    a colour that does not exist (first 1 -> 7, as in P06b)          209   209   209
+    a second Rabinowitsch polynomial                                 209   209   209
+    a step refers to itself                                          209   209   209
+    an exponent 2^22                                                 209   209   209
+    an exponent vector of the wrong length                           209   209   209
+    divisor 0 in the last step                                       209   209   209
+    divisor of a middle step changed                                 209   209   209
+    minor column index n-1 (outside the matrix)                      209   209   209
+    minor row index n-1 (outside the matrix)                         209   209   209
+    no steps                                                         209   209   209
+    one coefficient in a middle step changed                         209   209   209
+    the certificate for its own first n-1 points                     209   209   209
+    the generators reordered                                         209   209   209
+    the last 3 steps removed                                         209   209   209
+    the same certificate for a planar control <pattern>              208   208   208
+  CPU seconds: first checker 456, second checker 145
+Total runtime 10.6 min
+RESULT: PASS

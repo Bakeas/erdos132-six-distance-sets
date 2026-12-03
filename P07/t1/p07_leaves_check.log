@@ -1,0 +1,95 @@
+
+====================================================================================================
+p07_leaves_check.py  (Erdos #132, P07 T1(d): independent check of the leaf certificates)
+  AI-generated (Claude, Anthropic); not reviewed by a human.  2026-12-02 11:47:51
+  python 3.12.16 on Windows-10-10.0.19045-SP0; sympy 1.14.0
+  own content SHA-256 578786257a36303bfa7a7bd6ce16d1309bf8cd05d2c8c3c7c19ebb9a41b4c103
+  [OK  ] leaf certificates found in C:\Users\bakea\Desktop\big money problems\Erdos 132\P07\t1: 3
+
+----------------------------------------------------------------------------------------------------
+LEAF FILE leaf_H13.json (content SHA-256 106f92f821b0b421194bb821b188a82be5a53f7e49bbf341e996286323eaa345)
+  [OK  ] pattern 000001010201201021100100223310203231120303214123030241513230204514133220054411 uses the colours 0..5; variables ['x1', 'x2', 'x3', 'x4', 'x5']
+  [OK  ] own rebuild: 13 points, 24310 pairs of triples, 24210 nonzero minors (= solver) [11 s]
+  [OK  ] 1. every element of G0 (5) equals its stored combination of minors (multiplied out exactly): G0 is inside I0
+  [OK  ] 2. all 10 S-polynomials of G0 reduce to 0: G0 is a Groebner basis (degrevlex, x1 > x2 > x3 > x4 > x5)
+  [OK  ] 3. all 24210 nonzero minors reduce to 0 modulo G0: I0 is inside <G0>; hence <G0> = I0 [14 s]
+  [OK  ] 4. every element of the lex triangular set T0 reduces to 0 modulo G0 (T0 is inside I0)
+  [OK  ]    I0 is zero-dimensional, dim_Q Q[x]/I0 = 2 standard monomials (= solver)
+  [OK  ] 5. T0 has exactly one element in x5 alone (the eliminant)
+  [OK  ]    T0 is in shape position: x_i = h_i(x5) for every i
+  [OK  ]    the stored components multiply to the eliminant (2 factor(s))
+  [OK  ]    the eliminant is squarefree of degree 2 = N: exactly N distinct zeros of T0
+  [OK  ]    component f = 1*x5: irreducible, all 24210 minors vanish at x = h(t) mod f, Rabinowitsch product = 0 (degenerate: excluded)
+  [OK  ]    component f = 1*x5 -12: irreducible, all 24210 minors vanish at x = h(t) mod f, Rabinowitsch product != 0, u = -1/Q (= solver)
+  [OK  ]    ==> the full system (minors, colour 0 = 1, Rabinowitsch) has exactly 1 complex solution(s)
+  [OK  ] (b) real root in (11, 12] of 1*x5 -12: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) every one of the 1 solutions is real (exact Sturm counts {1: 1}) and admissible
+  [OK  ] (c) the stored labelling is a bijection onto the H13 and gives exactly the pattern (equal colours <-> equal squared distances, exact in L)
+  [OK  ] (c) x^M (model squared distances / colour-0 distance) = stored values
+  [OK  ] (c) x^M satisfies every element of T0 exactly in L, and f(x^M_5) = 0 for the component f = 1*x5 -12
+  [OK  ] (c) all 1 solutions lie on this irreducible component: each is sigma(x^M) for an embedding sigma of L, and sigma maps the H13 onto itself (relabelled): every solution is that set up to similarity
+  [OK  ] (e) SzO p. 16 (H13), map colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z: their solutions satisfy our triangular system exactly; same number (1)
+
+----------------------------------------------------------------------------------------------------
+LEAF FILE leaf_R12_plus_centre.json (content SHA-256 552954fa6680bf5baa1d014fd762e66a17e2847ba2fa4c82fa9086c794aa9113)
+  [OK  ] pattern 000001010201201021100033445503435450043535401045353410205453431201055443321100 uses the colours 0..5; variables ['x1', 'x2', 'x3', 'x4', 'x5']
+  [OK  ] own rebuild: 13 points, 24310 pairs of triples, 24230 nonzero minors (= solver) [10 s]
+  [OK  ] 1. every element of G0 (5) equals its stored combination of minors (multiplied out exactly): G0 is inside I0
+  [OK  ] 2. all 10 S-polynomials of G0 reduce to 0: G0 is a Groebner basis (degrevlex, x1 > x2 > x3 > x4 > x5)
+  [OK  ] 3. all 24230 nonzero minors reduce to 0 modulo G0: I0 is inside <G0>; hence <G0> = I0 [14 s]
+  [OK  ] 4. every element of the lex triangular set T0 reduces to 0 modulo G0 (T0 is inside I0)
+  [OK  ]    I0 is zero-dimensional, dim_Q Q[x]/I0 = 2 standard monomials (= solver)
+  [OK  ] 5. T0 has exactly one element in x5 alone (the eliminant)
+  [OK  ]    T0 is in shape position: x_i = h_i(x5) for every i
+  [OK  ]    the stored components multiply to the eliminant (1 factor(s))
+  [OK  ]    the eliminant is squarefree of degree 2 = N: exactly N distinct zeros of T0
+  [OK  ]    component f = 1*x5^2 -4*x5 +1: irreducible, all 24230 minors vanish at x = h(t) mod f, Rabinowitsch product != 0, u = -1/Q (= solver)
+  [OK  ]    ==> the full system (minors, colour 0 = 1, Rabinowitsch) has exactly 2 complex solution(s)
+  [OK  ] (b) real root in (0, 3] of 1*x5^2 -4*x5 +1: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (3, 6] of 1*x5^2 -4*x5 +1: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) every one of the 2 solutions is real (exact Sturm counts {0: 2}) and admissible
+  [OK  ] (c) psi = ['-3', '0', '1'] is the minimal polynomial of 2cos(2pi/12): y^d psi(y + 1/y) = Phi_12(y), deg psi = phi(12)/2
+  [OK  ] (c) the stored labelling is a bijection onto the R12+centre and gives exactly the pattern (equal colours <-> equal squared distances, exact in L)
+  [OK  ] (c) x^M (model squared distances / colour-0 distance) = stored values
+  [OK  ] (c) x^M satisfies every element of T0 exactly in L, and f(x^M_5) = 0 for the component f = 1*x5^2 -4*x5 +1
+  [OK  ] (c) Galois action verified exactly: the 2 embeddings sigma_j (y -> c_j, gcd(j,12) = 1) satisfy sigma_j(c_i) = c_{ij mod 12} for all i: each maps the R12+centre onto itself relabelled by a -> j*a
+  [OK  ] (c) all 2 solutions lie on this irreducible component: each is sigma(x^M) for an embedding sigma of L, and sigma maps the R12+centre onto itself (relabelled): every solution is that set up to similarity
+  [OK  ] (e) SzO p. 16 (R12+centre), map colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z: their solutions satisfy our triangular system exactly; same number (2)
+
+----------------------------------------------------------------------------------------------------
+LEAF FILE leaf_R13.json (content SHA-256 f700bbfabde9ac0a91f3c178a63d19d2ccd871e6b8eef23b0fee6df1897258a3)
+  [OK  ] pattern 001102120321304231405324150534251504435251403453524130254534231201554433221100 uses the colours 0..5; variables ['x1', 'x2', 'x3', 'x4', 'x5']
+  [OK  ] own rebuild: 13 points, 24310 pairs of triples, 24310 nonzero minors (= solver) [13 s]
+  [OK  ] 1. every element of G0 (15) equals its stored combination of minors (multiplied out exactly): G0 is inside I0
+  [OK  ] 2. all 105 S-polynomials of G0 reduce to 0: G0 is a Groebner basis (degrevlex, x1 > x2 > x3 > x4 > x5)
+  [OK  ] 3. all 24310 nonzero minors reduce to 0 modulo G0: I0 is inside <G0>; hence <G0> = I0 [31 s]
+  [OK  ] 4. every element of the lex triangular set T0 reduces to 0 modulo G0 (T0 is inside I0)
+  [OK  ]    I0 is zero-dimensional, dim_Q Q[x]/I0 = 6 standard monomials (= solver)
+  [OK  ] 5. T0 has exactly one element in x5 alone (the eliminant)
+  [OK  ]    T0 is in shape position: x_i = h_i(x5) for every i
+  [OK  ]    the stored components multiply to the eliminant (1 factor(s))
+  [OK  ]    the eliminant is squarefree of degree 6 = N: exactly N distinct zeros of T0
+  [OK  ]    component f = 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1: irreducible, all 24310 minors vanish at x = h(t) mod f, Rabinowitsch product != 0, u = -1/Q (= solver)
+  [OK  ]    ==> the full system (minors, colour 0 = 1, Rabinowitsch) has exactly 6 complex solution(s)
+  [OK  ] (b) real root in (129/512, 301/1024] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (301/1024, 43/128] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (43/128, 43/64] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (43/64, 43/32] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (43/32, 43/16] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) real root in (43/4, 43/2] of 1*x5^6 -21*x5^5 +70*x5^4 -84*x: all 6 squared distances > 0, block {0,1} of C positive definite -> C PSD of rank 2, C_ii > 0, C_ij < (C_ii+C_jj)/2: admissible
+  [OK  ] (b) every one of the 6 solutions is real (exact Sturm counts {0: 6}) and admissible
+  [OK  ] (c) psi = ['-1', '3', '6', '-4', '-5', '1', '1'] is the minimal polynomial of 2cos(2pi/13): y^d psi(y + 1/y) = Phi_13(y), deg psi = phi(13)/2
+  [OK  ] (c) the stored labelling is a bijection onto the R13 and gives exactly the pattern (equal colours <-> equal squared distances, exact in L)
+  [OK  ] (c) x^M (model squared distances / colour-0 distance) = stored values
+  [OK  ] (c) x^M satisfies every element of T0 exactly in L, and f(x^M_5) = 0 for the component f = 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1
+  [OK  ] (c) Galois action verified exactly: the 6 embeddings sigma_j (y -> c_j, gcd(j,13) = 1) satisfy sigma_j(c_i) = c_{ij mod 13} for all i: each maps the R13 onto itself relabelled by a -> j*a
+  [OK  ] (c) all 6 solutions lie on this irreducible component: each is sigma(x^M) for an embedding sigma of L, and sigma maps the R13 onto itself (relabelled): every solution is that set up to similarity
+  [OK  ] (e) SzO p. 16 (R13), map colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z: their solutions satisfy our triangular system exactly; same number (6)
+
+leaves list C:\Users\bakea\Desktop\big money problems\Erdos 132\P07\..\P06b\recert13\L13_v2.txt: 3 patterns, content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17
+  [OK  ] the certificates cover exactly the patterns of the leaves list
+  [OK  ] no python-flint / engine / solver module was loaded (none)
+
+SUMMARY: H13: 1 solution(s), all similar to the H13; R12+centre: 2 solution(s), all similar to the R12+centre; R13: 6 solution(s), all similar to the R13
+Total runtime 187 s
+RESULT: PASS

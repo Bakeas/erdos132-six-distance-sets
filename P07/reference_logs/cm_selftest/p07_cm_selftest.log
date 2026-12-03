@@ -1,0 +1,72 @@
+
+====================================================================================================
+log started 2026-12-01 19:17:59
+p07_cm.py --selftest  (Erdos #132, P07 T3)
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-01 19:17:59
+  python 3.13.18 on Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39 (x86_64)
+  executable /usr/local/bin/python3
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.3
+  psutil        7.2.2
+  zlib 1.3 (runtime 1.3.1.zlib-ng)
+  cpu_count 2
+  code p07_cm.py                    content SHA-256 b4b4856e2fb60712c583649e1538a22aa9bb6fe623c405a4e1b10f01ee342f23
+  code p07_cm_engine.py             content SHA-256 aba4d0a0788851c0500096ddc32f324949c36661a25ac1c09e9bdd3b568c7041
+  code p07_cm_check.py              content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+  code p07_util.py                  content SHA-256 18bd64491d1c8a3e4643223842f65a4bd2dfb5fbeee0cb7e4c82708ac95d723b
+  [OK  ] generator identity: engine (-1)^(|S|+1) det C_S (Bareiss, flint) = checker's bordered Cayley-Menger determinant (Laplace, plain integers) for all 580 sets S of 20 seeded patterns
+  [OK  ] 3 genuine CM certificates (levels 6 and 7, with and without a Rabinowitsch polynomial) accepted by p07_cm_check.py (separate process)
+  [OK  ] 48 tampered CM certificates all rejected
+    000001023435440 one coefficient in a middle step changed                       rejected
+    000001023435440 divisor of a middle step changed                               rejected
+    000001023435440 divisor 0 in the last step                                     rejected
+    000001023435440 a second Rabinowitsch polynomial                               rejected
+    000001023435440 Rabinowitsch factor x2 - x1 (not allowed)                      rejected
+    000001023435440 a step refers to itself                                        rejected
+    000001023435440 CM set containing the base point n-1                           rejected
+    000001023435440 CM set of size 2 (not a 4-point determinant)                   rejected
+    000001023435440 CM set not increasing                                          rejected
+    000001023435440 a colour that does not exist (character 6)                     rejected
+    000001023435440 the certificate for its own first n-1 points                   rejected
+    000001023435440 the last 3 steps removed                                       rejected
+    000001023435440 the generators reordered                                       rejected
+    000001023435440 no steps                                                       rejected
+    000001023435440 format changed to the minor chain                              rejected
+    000001023435440 the same certificate for a planar control 000001010203435      rejected
+    001023114542313 one coefficient in a middle step changed                       rejected
+    001023114542313 divisor of a middle step changed                               rejected
+    001023114542313 divisor 0 in the last step                                     rejected
+    001023114542313 a second Rabinowitsch polynomial                               rejected
+    001023114542313 Rabinowitsch factor x2 - x1 (not allowed)                      rejected
+    001023114542313 a step refers to itself                                        rejected
+    001023114542313 CM set containing the base point n-1                           rejected
+    001023114542313 CM set of size 2 (not a 4-point determinant)                   rejected
+    001023114542313 CM set not increasing                                          rejected
+    001023114542313 a colour that does not exist (character 6)                     rejected
+    001023114542313 the certificate for its own first n-1 points                   rejected
+    001023114542313 the last 3 steps removed                                       rejected
+    001023114542313 the generators reordered                                       rejected
+    001023114542313 no steps                                                       rejected
+    001023114542313 format changed to the minor chain                              rejected
+    001023114542313 the same certificate for a planar control 000001010203435      rejected
+    000001010231415341512 one coefficient in a middle step changed                       rejected
+    000001010231415341512 divisor of a middle step changed                               rejected
+    000001010231415341512 divisor 0 in the last step                                     rejected
+    000001010231415341512 a second Rabinowitsch polynomial                               rejected
+    000001010231415341512 Rabinowitsch factor x2 - x1 (not allowed)                      rejected
+    000001010231415341512 a step refers to itself                                        rejected
+    000001010231415341512 CM set containing the base point n-1                           rejected
+    000001010231415341512 CM set of size 2 (not a 4-point determinant)                   rejected
+    000001010231415341512 CM set not increasing                                          rejected
+    000001010231415341512 a colour that does not exist (character 6)                     rejected
+    000001010231415341512 the certificate for its own first n-1 points                   rejected
+    000001010231415341512 the last 3 steps removed                                       rejected
+    000001010231415341512 the generators reordered                                       rejected
+    000001010231415341512 no steps                                                       rejected
+    000001010231415341512 format changed to the minor chain                              rejected
+    000001010231415341512 the same certificate for a planar control 00000101020120103344 rejected
+Total runtime 2 s
+RESULT: PASS

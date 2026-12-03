@@ -1,0 +1,2 @@
+pattern	colours	target_kind	result	method	time_s	cert_bytes	cert_gz_bytes	cert_steps	worker_check	verified	methods_tried
+001023114523115	6	UNDECIDED_E1_CONST	cert_ok	replay-normal-RAB	16.701	54066203	23062451	1115	yes	yes	replay-normal-RAB:cert:12.5

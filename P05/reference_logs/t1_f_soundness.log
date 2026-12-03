@@ -1,0 +1,6 @@
+p05_gen_ref.py  (P05 T1(e); pure Python, brute force)  started 2026-11-28 21:40:30
+Python 3.13.18
+this script: content SHA-256 036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+soundness check: 354 sampled output patterns, 0 not canonical or not hereditary
+total 8 s
+RESULT: PASS

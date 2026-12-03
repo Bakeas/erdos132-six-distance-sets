@@ -1,0 +1,43 @@
+========================================================================
+p04_hashes.py  (Erdos #132, P04 T0)   started 2026-11-28 19:59:16
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+this script: content SHA-256 e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee  file SHA-256 e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee
+package list (installed distributions, like pip freeze):
+  | cffi==2.1.1
+  | clarabel==0.11.1
+  | cloudpickle==3.1.3
+  | cvxpy==1.9.3
+  | highspy==1.16.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | MarkupSafe==3.0.4
+  | mpmath==1.3.0
+  | numpy==2.5.4
+  | osqp==1.1.3
+  | packaging==26.3
+  | pip==26.2.2
+  | psutil==7.2.2
+  | pycparser==3.12
+  | python-flint==0.9.0
+  | qdldl==0.1.9.post1
+  | scipy==1.18.1
+  | scs==3.3.2
+  | setuptools==84.0.0
+  | sparsediffpy==0.6.1
+  | sympy==1.14.0
+  | wheel==0.48.0
+========================================================================
+  ..\P03\C6.txt.gz
+     content SHA-256 : 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba
+     file SHA-256    : cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802   (local check only: .gz bytes depend on zlib)
+  [OK] content hash = orchestrator's Linux content hash 8f8e837962da...
+  this file's own file hash is that of the Windows P03 file
+  re-compressed here exactly as P03 did (gzip, mtime=0, level 9): file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802
+     = the Windows file hash
+  gzip header of the original : 1f8b08000000000002ff
+  gzip header of the re-written: 1f8b08000000000002ff   (10-byte header: mtime 0, no file name)
+  sizes 1290664 vs 1290664 bytes; first differing byte at offset None
+  [OK] decompressing the re-written file gives exactly the same 8595866 bytes
+RESULT: PASS

@@ -1,0 +1,111 @@
+========================================================================
+p04_verify6.py  (Erdos #132, worker prompt P04, task T2: independent pass 3)
+started  : 2026-11-28 20:03:21
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no engine code)
+code files (content SHA-256 / file SHA-256):
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  keep-awake: ON
+
+run folder: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04\pilot  (mode pilot)
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba  (local file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802)
+  [OK]   C6 content hash is the expected 8f8e8379...0aba
+  [OK]   |C6| = 537,230 distinct patterns
+  pilot: pattern list recomputed here = chunks [0, 537] of 1075 (every 1075-th pattern) -> 1000 patterns
+  [OK]   341 positive controls read
+
+STORED CERTIFICATES: 3 files in certs6\ (0.026 GB)
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+    genuine (000001121334135, 215 steps)                       -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                   -> rejected (inexact division in step 130)
+    divisor of a middle step changed                           -> rejected (inexact division in step 107)
+    divisor 0 in the last step                                 -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                           -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    step refers to itself                                      -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                 -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist           -> rejected (bad pattern string)
+    same certificate for exact planar control 000001010203435  -> rejected (inexact division in step 55)
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+  checking 3 files (0 already checked earlier), 7 worker processes
+  stored certificates: 859 accepted, 0 rejected, check CPU time 30 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   no pattern has two stored certificates
+  [OK]   every stored certificate has the content hash recorded when the kill was made (859 compared)
+
+RECIPES (kills whose certificate was not stored): 97
+  7 batches of up to 14; 7 still to do; regenerating with p04_regen6.py (separate engine processes)
+  [20:06 pass3 recipes] 7 / 7 batches, 150 s
+  recipes: 97 regenerated, checked and hash-matched; 0 failed; CPU 438 s
+  [OK]   every recipe regenerates a certificate that the checker accepts, with the recorded content hash
+  recipe self-test (on the smallest recipe, 001123240555441; at most 120 s per tampered recipe):
+    recipe with one Rabinowitsch factor removed/added       -> rejected
+    recipe with a wrong certificate hash                    -> rejected
+  [OK]   tampered recipes are rejected
+
+KILL LIST AND L6 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 956   content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7
+  L6 = list minus kills: 44   content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  p04_rank6's kills6.txt.gz: content SHA-256 40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7 (local file hash 75ad2bbc090995756d727ecf830d32daea20b4c2e4ed40914dc8a73b4e385d10)
+  p04_rank6's L6.txt       : content SHA-256 67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd
+  [OK]   kill list: identical content hash
+  [OK]   L6: identical content hash
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 167.6 s
+RESULT: PASS

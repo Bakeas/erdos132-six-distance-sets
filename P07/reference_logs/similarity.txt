@@ -1,0 +1,26 @@
+p07_similarity.py  (Erdos #132, P07): textual overlap between the new and the old code
+  p07_check2.py          vs ../P06b/p03_cert_check.py    shared lines (>= 25 chars):   0   longest common token run:  32   shared def/class names: ['_eidx', '_n_from_len', 'main']
+      longest run: def _eidx ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i
+  p07_check2.py          vs ../P06b/p03_core.py          shared lines (>= 25 chars):   0   longest common token run:  30   shared def/class names: ['__init__', 'add', 'read_list']
+      longest run: ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i
+  p07_check2.py          vs ../P06b/p05_engine.py        shared lines (>= 25 chars):   0   longest common token run:  18   shared def/class names: ['__init__']
+  p07_check2.py          vs ../P06b/p06_engine.py        shared lines (>= 25 chars):   0   longest common token run:  18   shared def/class names: ['__init__']
+  p07_cm_check.py        vs ../P06b/p03_cert_check.py    shared lines (>= 25 chars):   0   longest common token run:  18   shared def/class names: ['main', 'var']
+  p07_cm_check.py        vs ../P06b/p03_core.py          shared lines (>= 25 chars):   0   longest common token run:  17   shared def/class names: ['__init__']
+  p07_cm_check.py        vs ../P06b/p05_engine.py        shared lines (>= 25 chars):   0   longest common token run:   9   shared def/class names: ['__init__']
+  p07_cm_check.py        vs ../P06b/p06_engine.py        shared lines (>= 25 chars):   0   longest common token run:   9   shared def/class names: ['__init__']
+  p07_leaves_check.py    vs ../P06b/p03_cert_check.py    shared lines (>= 25 chars):   0   longest common token run:  31   shared def/class names: ['main', 'var']
+      longest run: ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i def
+  p07_leaves_check.py    vs ../P06b/p03_core.py          shared lines (>= 25 chars):   0   longest common token run:  31   shared def/class names: ['Tee', '__init__', 'add', 'check', 'flush', 'write']
+      longest run: ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i def
+  p07_leaves_check.py    vs ../P06b/p05_engine.py        shared lines (>= 25 chars):   0   longest common token run:  18   shared def/class names: ['__init__']
+  p07_leaves_check.py    vs ../P06b/p06_engine.py        shared lines (>= 25 chars):   0   longest common token run:  18   shared def/class names: ['__init__']
+  p07_cm_engine.py       vs ../P06b/p03_cert_check.py    shared lines (>= 25 chars):   0   longest common token run:  31   shared def/class names: none
+      longest run: ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i def
+  p07_cm_engine.py       vs ../P06b/p03_core.py          shared lines (>= 25 chars):   1   longest common token run:  31   shared def/class names: ['__init__', '_add', '_coprime', '_lcm', '_update', 'all_factors', 'run']
+      shared: L=_lcm(self.LM[i],self.LM[j])
+      longest run: ( i , j ) : if i > j : i , j = j , i return j * ( j - 1 ) // 2 + i def
+      (note: p07_cm_engine.py is a search engine, not a checker; overlap reported, not fatal)
+  p07_cm_engine.py       vs ../P06b/p05_engine.py        shared lines (>= 25 chars):   0   longest common token run:  16   shared def/class names: ['__init__']
+  p07_cm_engine.py       vs ../P06b/p06_engine.py        shared lines (>= 25 chars):   0   longest common token run:  13   shared def/class names: ['__init__']
+RESULT: PASS

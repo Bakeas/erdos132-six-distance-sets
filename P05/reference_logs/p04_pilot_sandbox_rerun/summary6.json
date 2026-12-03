@@ -1,0 +1,105 @@
+{
+ "L6_content_sha256": "67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd",
+ "L6_labels_content_sha256": "03754d9dbd1ce6238108ad7c06e51cf4dad09c79582eb119a75b528b7255f5f1",
+ "by_colours": {
+  "3": {
+   "SURV_PROVED_Q": 1
+  },
+  "4": {
+   "KILL_CERT": 3
+  },
+  "5": {
+   "KILL_CERT": 205,
+   "SURV_PROVED_Q": 7
+  },
+  "6": {
+   "KILL_CERT": 748,
+   "SURV_PROVED_Q": 35,
+   "UNDECIDED": 1
+  }
+ },
+ "c6_content_sha256": "8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba",
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p04_engine.py": "ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e",
+  "p04_hashes.py": "e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee",
+  "p04_rank6.py": "f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3",
+  "p04_regen6.py": "7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f",
+  "p04_verify6.py": "c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0"
+ },
+ "controls_in_list": 2,
+ "controls_killed": 0,
+ "e1_scope": "all",
+ "finished": "2026-11-28 20:52:40",
+ "kept": 44,
+ "kills_content_sha256": "40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7",
+ "labels": {
+  "KILL_CERT": 956,
+  "SURV_PROVED_Q": 43,
+  "UNDECIDED": 1
+ },
+ "lists": {
+  "L6_content_sha256": "67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd",
+  "kills_content_sha256": "40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7",
+  "n_L6": 44,
+  "n_kills": 956,
+  "n_recipes": 97
+ },
+ "mode": "pilot",
+ "n_patterns": 1000,
+ "n_red_flags": 0,
+ "pass2": {
+  "budget": 120.0,
+  "projection_s": {
+   "pass1": 459.65581464767456,
+   "pass2_worst": 877.5,
+   "pass3": 277.1866587615001,
+   "pass4": 15005.521924891
+  },
+  "reasons": {
+   "kept_q_cap_time": 13
+  }
+ },
+ "pass2_n": 13,
+ "policy": "S3",
+ "red_flags": [],
+ "status6_content_sha256": "cc7af6cd8d8e9983abd470a20da858b9af4a0de6020af86ba60d60c536203cce",
+ "szo_C6": 537230,
+ "szo_L6": 20229,
+ "undecided_by_modp": {
+  "kill": 1
+ },
+ "undecided_by_pipeline": {
+  "kept_q_cap_time": 1
+ },
+ "undecided_e1_constant": 1,
+ "undecided_e1_constant_patterns": [
+  "001023114523115"
+ ],
+ "verify6": {
+  "L6_content_sha256": "67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd",
+  "cpu_check_s": 33.37815443300428,
+  "cpu_regen_s": 697.6234567309998,
+  "fails": [],
+  "kills_content_sha256": "40ebb8a01d8be4a98d8ecfd878e22277379ca200abb250f21f469da7038614b7",
+  "n_L6": 44,
+  "n_failed": 0,
+  "n_kills": 956,
+  "n_recipe_ok": 97,
+  "n_recipes": 97,
+  "n_stored_ok": 859,
+  "result": "PASS",
+  "selftest_ok": true,
+  "time": "2026-11-28 20:46:00",
+  "wall_s": 390.1541759967804,
+  "workers": 2
+ },
+ "wall_s": {
+  "pass0": 35.25780701637268,
+  "pass1": 459.65581464767456,
+  "pass2": 314.09202790260315,
+  "pass3": 392.0636806488037,
+  "pass4": 7.768373727798462
+ }
+}

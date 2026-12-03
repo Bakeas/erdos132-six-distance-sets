@@ -1,0 +1,101 @@
+p08_make_archive.py  started 2026-12-03 09:21:13
+  Python 3.13.18 on Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39
+  script content SHA-256 ba0b8596258ecab47e1a905fc99774a2e5ea0a0cb9c360ba6860374ce50f30cd
+  root /home/claude/mock/Erdos 132
+  output /home/claude/mock/Erdos 132/release
+  AI-generated (Claude, Anthropic); reads P03 ... P08, writes only into the output folder.
+
+MANIFEST /home/claude/mock/Erdos 132/P07/manifest/manifest.tsv
+  [OK  ] manifest.tsv exists
+  TEST MODE (mock tree): the accepted hashes of the two manifest files are replaced by those on disk
+  [OK  ] manifest.tsv content SHA-256 48238edfbd429143e15eaeb6efd2d090085cce621e9a020829f08d79475c08a5 = the accepted value 3ad27d14...f0fe
+  [OK  ] manifest.tsv has 572 rows and the columns path, size_bytes, sha256, hash_kind, role
+  572 files, 0.12 GB
+
+SELECTION (rules of the P08 prompt)
+  to copy from the manifest: 547 files, 9.8 MB
+  certificate files kept out (archived separately): 4 files, 0.00 GB
+  Cayley-Menger certificates: 0.00 GB -> included (below 1 GB)
+  not copied (above 100 MB): 1 files, 0.11 GB
+  not copied (code (not p0*.py)): 10 files, 0.0 MB
+  not copied (other): 2 files, 0.0 MB
+  not copied (run data): 8 files, 0.1 MB
+  [OK  ] no selected file is above 100 MB
+  [OK  ] no kill-certificate bundle is selected
+  [OK  ] P07/p07_check2.py in the manifest is the fixed version (content e15ccca0cd4f...)
+  [OK  ] P07/p07_util.py in the manifest is the fixed version (content 8865d4f5a8c0...)
+
+CERTIFICATE PLAN
+  /home/claude/mock/Erdos 132/release/certificates_plan.md: 4 files, 0.00 GB in 2 folders; hash lists in /home/claude/mock/Erdos 132/release/certificates_hashes
+    P03: levels 4-5, and level-6 benchmark certificates      1 files  0.00 GB
+    level 6, first pass (P04)                          3 files  0.00 GB
+
+COPY AND VERIFY into /home/claude/mock/Erdos 132/release/erdos132-six-distance-sets
+  ... 500 / 547 (0 s)
+  [OK  ] every selected file exists on this PC (0 missing)
+  [OK  ] every copied file has the size and hash listed in manifest.tsv, before and after copying (0 bad)
+
+FILES NOT IN THE MANIFEST
+  [OK  ] P08\SHA256SUMS.txt (hashes of the P08 package files) exists
+  [OK  ] P07/manifest/manifest.tsv: content hash = expected (accepted by the orchestrator, 48238edfbd42...)
+  [OK  ] P07/manifest/manifest.tsv copied unchanged
+  [OK  ] P07/manifest/manifest_summary.md: content hash = expected (accepted by the orchestrator, cdb42d00fca2...)
+  [OK  ] P07/manifest/manifest_summary.md copied unchanged
+  [OK  ] P08/P08_report.md: content hash = expected (P08 package, 7bdf9df55f14...)
+  [OK  ] P08/P08_report.md copied unchanged
+  [OK  ] P08/README_P08.txt: content hash = expected (P08 package, f35a7244729d...)
+  [OK  ] P08/README_P08.txt copied unchanged
+  [OK  ] P08/orchestrator_checks/check_leaves_indep.py: content hash = expected (P08 package, 55a05707a049...)
+  [OK  ] orchestrator_checks/check_leaves_indep.py copied unchanged
+  [OK  ] P08/orchestrator_checks/check_leaves_indep2.py: content hash = expected (P08 package, e5e5eb14d46c...)
+  [OK  ] orchestrator_checks/check_leaves_indep2.py copied unchanged
+  [OK  ] P08/orchestrator_checks/szo_point_test.py: content hash = expected (P08 package, cea5bc817096...)
+  [OK  ] orchestrator_checks/szo_point_test.py copied unchanged
+  [OK  ] P08/orchestrator_checks/szo_v2v1_probe.py: content hash = expected (P08 package, 0b8bfd3879ec...)
+  [OK  ] orchestrator_checks/szo_v2v1_probe.py copied unchanged
+  [OK  ] P08/p08_make_archive.py: content hash = expected (P08 package, ba0b8596258e...)
+  [OK  ] P08/p08_make_archive.py copied unchanged
+  [OK  ] P08/paper/erdos132_six_distance_replication.pdf: raw hash = expected (P08 package, afc4fa0bf6d8...)
+  [OK  ] paper/erdos132_six_distance_replication.pdf copied unchanged
+  [OK  ] P08/paper/erdos132_six_distance_replication.tex: content hash = expected (P08 package, 16920c7ace7c...)
+  [OK  ] paper/erdos132_six_distance_replication.tex copied unchanged
+  [OK  ] P08/reference_logs/plan_from_PC_manifest/certificates_plan.md: content hash = expected (P08 package, bf6862314ffa...)
+  [OK  ] P08/reference_logs/plan_from_PC_manifest/certificates_plan.md copied unchanged
+  [OK  ] P08/reference_logs/plan_from_PC_manifest/p08_make_archive.log: content hash = expected (P08 package, cba2820aab66...)
+  [OK  ] P08/reference_logs/plan_from_PC_manifest/p08_make_archive.log copied unchanged
+  [OK  ] P08/variant_test/p08_variants.py: content hash = expected (P08 package, 1eccd090caa7...)
+  [OK  ] P08/variant_test/p08_variants.py copied unchanged
+  [OK  ] P08/variant_test/reference_p08_variants_results_sandbox.json: content hash = expected (P08 package, b0c72c683f63...)
+  [OK  ] P08/variant_test/reference_p08_variants_results_sandbox.json copied unchanged
+  [OK  ] P08/variant_test/reference_p08_variants_sandbox.log: content hash = expected (P08 package, a6e51d57028c...)
+  [OK  ] P08/variant_test/reference_p08_variants_sandbox.log copied unchanged
+
+GENERATED FILES
+
+FINAL CHECKS
+  [OK  ] no file in the repository folder is above 100 MB
+  [OK  ] no certs* folder in the repository (except the Cayley-Menger certificates, below 1 GB)
+  [OK  ] no kill-certificate .jsonl.gz file in the repository
+  [OK  ] README.md is in the repository
+  [OK  ] LICENSE is in the repository
+  [OK  ] LICENSE-DATA.md is in the repository
+  [OK  ] CITATION.cff is in the repository
+  [OK  ] SHA256SUMS.txt is in the repository
+  [OK  ] certificates_plan.md is in the repository
+  [OK  ] P07/manifest/manifest.tsv is in the repository
+  [OK  ] P07/manifest/manifest_summary.md is in the repository
+  [OK  ] P07/t1/leaf_R13.json is in the repository
+  [OK  ] P07/t1/leaf_H13.json is in the repository
+  [OK  ] P07/t1/leaf_R12_plus_centre.json is in the repository
+  [OK  ] P07/p07_check2.py is in the repository
+  [OK  ] P07/p07_util.py is in the repository
+  [OK  ] P03/p03_cert_check.py is in the repository
+  [OK  ] the paper (.tex and .pdf) is in the repository
+  [OK  ] the orchestrator's check scripts are in the repository
+
+repository folder: /home/claude/mock/Erdos 132/release/erdos132-six-distance-sets
+  574 files, 10.7 MB (10709459 bytes)
+release folder (repository + plan + hash lists + log): 10.7 MB
+
+Total runtime 0.1 s
+RESULT: PASS

@@ -1,0 +1,147 @@
+========================================================================
+p06b_controls.py  (Erdos #132, worker prompt P06b, task T2: exact positive controls)
+started  : 2026-11-30 18:36:59
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+  p06b_controls.py   content SHA-256 fd86e86228c23438175c46c1eadbb5c3e0b2322287787dd61174e49eb07e01fb
+  p03_core.py        content SHA-256 cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+========================================================================
+  [OK]   p03_core.py is the unchanged P03 file (cba8a4e7...)
+
+control sets (seed 20261126): 34 sets
+    R5                                             5 points, 2 distances
+    R6                                             6 points, 3 distances
+    R7                                             7 points, 3 distances
+    R8                                             8 points, 4 distances
+    R9                                             9 points, 4 distances
+    R10                                           10 points, 5 distances
+    R11                                           11 points, 5 distances
+    R12                                           12 points, 6 distances
+    R13                                           13 points, 6 distances
+    R5+centre                                      6 points, 3 distances
+    R6+centre                                      7 points, 3 distances
+    R7+centre                                      8 points, 4 distances
+    R8+centre                                      9 points, 5 distances
+    R9+centre                                     10 points, 5 distances
+    R10+centre                                    11 points, 6 distances
+    R11+centre                                    12 points, 6 distances
+    R12+centre                                    13 points, 6 distances
+    H13 (hexagram+centre)                         13 points, 6 distances
+    E12 (12-point 5-distance lattice set)         12 points, 5 distances
+    random triangular-lattice set #0 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #1 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #2 (8 pts)       8 points, 6 distances
+    random triangular-lattice set #3 (7 pts)       7 points, 5 distances
+    random triangular-lattice set #4 (7 pts)       7 points, 3 distances
+    random triangular-lattice set #5 (7 pts)       7 points, 6 distances
+    random triangular-lattice set #6 (12 pts)     12 points, 5 distances
+    random triangular-lattice set #7 (7 pts)       7 points, 5 distances
+    random triangular-lattice set #8 (7 pts)       7 points, 6 distances
+    random triangular-lattice set #9 (9 pts)       9 points, 5 distances
+    random square-lattice set #0 (8 pts)           8 points, 5 distances
+    random square-lattice set #1 (8 pts)           8 points, 5 distances
+    random square-lattice set #2 (7 pts)           7 points, 4 distances
+    random square-lattice set #3 (8 pts)           8 points, 6 distances
+    random square-lattice set #4 (7 pts)           7 points, 4 distances
+  sets with at least 13 points: ['R13', 'R12+centre', 'H13 (hexagram+centre)']
+
+CHECK of the canonical-form search against plain brute force
+  [OK]   n = 7: this search gives 350 patterns, content SHA-256 a44127ded709be41... = P05's controls7.txt (made by brute force over 5,040 orders) (2 s)
+  [OK]   n = 8: 40 seeded subsets, search = brute force over all 40320 orders; 20 random relabellings of one pattern give the same canonical form (6 s)
+  [OK]   n = 9: 3 seeded subsets, search = brute force over all 362880 orders; 20 random relabellings of one pattern give the same canonical form (5 s)
+
+controls8.txt: 267 distinct canonical 8-point patterns   content SHA-256 f262c2a88b7830fbf792f4e6f577d43de56d5993fb3cbfa548223a9bcadcfe65   (2 s)
+  by number of colours: {4: 11, 5: 94, 6: 162}
+  by first source set:
+    E12 (12-point 5-distance lattice set)         59
+    H13 (hexagram+centre)                         126
+    R10                                           3
+    R10+centre                                    4
+    R11                                           2
+    R11+centre                                    4
+    R12                                           21
+    R12+centre                                    25
+    R13                                           10
+    R7+centre                                     1
+    R8                                            1
+    R8+centre                                     1
+    R9                                            1
+    R9+centre                                     2
+    random square-lattice set #0 (8 pts)          1
+    random square-lattice set #3 (8 pts)          1
+    random triangular-lattice set #2 (8 pts)      1
+    random triangular-lattice set #9 (9 pts)      4
+  [OK]   controls8: sorted, distinct, 28 entries each
+
+controls9.txt: 157 distinct canonical 9-point patterns   content SHA-256 60802935587a2d61f013640b785a2ded20f08ed20d299795d1a5e1ac7c6b318b   (1 s)
+  by number of colours: {4: 3, 5: 47, 6: 107}
+  by first source set:
+    E12 (12-point 5-distance lattice set)         35
+    H13 (hexagram+centre)                         74
+    R10                                           1
+    R10+centre                                    3
+    R11                                           1
+    R11+centre                                    2
+    R12                                           9
+    R12+centre                                    21
+    R13                                           7
+    R8+centre                                     1
+    R9                                            1
+    R9+centre                                     1
+    random triangular-lattice set #9 (9 pts)      1
+  [OK]   controls9: sorted, distinct, 36 entries each
+
+controls10.txt: 68 distinct canonical 10-point patterns   content SHA-256 4f27d36960481a7f30a5325ea38b4dd480b26858f9e22895f8c5777cc7211204   (1 s)
+  by number of colours: {5: 18, 6: 50}
+  by first source set:
+    E12 (12-point 5-distance lattice set)         13
+    H13 (hexagram+centre)                         33
+    R10                                           1
+    R10+centre                                    1
+    R11                                           1
+    R11+centre                                    1
+    R12                                           5
+    R12+centre                                    9
+    R13                                           3
+    R9+centre                                     1
+  [OK]   controls10: sorted, distinct, 45 entries each
+
+controls11.txt: 24 distinct canonical 11-point patterns   content SHA-256 c62dcb43a94fe844873ab6f671ea2a4ced160b3d7caae5d9b203ffb2e4f9841f   (0 s)
+  by number of colours: {5: 4, 6: 20}
+  by first source set:
+    E12 (12-point 5-distance lattice set)         3
+    H13 (hexagram+centre)                         11
+    R10+centre                                    1
+    R11                                           1
+    R11+centre                                    1
+    R12                                           1
+    R12+centre                                    5
+    R13                                           1
+  [OK]   controls11: sorted, distinct, 55 entries each
+
+controls12.txt: 8 distinct canonical 12-point patterns   content SHA-256 a60e10cc3c5f70f4978d50716aeb807a1ec957e018b5786368db371c5f67ae63   (0 s)
+  by number of colours: {5: 1, 6: 7}
+  by first source set:
+    E12 (12-point 5-distance lattice set)         1
+    H13 (hexagram+centre)                         3
+    R11+centre                                    1
+    R12                                           1
+    R12+centre                                    1
+    R13                                           1
+  [OK]   controls12: sorted, distinct, 66 entries each
+
+controls13.txt: 3 distinct canonical 13-point patterns   content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17   (0 s)
+  by number of colours: {6: 3}
+  by first source set:
+    H13 (hexagram+centre)                         1
+    R12+centre                                    1
+    R13                                           1
+  [OK]   controls13: sorted, distinct, 78 entries each
+  the 13-point control patterns:
+    000001010201201021100033445503435450043535401045353410205453431201055443321100  R12+centre
+    000001010201201021100100223310203231120303214123030241513230204514133220054411  H13 (hexagram+centre)
+    001102120321304231405324150534251504435251403453524130254534231201554433221100  R13
+  [OK]   n = 13: exactly 3 patterns, one each from R13, R12+centre and the hexagram+centre (H13)
+
+Total runtime: 17 s
+RESULT: PASS

@@ -1,0 +1,18 @@
+{
+ "C_content_sha256": "80eedea71b124dc2f83009bb86ff81a1fc300f26e9eb12c3e7d826ba4fa42f70",
+ "C_lines_sha256": "23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf",
+ "by_colours": {
+  "4": 14,
+  "5": 143,
+  "6": 1408
+ },
+ "controls": "controls8.txt",
+ "engine": "p05_gen.py",
+ "input": "/home/claude/work/Erdos 132/P06/recert7/L7_v2.txt",
+ "input_content_sha256": "89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8",
+ "level": 8,
+ "n_C": 1565,
+ "n_input": 4667,
+ "szo_C": 1565,
+ "wall_s": 18.09252667427063
+}

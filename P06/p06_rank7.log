@@ -1,0 +1,181 @@
+========================================================================
+p06_rank7.py  (Erdos #132, worker prompt P06a, task T2)  mode: FULL RUN
+started  : 2026-12-01 01:40:15
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  log file: C:\Users\bakea\Desktop\big money problems\Erdos 132\P06\p06_rank7.log (appended on every start)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+
+========================================================================
+INPUT
+========================================================================
+  L6_v3.txt: content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67  (C:\Users\bakea\Desktop\big money problems\Erdos 132\P06\recert6b\L6_v3.txt)
+  [OK]   L6_v3.txt content hash = its .content.sha256 sidecar
+  [OK]   the engine-free re-check of T0(b) passed and recomputed this L6_v3 (verify_recert_summary.json)
+  C7.txt.gz: content SHA-256 9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c   (local .gz file hash 24364b55abb35a070b5a527db9b6b42e6fee1cfcdb8b494f0605f01e5fd57647, not comparable across machines)
+  [OK]   C7 content hash = its .content.sha256 sidecar (written by p05_gen.py)
+  [OK]   C7 was generated from this L6_v3.txt (header: # L6_v3.txt SHA-256: 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67)
+  [OK]   |C7| = 14732, sorted, distinct, 21 entries each, = the header count
+  controls7.txt: content SHA-256 a44127ded709be4123fe752904569ee005c9cd0486a9a008e4d7ebd7367b1934 ; 350 control patterns
+  [OK]   controls7.txt is the P05 file (a44127de...1934), 350 patterns, all in C7
+  chunks: 32 (chunk of a pattern = first 48 bits of its SHA-256, mod 32; sizes 421..500)
+  p03_core.py in P06 is identical to the P05 copy
+  p03_cert_check.py in P06 is identical to the P05 copy
+  p05_engine.py in P06 is identical to the P05 copy
+
+========================================================================
+SETUP
+========================================================================
+  Q-stage order: RABQ-first  (pilot recommendation: RABQ-first)
+  storage need, pilot, order RABQ-first (upper 95% bounds): S1 (keep all certificates) 0.6 GB, S3 (recipes above 300 KB) 0.3 GB
+  free disk space on this drive: 126.7 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: S1
+  run folder: C:\Users\bakea\Desktop\big money problems\Erdos 132\P06
+  workers 7, RAM budget 7.0 GB in total (per worker: hard limit 1024 MB, a task stops if it grows by 717 MB)
+  Q-stage methods, in this order: replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ (each its own task; method 1 may use half of the remaining budget, ...)
+  storage policy: S1 (S3 threshold 300000 bytes gzip); free disk 126.7 GB
+
+========================================================================
+PASS 0  the 350 positive controls (exact planar sets: must NEVER be killed; mod p must never say kill)
+========================================================================
+  outcomes: {'kept_gb_complete': 350}
+  [OK]   no positive control was killed; the mod-p triage never said 'kill' for a control
+
+========================================================================
+PASS 1  triage + Q stage (replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ), budget 10 s per system, 7 workers
+========================================================================
+  pass1: 14732 systems in 32 chunks; already done: 0 systems (0 chunks finished)
+  [01:42 pass1] 3992 / 14732 (27.1%)  rate 31.38/s  ETA this pass 6 min | this session: {'kept_gb_complete': 1299, 'kill': 2693} | free disk 127 GB
+  [01:44 pass1] 7774 / 14732 (52.8%)  rate 31.43/s  ETA this pass 4 min | this session: {'kept_gb_complete': 2456, 'kill': 5318} | free disk 126 GB
+  [01:46 pass1] 11762 / 14732 (79.8%)  rate 32.02/s  ETA this pass 2 min | this session: {'kept_gb_complete': 3739, 'kill': 8023} | free disk 126 GB
+  pass1: session finished in 8 min wall: {'kept_gb_complete': 4667, 'kill': 10065} (killed workers 0, recycled 54, largest worker memory 474 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s; then a memory retry round
+========================================================================
+  pass 1 took 8 min wall; 0 systems go to pass 2: {}
+  projection: pass 2 at most 0 s (every system using its full 120 s, +50% for the memory retry round), pass 3 ~2 min, pass 4 at most ~11.1 h -> total at most 11.3 h (rule: <= 40 h)
+  0 systems, budget 120 s each
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills7.txt.gz : 10065 patterns   content SHA-256 6824f0e783bea3521ea803c70b485515e2c022552eabb113913f43c0ab5db0fe   (local .gz file hash 31398fb4fcc10f5a0abd8327860715a79f3e53b400fcdc3f2bf456225757ddcc, not comparable across machines)
+  L7.txt        : 4667 patterns   content SHA-256 89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8
+  recipes7.jsonl: 0 recipes
+  stored certificates: 10065 in certs7\ (0.45 GB on disk); recipe-only: 0
+
+========================================================================
+PASS 3  independent re-check (p06_verify7.py, separate program; its own log: p06_verify7.log in the run folder)
+========================================================================
+  running: C:\Users\bakea\anaconda3\envs\c7\python.exe "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06\p06_verify7.py" --dir "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06" --workers 7 --ram-gb 7.0
+  p06_verify7.py result: PASS
+  verified kills: 10065 (stored 10065, from recipes 0); certificates failing: 0; heredity check: PASS
+  [OK]   kill list: pass 3 content hash 6824f0e783bea3521ea803c70b485515e2c022552eabb113913f43c0ab5db0fe = this script's
+  [OK]   L7      : pass 3 content hash 89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8 = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 2^62-57 and 2^63-25, cap 15 s each, for all 4667 kept patterns; already done: 0
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261130): 1000 patterns, already done 0
+  E1 sample: {'gb_complete': 999, 'hard_timeout': 1} ; mean 0.15 s per pattern -> all 4667 kept patterns: 2 min wall
+  -> within 8 h: running E1 on ALL kept patterns
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on all kept patterns: 4667 patterns, already done 1000
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status7.tsv   : 14732 lines + header   content SHA-256 867254c892b35fe21f8d193b3ef0b2e59077389d7b9709c255fd5fb1ada8f6a5
+  L7_labels.tsv : 4667 lines + header   content SHA-256 017bf8d014c6763ca73b6ad973680780f23fe43356fae301038baff3e24e924a
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 7)
+========================================================================
+  patterns tested: 14732   (|C7|; SzO Table 9, #CGM at n = 7: 14,732)
+  KILL_CERT      :  10065   (certificate verified in pass 3)
+  kept (|L7|)    :   4667   (SzO Table 9, '#CGM up to (5)' at n = 7: 4,667; difference +0; not interpreted -- T3 decides more patterns first)
+    SURV_PROVED_Q:   4666   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :      1   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :      0
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          3 |         2 |          0 |      2 |        2 |       0 |         0
+          4 |        35 |          1 |     34 |       34 |       0 |         0
+          5 |       392 |         30 |    362 |      362 |       0 |         0
+          6 |     14303 |      10034 |   4269 |     4268 |       1 |         0
+
+  kills by method: {'replay-normal-RABQ': 10065}
+  UNDECIDED by final pipeline outcome: {}
+  UNDECIDED where E1 over Q found a constant (no checked certificate, so kept): 0
+  positive controls in this pattern list: 350, killed: 0  (pass 0 checked all 350)
+  wall time per pass on this PC: pass0 3 s, pass1 8 min, pass3 2 min, pass4 4 min
+  largest worker memory: 474 MB
+  summary7.json written (content SHA-256 0ef93aee4a29d4cb8bfd0b12e9579ce0f0eaa279bf115c919cf1f0e67c3ed5cd)
+  keep-awake: released
+RESULT: PASS

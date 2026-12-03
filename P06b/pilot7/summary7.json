@@ -1,0 +1,115 @@
+{
+ "C_content_sha256": "9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c",
+ "L7_content_sha256": "dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564",
+ "L7_labels_content_sha256": "d78c494f3ed7cabfdad3bc57a33d8fe964588b6c354b682d89b2be6e3585d32d",
+ "L_prev_content_sha256": "171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67",
+ "L_prev_path": "C:\\Users\\bakea\\Desktop\\big money problems\\Erdos 132\\P06\\recert6b\\L6_v3.txt",
+ "by_colours": {
+  "4": {
+   "SURV_PROVED_Q": 1
+  },
+  "5": {
+   "KILL_CERT": 2,
+   "SURV_PROVED_Q": 21
+  },
+  "6": {
+   "KILL_CERT": 652,
+   "SURV_PROVED_Q": 242
+  }
+ },
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p05_engine.py": "ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874",
+  "p06_engine.py": "b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29",
+  "p06b_chain.py": "ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8",
+  "p06b_checker_tests.py": "7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b",
+  "p06b_controls.py": "4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8",
+  "p06b_gen.py": "a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7",
+  "p06b_gen_validate.py": "8296a864ad98058e10228a233859a56f0d5b8d4604340ebdf6f170760cab1745",
+  "p06b_rankn.py": "2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a",
+  "p06b_recertify.py": "d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139",
+  "p06b_regenn.py": "1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5",
+  "p06b_util.py": "0765659ba24f7cb9eff407b260763e688318d94b8e5d87d71992d52ce64c99aa",
+  "p06b_verify_recert.py": "8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf",
+  "p06b_verifyn.py": "d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516"
+ },
+ "controls_in_list": 22,
+ "controls_killed": 0,
+ "e1_scope": "all",
+ "finished": "2026-12-01 01:32:50",
+ "kept": 264,
+ "kills_by_method": {
+  "replay-normal-RABQ": 654
+ },
+ "kills_content_sha256": "c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d",
+ "labels": {
+  "KILL_CERT": 654,
+  "SURV_PROVED_Q": 264
+ },
+ "level": 7,
+ "lists": {
+  "L7_content_sha256": "dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564",
+  "kills_content_sha256": "c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d",
+  "n_L7": 264,
+  "n_kills": 654,
+  "n_recipes": 31
+ },
+ "mode": "pilot",
+ "n_C": 14732,
+ "n_patterns": 918,
+ "n_red_flags": 0,
+ "order": "RABQ-first",
+ "pass2": {
+  "budget": 120.0,
+  "projection_s": {
+   "pass1": 38.010258197784424,
+   "pass2_worst": 0.0,
+   "pass3": 6.049528428570089,
+   "pass4": 2262.8571428571427
+  },
+  "reasons": {}
+ },
+ "pass2_n": 0,
+ "policy": "S3",
+ "red_flags": [],
+ "regression_p06_pilot7": {
+  "L": true,
+  "kills": true,
+  "labels": true
+ },
+ "status7_content_sha256": "abf4ab02e9abbdd716a3677888ce875999aa98b0c88705fc2d900e06f32bdb9a",
+ "szo_C": 14732,
+ "szo_L": 4667,
+ "undecided_by_pipeline": {},
+ "undecided_e1_constant": 0,
+ "undecided_e1_constant_patterns": [],
+ "verify7": {
+  "L_content_sha256": "dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564",
+  "cpu_check_s": 19.467320899799233,
+  "cpu_regen_s": 43.96547500000452,
+  "fails": [],
+  "heredity": "PASS",
+  "kills_content_sha256": "c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d",
+  "level": 7,
+  "n_L": 264,
+  "n_failed": 0,
+  "n_kills": 654,
+  "n_recipe_ok": 31,
+  "n_recipes": 31,
+  "n_stored_ok": 623,
+  "result": "PASS",
+  "selftest_level": 7,
+  "selftest_ok": true,
+  "time": "2026-12-01 01:32:06",
+  "wall_s": 22.583425521850586,
+  "workers": 7
+ },
+ "wall_s": {
+  "mem_max_mb": 301.78125,
+  "pass0": 2.6550731658935547,
+  "pass1": 38.010258197784424,
+  "pass3": 24.01125955581665,
+  "pass4": 19.398731470108032
+ }
+}

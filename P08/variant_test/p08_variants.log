@@ -1,0 +1,370 @@
+p08_variants.py  (P08 Task A)  started 2026-12-03 17:04:04
+  Python 3.12.16 on Windows-10-10.0.19045-SP0
+  python-flint 0.9.0, sympy 1.14.0
+  script content SHA-256 1eccd090caa7af06b487cdb248a9927b724f71a843a31a3ba83914fecb1e06a8
+  AI-generated (Claude, Anthropic); exact arithmetic only; not reviewed by a human.
+
+R13 pattern (13 points, 78 edges): 001102120321304231405324150534251504435251403453524130254534231201554433221100
+  [OK  ] the R13 pattern has 78 edges and exactly the 6 colours 0..5
+  [OK  ] the pattern is a line of ..\..\P06b\controls13.txt (content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17 = controls13 = L13)
+
+====================================================================================================
+VARIANT ref (our full system, base 12)  (kind full, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 8265  (built in 0.8 s)
+  flint degrevlex Groebner basis: 15 elements (87.0 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] ref (our full system, base 12): v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (i) principal 3x3 minors  (kind p3, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 35  (built in 0.0 s)
+  flint degrevlex Groebner basis: 15 elements (5.8 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (i) principal 3x3 minors: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (ii) principal minors of orders 3 and 4  (kind p34, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 92  (built in 0.1 s)
+  flint degrevlex Groebner basis: 15 elements (9.3 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (ii) principal minors of orders 3 and 4: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (iii) CM determinants, 4-subsets with the base point  (kind cm_base, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 35  (built in 0.1 s)
+  flint degrevlex Groebner basis: 15 elements (5.8 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (iii) CM determinants, 4-subsets with the base point: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (iv) CM determinants, all 4-subsets  (kind cm_all, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 35  (built in 0.2 s)
+  flint degrevlex Groebner basis: 15 elements (5.8 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (iv) CM determinants, all 4-subsets: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (v-r) circle, rank(rJ - D) <= 2  (kind v_r, variables x1,x2,x3,x4,x5,r, base point 12)
+  generators (distinct, nonzero, up to sign): 1659  (built in 1.0 s)
+  flint degrevlex Groebner basis: 16 elements (1.5 s); dimension 0; standard monomials 6
+      2*x5^2 - 8*x2 - 16*x3 - 24*x4 - 32*x5 + 65*r + 8
+      x2*x5 - 2*x2 - 3*x3 - 5*x4 - 7*x5 + 13*r + 2
+      2*x1 + 2*x2 + 2*x3 + 2*x4 + 2*x5 - 13*r + 2
+      x3*x5 - 3*x2 - 7*x3 - 9*x4 - 11*x5 + 26*r + 2
+      13*r^2 - 16*x2 - 28*x3 - 36*x4 - 40*x5 + 78*r + 20
+      2*x4*x5 - 8*x2 - 16*x3 - 24*x4 - 28*x5 + 65*r + 6
+      x5*r - 2*x2 - 4*x3 - 6*x4 - 8*x5 + 16*r + 2
+      x3^2 - 3*x2 - 6*x3 - 5*x4 - 5*x5 + 13*r + 3
+      x4^2 - 3*x2 - 7*x3 - 11*x4 - 11*x5 + 26*r + 3
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      2*x2*x3 - 6*x2 - 8*x3 - 6*x4 - 4*x5 + 13*r + 6
+      x2*x4 - 3*x2 - 4*x3 - 5*x4 - 5*x5 + 13*r + 2
+      2*x3*x4 - 6*x2 - 12*x3 - 16*x4 - 16*x5 + 39*r + 6
+      x2*r - 2*x2 - 2*x3 - 2*x4 - 2*x5 + 4*r + 2
+      x3*r - 2*x2 - 4*x3 - 4*x4 - 4*x5 + 10*r + 2
+      x4*r - 2*x2 - 4*x3 - 6*x4 - 6*x5 + 14*r + 2
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (v-r) circle, rank(rJ - D) <= 2: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (21 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5  (kind v_a, variables a0,a1,a2,a3,a4,a5, base point 12)
+  generators (distinct, nonzero, up to sign): 1659  (built in 0.7 s)
+  flint degrevlex Groebner basis: 21 elements (1.7 s); dimension 0; standard monomials 13
+      2*a0*a5^2 - 2*a0*a5 - a4*a5 - a5^2 + a4 + a5
+      2*a2*a5^2 - 3*a2*a5 - a3*a5 + a2 + a3
+      2*a1*a5^2 - 2*a1*a5 - a3*a5 - a4*a5 + a3 + a4
+      2*a3*a5^2 - a1*a5 - a2*a5 - 2*a3*a5 + a1 + a2
+      2*a4*a5^2 - a0*a5 - a1*a5 - 2*a4*a5 + a0 + a1
+      a0*a1 - 2*a1*a5 - a3*a5 - a4*a5 + 2*a5^2 - a0 + a1 + a3 + a4 - 1
+      2*a5^3 - a0*a5 - 2*a5^2 + a0 - a5 + 1
+      a0^2 - 2*a0*a5 - a4*a5 + a5^2 + a4 + a5 - 1
+      a1^2 + 2*a0*a5 - 4*a1*a5 - 3*a2*a5 - 3*a3*a5 - a4*a5 + 5*a5^2 - 2*a0 + 2*a1 + 3*a2 + 3*a3 + a4 - a5 - 3
+      a0*a2 - 3*a2*a5 - a3*a5 + 2*a5^2 - a0 + 2*a2 + a3 - 1
+      a1*a2 + 4*a0*a5 - 3*a1*a5 - 7*a2*a5 - 5*a3*a5 + a4*a5 + 6*a5^2 - 4*a0 + 2*a1 + 6*a2 + 5*a3 - a4 - 2*a5 - 3
+      a2^2 + 5*a0*a5 - 3*a1*a5 - 11*a2*a5 - 7*a3*a5 + a4*a5 + 9*a5^2 - 5*a0 + 3*a1 + 9*a2 + 7*a3 - a4 - 3*a5 - 5
+      a0*a3 - a1*a5 - a2*a5 - 2*a3*a5 + 2*a5^2 - a0 + a1 + a2 + a3 - 1
+      a1*a3 + 3*a0*a5 - 3*a1*a5 - 5*a2*a5 - 5*a3*a5 + 6*a5^2 - 3*a0 + 2*a1 + 5*a2 + 4*a3 - 2*a5 - 3
+      a2*a3 + 5*a0*a5 - 3*a1*a5 - 9*a2*a5 - 7*a3*a5 + a4*a5 + 8*a5^2 - 5*a0 + 3*a1 + 8*a2 + 6*a3 - a4 - 3*a5 - 4
+      a3^2 + 4*a0*a5 - 3*a1*a5 - 7*a2*a5 - 7*a3*a5 + a4*a5 + 7*a5^2 - 4*a0 + 3*a1 + 7*a2 + 5*a3 - a4 - 2*a5 - 4
+      a0*a4 - a0*a5 - a1*a5 - 2*a4*a5 + 2*a5^2 + a1 + a4 - 1
+      a1*a4 + a0*a5 - 3*a1*a5 - a2*a5 - 2*a3*a5 - 2*a4*a5 + 4*a5^2 - a0 + 2*a1 + a2 + 2*a3 + a4 - a5 - 2
+      a2*a4 + 2*a0*a5 - a1*a5 - 5*a2*a5 - 3*a3*a5 + 4*a5^2 - 2*a0 + a1 + 4*a2 + 3*a3 - a4 - a5 - 2
+      a3*a4 + 2*a0*a5 - 2*a1*a5 - 3*a2*a5 - 3*a3*a5 - a4*a5 + 4*a5^2 - 2*a0 + 2*a1 + 3*a2 + 2*a3 - a5 - 2
+  I + <a1^2 - a1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  extra test: I + <(1-a1)^2 - (1-a1)(1-a0) + (1-a0)^2, t(1-a0) - 1  [v^2 - v + 1 = 0 for v = (1-a1)/(1-a0), a0 != 1]> = <1> ?  YES  (0.0 s)
+  eliminant in a1 (generator of I cap Q[a1]; own normal-form linear algebra, 0.0 s):
+      64a1^8 -96a1^7 -80a1^6 +160a1^5 +8a1^4 -74a1^3 +11a1^2 +8a1 -1
+      factorisation over Z: (64a1^6 +32a1^5 -80a1^4 -32a1^3 +24a1^2 +6a1 -1) * (a1 -1)^2
+  [OK  ] (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+      eliminant in a0: (64a0^6 +32a0^5 -80a0^4 -32a0^3 +24a0^2 +6a0 -1) * (a0 -1)^2
+      eliminant in a2: (64a2^6 +32a2^5 -80a2^4 -32a2^3 +24a2^2 +6a2 -1) * (a2 -1)^2
+      eliminant in a3: (64a3^6 +32a3^5 -80a3^4 -32a3^3 +24a3^2 +6a3 -1) * (a3 -1)^2
+      eliminant in a4: (64a4^6 +32a4^5 -80a4^4 -32a4^3 +24a4^2 +6a4 -1) * (a4 -1)^2
+      eliminant in a5: (64a5^6 +32a5^5 -80a5^4 -32a5^3 +24a5^2 +6a5 -1) * (a5 -1)^2
+  Rabinowitsch: these factors vanish at some solution: ['a0-1', 'a1-1', 'a2-1', 'a3-1', 'a4-1', 'a5-1', 'a0-a1', 'a0-a2', 'a0-a3', 'a0-a4', 'a0-a5', 'a1-a2', 'a1-a3', 'a1-a4', 'a1-a5', 'a2-a3', 'a2-a4', 'a2-a5', 'a3-a4', 'a3-a5', 'a4-a5'] (0.0 s)
+  WITH the Rabinowitsch polynomial: dimension 0, standard monomials 6 (2.0 s)
+
+====================================================================================================
+VARIANT (v-lit) unit-diagonal matrix with entries 1, x1..x5 (literal reading)  (kind v_lit, variables x1,x2,x3,x4,x5, base point 12)
+  generators (distinct, nonzero, up to sign): 1540  (built in 0.7 s)
+  flint degrevlex Groebner basis: 15 elements (0.7 s); dimension 0; standard monomials 6
+      x1*x2 - x1 - x2 + 1
+      x1*x3 - x1 - x3 + 1
+      x1*x4 - x1 - x4 + 1
+      x1^2 - 2*x1 + 1
+      x5^2 - 2*x5 + 1
+      x4*x5 - x4 - x5 + 1
+      x2*x5 - x2 - x5 + 1
+      x3*x5 - x3 - x5 + 1
+      x2*x3 - x2 - x3 + 1
+      x2*x4 - x2 - x4 + 1
+      x2^2 - 2*x2 + 1
+      x1*x5 - x1 - x5 + 1
+      x4^2 - 2*x4 + 1
+      x3^2 - 2*x3 + 1
+      x3*x4 - x3 - x4 + 1
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^2 -2x1 +1
+      factorisation over Z: (x1 -1)^2
+  [OK  ] (v-lit) unit-diagonal matrix with entries 1, x1..x5 (literal reading): v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+      eliminant in x2: (x2 -1)^2
+      eliminant in x3: (x3 -1)^2
+      eliminant in x4: (x4 -1)^2
+      eliminant in x5: (x5 -1)^2
+  Rabinowitsch: these factors vanish at some solution: ['x1-1', 'x2-1', 'x3-1', 'x4-1', 'x5-1', 'x1-x2', 'x1-x3', 'x1-x4', 'x1-x5', 'x2-x3', 'x2-x4', 'x2-x5', 'x3-x4', 'x3-x5', 'x4-x5'] (0.0 s)
+  WITH the Rabinowitsch polynomial: Groebner basis = {1}: no admissible solution (0.7 s)
+
+====================================================================================================
+VARIANT (vi) our full system, base point 0  (kind full, variables x1,x2,x3,x4,x5, base point 0)
+  generators (distinct, nonzero, up to sign): 8265  (built in 0.8 s)
+  flint degrevlex Groebner basis: 15 elements (86.1 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (vi) our full system, base point 0: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+====================================================================================================
+VARIANT (vi) our full system, base point 6  (kind full, variables x1,x2,x3,x4,x5, base point 6)
+  generators (distinct, nonzero, up to sign): 8265  (built in 0.8 s)
+  flint degrevlex Groebner basis: 15 elements (86.3 s); dimension 0; standard monomials 6
+      x1^2 - 2*x1 - x2 + 1
+      x1*x2 - x1 - 2*x2 - x3 + 2
+      x2^2 - 3*x2 - 2*x3 - x4 + 3
+      x1*x3 - x2 - 2*x3 - x4 + 2
+      x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+      x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+      x1*x4 - x3 - 2*x4 - x5 + 2
+      x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+      x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+      x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+      x1*x5 - x4 - 3*x5 + 2
+      x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+      x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+      x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+      x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  I + <x1^2 - x1 + 1> = <1> ?  YES: no solution has v^2 - v + 1 = 0  (0.0 s)
+  eliminant in x1 (generator of I cap Q[x1]; own normal-form linear algebra, 0.0 s):
+      x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1
+      factorisation over Z: (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1)
+  the eliminant is squarefree of degree 6 = number of standard monomials: I is radical and
+  has exactly 6 complex solutions, separated by x1
+  [OK  ] (vi) our full system, base point 6: v^2 - v + 1 divides the eliminant <=> I + <v^2 - v + 1> is not <1> (two tests agree)
+  Rabinowitsch: I + <F> = <1> for every factor F (20 factors, 0.0 s): the Rabinowitsch polynomial removes nothing; with and without it the solution set is the same
+
+IDENTITY CHECK (iii) vs (i): for every 3-subset S of the non-base points, CM(S + {base}) and the principal minor det C_S
+  ratio CM / det C_S over all 220 subsets: ['1']
+  [OK  ] (iii) and (i) generate the same ideal: each CM determinant is a fixed nonzero constant times the principal minor
+
+SECOND CHECK 1 (pure Python, Fractions; no flint, no sympy): the regular 13-gon written exactly in Q(c), c = 2cos(2pi/13)
+  [OK  ] y^6 psi(y + 1/y) = 1 + y + ... + y^12 = Phi_13(y): psi is the minimal polynomial of c (degree 6 = phi(13)/2)
+  labelling pattern point -> vertex: [0, 1, 12, 2, 11, 3, 10, 4, 9, 5, 8, 6, 7]; colour -> polygon steps: {0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6}
+  [OK  ] every colour is one chord length of the 13-gon (steps 1..6)
+  [OK  ] SzO's sextic v^6 - 11v^5 + 45v^4 - 84v^3 + 70v^2 - 21v + 1 vanishes at v = x1 of the 13-gon
+  [OK  ] SzO's formulas w, x, y, z (p. 16) give x2..x5 of the 13-gon: the identity variable map is right
+  [OK  ] v^2 - v + 1 is not zero at v = x1 of the 13-gon (its minimal polynomial is the sextic)
+  [OK  ] ref (our full system, base 12): all 24310 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (i) principal 3x3 minors: all 220 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (ii) principal minors of orders 3 and 4: all 715 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (iii) CM determinants, 4-subsets with the base point: all 220 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (iv) CM determinants, all 4-subsets: all 715 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (v-r) circle, rank(rJ - D) <= 2: all 41041 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5: all 41041 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (vi) our full system, base point 0: all 24310 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (vi) our full system, base point 6: all 24310 generators vanish exactly at the 13-gon point (so at its 6 Galois conjugates)
+  [OK  ] (v-lit): all 41041 generators vanish at x1 = ... = x5 = 1 (G = all-ones matrix, rank 1)
+
+SECOND CHECK 2 (sympy Groebner bases, pure Python, a different implementation): seeded subsets of the generators
+  ref (our full system, base 12): sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.3 s)
+  [OK  ] ref (our full system, base 12): the subset bound (6) equals flint's count (6) for the whole system
+  (i) principal 3x3 minors: sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.3 s)
+  [OK  ] (i) principal 3x3 minors: the subset bound (6) equals flint's count (6) for the whole system
+  (ii) principal minors of orders 3 and 4: sympy GB of 92 of the 92 distinct generators: zero-dimensional, standard monomials 6 (56.5 s)
+  [OK  ] (ii) principal minors of orders 3 and 4: the subset bound (6) equals flint's count (6) for the whole system
+  (iii) CM determinants, 4-subsets with the base point: sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.4 s)
+  [OK  ] (iii) CM determinants, 4-subsets with the base point: the subset bound (6) equals flint's count (6) for the whole system
+  (iv) CM determinants, all 4-subsets: sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.3 s)
+  [OK  ] (iv) CM determinants, all 4-subsets: the subset bound (6) equals flint's count (6) for the whole system
+  (v-r) circle, rank(rJ - D) <= 2: sympy GB of 78 of the 78 distinct generators: zero-dimensional, standard monomials 6 (32.1 s)
+  [OK  ] (v-r) circle, rank(rJ - D) <= 2: the subset bound (6) equals flint's count (6) for the whole system
+  (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5: sympy GB of 289 of the 289 distinct generators: zero-dimensional, standard monomials 13 (267.7 s)
+  [OK  ] (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5: the subset bound (13) equals flint's count (13) for the whole system
+  (v-lit) unit-diagonal matrix with entries 1, x1..x5 (literal reading): sympy GB of 78 of the 78 distinct generators: zero-dimensional, standard monomials 6 (3.8 s)
+  [OK  ] (v-lit) unit-diagonal matrix with entries 1, x1..x5 (literal reading): the subset bound (6) equals flint's count (6) for the whole system
+  (vi) our full system, base point 0: sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.4 s)
+  [OK  ] (vi) our full system, base point 0: the subset bound (6) equals flint's count (6) for the whole system
+  (vi) our full system, base point 6: sympy GB of 35 of the 35 distinct generators: zero-dimensional, standard monomials 6 (5.3 s)
+  [OK  ] (vi) our full system, base point 6: the subset bound (6) equals flint's count (6) for the whole system
+
+CONCLUSIONS
+  ref (our full system, base 12)                                              dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (i) principal 3x3 minors                                                    dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (ii) principal minors of orders 3 and 4                                     dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (iii) CM determinants, 4-subsets with the base point                        dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (iv) CM determinants, all 4-subsets                                         dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (v-r) circle, rank(rJ - D) <= 2                                             dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (v-a) circle, unit-diagonal Gram matrix in inner products a0..a5            dim 0, 13 solutions (with multiplicity); eliminant (64a1^6 +32a1^5 -80a1^4 -32a1^3 +24a1^2 +6a1 -1) * (a1 -1)^2; v^2-v+1: none; Rabinowitsch factors vanishing: ['a0-1', 'a1-1', 'a2-1', 'a3-1', 'a4-1', 'a5-1', 'a0-a1', 'a0-a2', 'a0-a3', 'a0-a4', 'a0-a5', 'a1-a2', 'a1-a3', 'a1-a4', 'a1-a5', 'a2-a3', 'a2-a4', 'a2-a5', 'a3-a4', 'a3-a5', 'a4-a5']
+  (v-lit) unit-diagonal matrix with entries 1, x1..x5 (literal reading)       dim 0, 6 solutions (with multiplicity); eliminant (x1 -1)^2; v^2-v+1: none; Rabinowitsch factors vanishing: ['x1-1', 'x2-1', 'x3-1', 'x4-1', 'x5-1', 'x1-x2', 'x1-x3', 'x1-x4', 'x1-x5', 'x2-x3', 'x2-x4', 'x2-x5', 'x3-x4', 'x3-x5', 'x4-x5']
+  (vi) our full system, base point 0                                          dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  (vi) our full system, base point 6                                          dim 0, 6 solutions (with multiplicity); eliminant (x1^6 -11x1^5 +45x1^4 -84x1^3 +70x1^2 -21x1 +1); v^2-v+1: none; Rabinowitsch factors vanishing: []
+  [OK  ] every variant except (v-a) and (v-lit) is zero-dimensional and radical with exactly 6 complex solutions, with or without the Rabinowitsch polynomial
+  [OK  ] (v-a): with the Rabinowitsch polynomial (SzO Prop. 8, d = 2) exactly 6 solutions (counted with multiplicity)
+  [OK  ] NO tested variant has a solution with v^2 - v + 1 = 0
+  [OK  ] (v-a): no solution with v^2 - v + 1 = 0 for v = (1 - a1)/(1 - a0) either
+  (v-a) has 13 solutions counted with multiplicity: the 6 points of the 13-gon on the unit circle (a_c = cos(2 pi k/13)) and the
+  degenerate point a0 = ... = a5 = 1 (all points equal; multiplicity 7); the Rabinowitsch factors a_i - 1 remove it.
+  (v-lit) is degenerate: its only solution is x1 = ... = x5 = 1 (multiplicity 6); every Rabinowitsch factor x_i - 1 vanishes there, so with the Rabinowitsch polynomial it has no solution.
+
+checks: 42, failed: 0
+Total runtime 13.6 min
+RESULT: PASS

@@ -1,0 +1,102 @@
+{
+ "C_content_sha256": "124f95d24a458b63f78ad326e3c7860796577b444e022cd3973d169d00b51cf5",
+ "L11_content_sha256": "ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1",
+ "L11_labels_content_sha256": "c537d78cee6054ac38f5a4e1ef0dabe978e3211ae19c36e669e8520476dffb67",
+ "L_prev_content_sha256": "57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a",
+ "L_prev_path": "C:\\Users\\bakea\\Desktop\\big money problems\\Erdos 132\\P06b\\recert10\\L10_v2.txt",
+ "by_colours": {
+  "5": {
+   "SURV_PROVED_Q": 4
+  },
+  "6": {
+   "SURV_PROVED_Q": 58
+  }
+ },
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p05_engine.py": "ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874",
+  "p06_engine.py": "b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29",
+  "p06b_chain.py": "ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8",
+  "p06b_checker_tests.py": "7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b",
+  "p06b_controls.py": "4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8",
+  "p06b_gen.py": "a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7",
+  "p06b_gen_validate.py": "8296a864ad98058e10228a233859a56f0d5b8d4604340ebdf6f170760cab1745",
+  "p06b_rankn.py": "2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a",
+  "p06b_recertify.py": "d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139",
+  "p06b_regenn.py": "1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5",
+  "p06b_util.py": "0765659ba24f7cb9eff407b260763e688318d94b8e5d87d71992d52ce64c99aa",
+  "p06b_verify_recert.py": "8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf",
+  "p06b_verifyn.py": "d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516"
+ },
+ "controls_in_list": 24,
+ "controls_killed": 0,
+ "e1_scope": "all",
+ "finished": "2026-12-01 02:09:42",
+ "kept": 62,
+ "kills_by_method": {},
+ "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "labels": {
+  "SURV_PROVED_Q": 62
+ },
+ "level": 11,
+ "lists": {
+  "L7_content_sha256": "ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1",
+  "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "n_L7": 62,
+  "n_kills": 0,
+  "n_recipes": 0
+ },
+ "mode": "full",
+ "n_C": 62,
+ "n_patterns": 62,
+ "n_red_flags": 0,
+ "order": "RABQ-first",
+ "pass2": {
+  "budget": 120.0,
+  "projection_s": {
+   "pass1": 5.625529766082764,
+   "pass2_worst": 0.0,
+   "pass3": 0.0,
+   "pass4": 531.4285714285714
+  },
+  "reasons": {}
+ },
+ "pass2_n": 0,
+ "policy": "S1",
+ "red_flags": [],
+ "status11_content_sha256": "0e82c374f182b0504523156c0ee8df3045be39fccd33f75a52fcef79448176ae",
+ "szo_C": 62,
+ "szo_L": null,
+ "undecided_by_pipeline": {},
+ "undecided_e1_constant": 0,
+ "undecided_e1_constant_patterns": [],
+ "verify11": {
+  "L_content_sha256": "ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1",
+  "cpu_check_s": 0.0,
+  "cpu_regen_s": 0.0,
+  "fails": [],
+  "heredity": "PASS",
+  "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "level": 11,
+  "n_L": 62,
+  "n_failed": 0,
+  "n_kills": 0,
+  "n_recipe_ok": 0,
+  "n_recipes": 0,
+  "n_stored_ok": 0,
+  "result": "PASS",
+  "selftest_level": 11,
+  "selftest_ok": true,
+  "time": "2026-12-01 02:06:52",
+  "wall_s": 0.6574013233184814,
+  "workers": 7
+ },
+ "wall_s": {
+  "mem_max_mb": 82.1328125,
+  "pass0": 2.5326080322265625,
+  "pass1": 5.625529766082764,
+  "pass3": 2.0039451122283936,
+  "pass4": 168.58882689476013
+ }
+}

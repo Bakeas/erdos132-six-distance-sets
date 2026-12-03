@@ -1,0 +1,7 @@
+pattern	colours	target_kind	result	method	time_s	cert_bytes	cert_gz_bytes	cert_steps	worker_check	verified	factors	methods_tried
+000011101223145321543	6	E1_CONSTANT	kill	replay-normal-RABQ	0.207	118025	32019	707	yes	yes	[]	replay-normal-RABQ:cert_ok:0.2/75
+001012021324534254435	6	E1_CONSTANT	kill	replay-normal-RABQ	0.251	47154	5342	569	yes	yes	[["x", 2]]	replay-normal-RABQ:cert_ok:0.2/75
+001023032420551250154	6	E1_CONSTANT	kill	replay-normal-RABQ	0.357	77208	14166	735	yes	yes	[["x1", 2]]	replay-normal-RABQ:cert_ok:0.4/75
+001101122321324554411	6	E1_CONSTANT	kill	replay-normal-RABQ	0.055	36429	5381	398	yes	yes	[]	replay-normal-RABQ:cert_ok:0.1/75
+001102123421435554433	6	E1_CONSTANT	kill	replay-normal-RABQ	0.070	52805	10210	491	yes	yes	[]	replay-normal-RABQ:cert_ok:0.1/75
+001112233440105534302	6	E1_CONSTANT	kill	replay-normal-RABQ	0.106	91548	19319	749	yes	yes	[]	replay-normal-RABQ:cert_ok:0.1/75

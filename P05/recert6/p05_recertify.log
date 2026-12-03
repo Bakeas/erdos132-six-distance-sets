@@ -1,0 +1,218 @@
+========================================================================
+p05_recertify.py  (Erdos #132, worker prompt P05, task T2)
+started  : 2026-11-30 03:24:43
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           3d2ec0c84361d08a40fe98d167b7963870df1c01d7d2afff4180a30aba649d2c
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  [OK]   p03_core.py and p03_cert_check.py are the unchanged P03 files (content hashes)
+
+========================================================================
+INPUT
+========================================================================
+  controls6.txt: 341 patterns
+  [OK]   controls6.txt content hash
+  P04 folder (read only): C:\Users\bakea\Desktop\big money problems\Erdos 132\P04
+  [OK]   status6.tsv content SHA-256 98514fae316976a5728d3f90ccd85a049f8395c3cd8f28151ffb1541c9405419 = summary6.json
+  [OK]   L6.txt content SHA-256 fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b = summary6.json
+  [OK]   L6.txt = the patterns of status6.tsv not labelled KILL_CERT (20305)
+  UNDECIDED in status6.tsv: 84 (E1 over Q found a constant: 69; others: 15)
+  [OK]   every target is in the base list (a kept pattern)
+  [OK]   base_L6.txt in the output folder = the input L6 (content hash)
+  targets: 84   budget 300 s per pattern (hard limit 420 s), 7 workers
+  projection (every target using its full budget): 1.1 h wall  (rule: <= 8 h)
+  methods, in this order: replay-normal-RAB, replay-normal-RABQ, replay-normal-RAB-p2, replay-sugar-RAB, q-normal-RAB, q-sugar-reduced-RAB
+
+========================================================================
+ENGINE STAGE (certificates are searched in worker processes)
+========================================================================
+  already done: 0 of 84
+  001012133454235  cert_ok        replay-normal-RAB         15.8 s  cert 10195353 bytes, 1012 steps
+  001012324543131  cert_ok        replay-normal-RAB         16.9 s  cert 19112992 bytes, 854 steps
+  001023104534141  cert_ok        replay-normal-RAB          5.1 s  cert 20028763 bytes, 684 steps
+  001023112443225  cert_ok        replay-normal-RAB          0.4 s  cert 881210 bytes, 1206 steps
+  001012232442513  cert_ok        replay-normal-RAB         32.0 s  cert 31840712 bytes, 993 steps
+  001023114023115  cert_ok        replay-normal-RAB         18.6 s  cert 41604586 bytes, 989 steps
+  001012230334511  cert_ok        replay-normal-RAB         42.0 s  cert 52617518 bytes, 1136 steps
+  001023114223115  cert_ok        replay-normal-RAB         12.5 s  cert 27492106 bytes, 884 steps
+  001012234542312  cert_ok        replay-normal-RAB         57.0 s  cert 60260138 bytes, 1068 steps
+  001012234542313  cert_ok        replay-normal-RAB         58.1 s  cert 119029652 bytes, 875 steps
+  001023114254110  cert_ok        replay-normal-RAB          3.3 s  cert 11901056 bytes, 910 steps
+  001023114245313  cert_ok        replay-normal-RAB         12.0 s  cert 30553810 bytes, 875 steps
+  001012133454215  cert_ok        replay-normal-RAB         73.7 s  cert 221463161 bytes, 1012 steps
+  001023114242513  cert_ok        replay-normal-RAB         37.9 s  cert 114684703 bytes, 1264 steps
+  001023114523115  cert_ok        replay-normal-RAB         14.8 s  cert 54066203 bytes, 1115 steps
+  001023114245312  cert_ok        replay-normal-RAB         61.2 s  cert 80912635 bytes, 1030 steps
+  001023114345312  cert_ok        replay-normal-RAB         44.8 s  cert 80410293 bytes, 1686 steps
+  001023104531211  cert_ok        replay-normal-RAB         93.5 s  cert 204854637 bytes, 821 steps
+  001023114245213  cert_ok        replay-normal-RAB         68.1 s  cert 103437388 bytes, 1159 steps
+  001023114542315  cert_ok        replay-normal-RAB          6.2 s  cert 18378970 bytes, 804 steps
+  [03:26] 20 / 84 done this session {'cert_ok': 20}; elapsed 2 min
+  001023114542312  cert_ok        replay-normal-RAB         45.5 s  cert 58436721 bytes, 936 steps
+  001023122443511  cert_ok        replay-normal-RAB          0.3 s  cert 526596 bytes, 1310 steps
+  001023114514213  cert_ok        replay-normal-RAB         71.5 s  cert 140889364 bytes, 1103 steps
+  001023114542313  cert_ok        replay-normal-RAB         46.3 s  cert 58906724 bytes, 701 steps
+  001023114542213  cert_ok        replay-normal-RAB         81.3 s  cert 113286092 bytes, 1075 steps
+  001023124523114  cert_ok        replay-normal-RAB         48.2 s  cert 108788244 bytes, 1128 steps
+  001023114543512  cert_ok        replay-normal-RAB         76.5 s  cert 111143500 bytes, 1351 steps
+  001023132442511  cert_ok        replay-normal-RAB          0.3 s  cert 551901 bytes, 1088 steps
+  001023132443511  cert_ok        replay-normal-RAB          0.3 s  cert 566976 bytes, 1219 steps
+  001023124531241  hard_mem       -                         50.4 s
+  001023132224511  cert_ok        replay-normal-RAB          9.9 s  cert 21994375 bytes, 1194 steps
+  001023114545213  cert_ok        replay-normal-RAB         81.6 s  cert 115116328 bytes, 1434 steps
+  001023124543114  cert_ok        replay-normal-RAB         49.5 s  cert 60064012 bytes, 809 steps
+  001023124543224  cert_ok        replay-normal-RAB         44.7 s  cert 62526779 bytes, 915 steps
+  001102123435241  cert_ok        replay-normal-RAB          9.1 s  cert 24052055 bytes, 923 steps
+  001023145143113  cert_ok        replay-normal-RAB         24.1 s  cert 44518724 bytes, 623 steps
+  001102134224315  cert_ok        replay-normal-RAB          2.1 s  cert 11536962 bytes, 1389 steps
+  [03:28] 37 / 84 done this session {'cert_ok': 36, 'hard_mem': 1}; elapsed 4 min
+  001102134024115  cert_ok        replay-normal-RAB         27.0 s  cert 48091738 bytes, 1449 steps
+  001102134524110  cert_ok        replay-normal-RAB         35.8 s  cert 56853434 bytes, 1294 steps
+  001023114543312  cert_ok        replay-normal-RAB        147.9 s  cert 164327761 bytes, 1137 steps
+  001112133234551  cert_ok        replay-normal-RAB          6.7 s  cert 19005784 bytes, 1062 steps
+  001112134325341  cert_ok        replay-normal-RAB          9.8 s  cert 21946024 bytes, 909 steps
+  001023145142113  cert_ok        replay-normal-RAB        113.3 s  cert 138614637 bytes, 816 steps
+  001100122341250  cert_ok        replay-normal-RAB        108.0 s  cert 148958593 bytes, 846 steps
+  001112233034151  cert_ok        replay-normal-RAB         20.0 s  cert 41347145 bytes, 1385 steps
+  001112234543152  cert_ok        replay-normal-RAB          0.9 s  cert 5051533 bytes, 812 steps
+  001102334545342  hard_mem       -                         94.2 s
+  [03:30] 47 / 84 done this session {'cert_ok': 45, 'hard_mem': 2}; elapsed 6 min
+  001112134524331  cert_ok        replay-normal-RAB         97.4 s  cert 89582053 bytes, 873 steps
+  001112134524341  cert_ok        replay-normal-RAB         88.6 s  cert 84608625 bytes, 868 steps
+  001112323045231  cert_ok        replay-normal-RAB         51.1 s  cert 97695180 bytes, 1017 steps
+  001023145040232  hard_mem       -                        238.3 s
+  001112323042531  cert_ok        replay-normal-RAB         78.5 s  cert 131407343 bytes, 1304 steps
+  001112300454401  cert_ok        replay-normal-RAB         98.2 s  cert 110175128 bytes, 738 steps
+  001112341054245  cert_ok        replay-normal-RAB          8.3 s  cert 27837446 bytes, 723 steps
+  001122123425230  cert_ok        replay-normal-RAB         10.1 s  cert 51147321 bytes, 1212 steps
+  001112324543232  cert_ok        replay-normal-RAB         25.2 s  cert 48368436 bytes, 1080 steps
+  001102134534112  hard_mem       -                        213.8 s
+  001112343453452  cert_ok        replay-normal-RAB         49.6 s  cert 89220060 bytes, 1024 steps
+  [03:32] 58 / 84 done this session {'cert_ok': 54, 'hard_mem': 4}; elapsed 8 min
+  001123145243101  cert_ok        replay-normal-RAB          9.2 s  cert 19699066 bytes, 836 steps
+  001112324543031  cert_ok        replay-normal-RAB        100.9 s  cert 155495570 bytes, 1299 steps
+  001123145230241  cert_ok        replay-normal-RAB         42.8 s  cert 87674884 bytes, 1065 steps
+  001112324543322  cert_ok        replay-normal-RAB         74.0 s  cert 69165353 bytes, 968 steps
+  001123230241205  cert_ok        replay-normal-RAB          9.5 s  cert 27537361 bytes, 919 steps
+  001123240140253  cert_ok        replay-normal-RAB          5.8 s  cert 16287275 bytes, 1468 steps
+  001023032412255  modp_proper    -                          7.7 s
+  001203241543210  cert_ok        replay-normal-RAB         37.5 s  cert 78951821 bytes, 984 steps
+  001023114345213  cert_ok        replay-normal-RAB         39.7 s  cert 62399722 bytes, 1246 steps
+  001123124523141  hard_mem       -                        124.1 s
+  001123230231245  hard_mem       -                         85.4 s
+  001102134531541  modp_proper    -                         16.7 s
+  001122334545542  cert_ok        replay-normal-RABQ       144.3 s  cert 21170543 bytes, 1224 steps
+  001102134531544  modp_proper    -                         19.3 s
+  001102340543502  modp_proper    -                          9.0 s
+  [03:34] 73 / 84 done this session {'cert_ok': 63, 'hard_mem': 6, 'modp_proper': 4}; elapsed 10 min
+  001102341543513  modp_proper    -                         10.1 s
+  001023134541213  cert_ok        replay-normal-RAB         72.3 s  cert 74616134 bytes, 1170 steps
+  001023145143223  hard_timeout   -                        420.3 s
+  001123132423355  modp_proper    -                         15.3 s
+  001123214524513  cert_ok        replay-normal-RAB          4.2 s  cert 15127667 bytes, 1317 steps
+  001123240030501  modp_proper    -                         15.3 s
+  001102341543514  modp_proper    -                         38.9 s
+  001023145242131  cert_ok        replay-normal-RAB        102.4 s  cert 94249461 bytes, 861 steps
+  001122134324352  cert_ok        replay-normal-RAB         61.9 s  cert 68071238 bytes, 1001 steps
+  001023104531224  cert_ok        replay-normal-RAB        181.6 s  cert 215085189 bytes, 1059 steps
+  001123145242131  cert_ok        replay-normal-RAB         81.3 s  cert 129431582 bytes, 819 steps
+  round finished in 12 min: {'cert_ok': 69, 'hard_mem': 6, 'modp_proper': 8, 'hard_timeout': 1} (killed workers 7, largest worker memory 1077 MB)
+
+  RETRY ROUND: 7 targets hit a memory cap or were stopped by the pool; again with 2 workers (3.5 GB each)
+  001023124531241  cert_ok        replay-normal-RAB         84.3 s  cert 332658983 bytes, 1335 steps
+  [03:38] 1 / 7 done this session {'cert_ok': 1}; elapsed 2 min
+  [03:40] 1 / 7 done this session {'cert_ok': 1}; elapsed 4 min
+  001023145040232  cert_ok        replay-normal-RAB        250.0 s  cert 249851376 bytes, 739 steps
+  [03:42] 2 / 7 done this session {'cert_ok': 2}; elapsed 6 min
+  001102134534112  cert_ok        replay-normal-RAB        211.5 s  cert 231756644 bytes, 1264 steps
+  [03:44] 3 / 7 done this session {'cert_ok': 3}; elapsed 8 min
+  001023145143223  hard_timeout   -                        420.1 s
+  [03:46] 4 / 7 done this session {'cert_ok': 3, 'hard_timeout': 1}; elapsed 10 min
+  001123124523141  cert_ok        replay-normal-RAB        138.1 s  cert 275053292 bytes, 1216 steps
+  001102334545342  cert_ok        replay-normal-RABQ       257.6 s  cert 14802919 bytes, 1027 steps
+  [03:48] 6 / 7 done this session {'cert_ok': 5, 'hard_timeout': 1}; elapsed 12 min
+  001123230231245  cert_ok        replay-normal-RABQ       125.6 s  cert 5083292 bytes, 1003 steps
+  round finished in 13 min: {'cert_ok': 6, 'hard_timeout': 1} (killed workers 1, largest worker memory 2490 MB)
+
+========================================================================
+LISTS (this script's own result; the independent re-check must reproduce them)
+========================================================================
+  kills6_add.txt: 75 patterns   content SHA-256 cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10
+  L6_v2.txt     : 20230 patterns   content SHA-256 bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296   (= 20305 - 75)
+  [OK]   no certificate was rejected by the checker (0 rejected)
+  [OK]   no control among the new kills
+
+========================================================================
+INDEPENDENT RE-CHECK: p05_verify_recert.py (separate program; its own log in C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\recert6)
+========================================================================
+  running: C:\Users\bakea\anaconda3\envs\c7\python.exe "C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\p05_verify_recert.py" --dir "C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\recert6" --workers 7
+  p05_verify_recert.py: PASS ; verified kills 75 ; certificates failing 0
+  [OK]   the independent re-check passed
+  [OK]   kills6_add.txt: re-check content hash cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10 = this script's
+  [OK]   L6_v2.txt     : re-check content hash bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296 = this script's
+  recert6.tsv written: 84 lines + header, content SHA-256 e29c80461b49397fcfb2841a28270e6cc4060fac13e45c5250f73b63dbd8b7ee
+
+  SUMMARY: 84 targets -> 75 newly verified kills, 9 still undecided
+    outcomes: {'cert_ok': 75, 'hard_timeout': 1, 'modp_proper': 8}
+    by method: {'replay-normal-RAB': 72, 'replay-normal-RABQ': 3}
+    time per new kill: median 44.8 s, max 257.6 s
+    L6_v2: 20230 (was 20305)
+RESULT: PASS

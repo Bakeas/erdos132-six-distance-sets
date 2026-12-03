@@ -1,0 +1,593 @@
+========================================================================
+p05_recertify.py  (Erdos #132, worker prompt P05, task T2)
+started  : 2026-11-28 21:27:15
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : not installed
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           9f17a588f0cade3682e38e954e61c1688ca9b139b8b740f7c162c3e14acf581a
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  [OK]   p03_core.py and p03_cert_check.py are the unchanged P03 files (content hashes)
+
+========================================================================
+INPUT
+========================================================================
+  controls6.txt: 341 patterns
+  [OK]   controls6.txt content hash
+  TEST MODE: 341 targets from ../P03/controls6.txt
+  [OK]   every target is in the base list (a kept pattern)
+  [OK]   base_L6.txt in the output folder = the input L6 (content hash)
+  targets: 341   budget 30 s per pattern (hard limit 150 s), 2 workers
+  projection (every target using its full budget): 2.1 h wall  (rule: <= 8 h)
+  methods, in this order: replay-normal-RAB, replay-normal-RABQ, replay-normal-RAB-p2, replay-sugar-RAB, q-normal-RAB, q-sugar-reduced-RAB
+
+========================================================================
+ENGINE STAGE (certificates are searched in worker processes)
+========================================================================
+  already done: 0 of 341
+  000001010201201  undecided      -                          0.1 s
+  000001010203344  undecided      -                          0.2 s
+  000001010210022  undecided      -                          0.0 s
+  000001010210203  undecided      -                          0.1 s
+  000001010212303  undecided      -                          0.2 s
+  000001010213322  undecided      -                          0.1 s
+  000001010203435  undecided      -                          0.7 s
+  000001010220113  undecided      -                          0.1 s
+  000001010223413  undecided      -                          0.3 s
+  000001010221304  undecided      -                          0.4 s
+  000001010231324  undecided      -                          0.3 s
+  000001010231234  undecided      -                          0.4 s
+  000001010233344  undecided      -                          0.1 s
+  000001010233435  undecided      -                          0.3 s
+  000001010233445  undecided      -                          0.5 s
+  000001010234455  undecided      -                          0.3 s
+  000001010234535  undecided      -                          0.5 s
+  000001021103345  undecided      -                          0.7 s
+  000001021112032  undecided      -                          0.2 s
+  000001021113230  undecided      -                          0.2 s
+  000001021120113  undecided      -                          0.1 s
+  000001021103453  undecided      -                          0.8 s
+  000001021121033  undecided      -                          0.1 s
+  000001021123141  undecided      -                          0.4 s
+  000001021123440  undecided      -                          0.3 s
+  000001021133145  undecided      -                          0.6 s
+  000001021133345  undecided      -                          0.2 s
+  000001021134354  undecided      -                          0.7 s
+  000001021134355  undecided      -                          0.6 s
+  000001021134453  undecided      -                          0.5 s
+  000001022302320  undecided      -                          0.0 s
+  000001022303240  undecided      -                          0.1 s
+  000001021132145  undecided      -                          2.9 s
+  000001022303421  undecided      -                          0.3 s
+  000001022304341  undecided      -                          0.3 s
+  000001022304435  undecided      -                          0.4 s
+  000001120312304  undecided      -                          0.3 s
+  000001120313231  undecided      -                          0.1 s
+  000001023402435  undecided      -                          1.0 s
+  000001120321030  undecided      -                          0.1 s
+  000001120323140  undecided      -                          0.4 s
+  000001120324333  undecided      -                          0.5 s
+  000001120331233  undecided      -                          0.1 s
+  000001120313324  undecided      -                          1.9 s
+  000001120333140  undecided      -                          0.2 s
+  000001120332142  undecided      -                          0.5 s
+  000001122312321  undecided      -                          0.1 s
+  000001122322412  undecided      -                          0.2 s
+  000001122332142  undecided      -                          0.7 s
+  000001122334220  undecided      -                          0.5 s
+  000001122332410  undecided      -                          2.1 s
+  000001222323420  undecided      -                          0.1 s
+  000001222324340  undecided      -                          0.1 s
+  000001222324433  undecided      -                          0.1 s
+  000001223323242  undecided      -                          0.2 s
+  000001223324353  undecided      -                          0.5 s
+  000001231424332  undecided      -                          0.2 s
+  000001231432144  undecided      -                          0.2 s
+  000001232423423  undecided      -                          0.2 s
+  000001232424342  undecided      -                          0.1 s
+  000001221324151  undecided      -                          3.1 s
+  000001232424430  undecided      -                          0.1 s
+  000001232424530  undecided      -                          1.2 s
+  000001232432240  undecided      -                          0.2 s
+  000001232424352  undecided      -                          1.8 s
+  000001232432242  undecided      -                          0.2 s
+  000001232432420  undecided      -                          0.2 s
+  000001232432424  undecided      -                          0.3 s
+  000001232434232  undecided      -                          0.1 s
+  000001232434321  undecided      -                          0.3 s
+  000001232442534  undecided      -                          3.0 s
+  000001234523544  undecided      -                          0.5 s
+  000001234532454  undecided      -                          0.7 s
+  000001234532541  undecided      -                          0.7 s
+  000011012003245  undecided      -                          0.7 s
+  000011012003345  undecided      -                          0.5 s
+  000011022303421  undecided      -                          0.3 s
+  000011023403240  undecided      -                          0.2 s
+  000011023403244  undecided      -                          0.2 s
+  000011023404523  undecided      -                          0.9 s
+  000011023404531  undecided      -                          0.6 s
+  000001232442350  undecided      -                          8.6 s
+  000012013402150  undecided      -                          0.7 s
+  000012013404511  undecided      -                          1.4 s
+  000012021003435  undecided      -                          0.8 s
+  000012021010223  undecided      -                          0.1 s
+  000012013405432  undecided      -                          1.8 s
+  000012021012332  undecided      -                          0.1 s
+  000012021010234  undecided      -                          0.6 s
+  000012021033344  undecided      -                          0.1 s
+  000012021031453  undecided      -                          1.3 s
+  000012021033445  undecided      -                          1.5 s
+  000012021034545  undecided      -                          0.9 s
+  000012023012042  undecided      -                          0.5 s
+  000012021303425  undecided      -                          2.5 s
+  000012023021414  undecided      -                          0.8 s
+  000012023040303  undecided      -                          0.2 s
+  000012023020145  undecided      -                          3.5 s
+  000012023042121  undecided      -                          0.7 s
+  000012102212301  undecided      -                          0.2 s
+  000012102212034  undecided      -                          0.5 s
+  000012102223403  undecided      -                          0.6 s
+  000012102312441  undecided      -                          0.5 s
+  000012102213304  undecided      -                          4.1 s
+  000012102314225  undecided      -                          3.0 s
+  000012102344233  undecided      -                          0.4 s
+  000012102344533  undecided      -                          1.3 s
+  000012103412051  undecided      -                          1.4 s
+  000012120312304  undecided      -                          0.4 s
+  000012120312334  undecided      -                          0.4 s
+  000012120313221  undecided      -                          0.1 s
+  000012102314325  undecided      -                          4.9 s
+  000012120314302  undecided      -                          0.6 s
+  000012120313304  undecided      -                          4.0 s
+  000012120320133  undecided      -                          0.1 s
+  000012120321311  undecided      -                          0.2 s
+  000012120321312  undecided      -                          0.2 s
+  000012120323103  undecided      -                          0.2 s
+  000012120323402  undecided      -                          1.2 s
+  000012120314305  undecided      -                          5.0 s
+  000012120324313  undecided      -                          1.0 s
+  000012120331421  undecided      -                          1.0 s
+  000012123013224  undecided      -                          0.5 s
+  000012123013301  undecided      -                          0.1 s
+  000012123021310  undecided      -                          0.2 s
+  000012120334315  undecided      -                          1.5 s
+  000012123023400  undecided      -                          0.5 s
+  000012123024313  undecided      -                          0.5 s
+  000012123031343  undecided      -                          0.4 s
+  000012123033420  undecided      -                          0.3 s
+  000012123032432  undecided      -                          0.8 s
+  000012123321310  undecided      -                          0.2 s
+  000012123313421  undecided      -                          0.6 s
+  000012123333450  undecided      -                          2.8 s
+  000012132213301  undecided      -                          0.1 s
+  000012132214301  undecided      -                          0.6 s
+  000012132221311  undecided      -                          0.1 s
+  000012132223403  undecided      -                          0.4 s
+  000012132224310  undecided      -                          0.6 s
+  000012123331450  undecided      -                          4.7 s
+  000012132232111  undecided      -                          0.1 s
+  000012132234130  undecided      -                          2.1 s
+  000012132234310  undecided      -                          0.3 s
+  000012132231245  undecided      -                          3.1 s
+  000012132241010  undecided      -                          0.3 s
+  000012132243113  undecided      -                          0.4 s
+  000012133023400  undecided      -                          0.4 s
+  000012133024310  undecided      -                          1.6 s
+  000012133033423  undecided      -                          0.4 s
+  000012134014321  undecided      -                          0.5 s
+  000012134034110  undecided      -                          0.4 s
+  000012132234350  undecided      -                          4.8 s
+  000012134041320  undecided      -                          0.5 s
+  000012134043143  undecided      -                          0.4 s
+  000012134042112  undecided      -                          2.0 s
+  000012134045412  undecided      -                          3.9 s
+  000012134233542  undecided      -                          1.5 s
+  000012134434101  undecided      -                          0.3 s
+  000012134441331  undecided      -                          0.3 s
+  000012134231454  undecided      -                          4.9 s
+  000012304042500  undecided      -                          1.3 s
+  000012312431351  undecided      -                          2.9 s
+  000012313432430  undecided      -                          0.4 s
+  000012314232113  undecided      -                          0.4 s
+  000012134553103  undecided      -                          5.5 s
+  000012314243110  undecided      -                          0.4 s
+  000012314443101  undecided      -                          0.4 s
+  000012314533542  undecided      -                          1.2 s
+  000012333434435  undecided      -                          0.3 s
+  000012333434530  undecided      -                          0.3 s
+  000012333434550  undecided      -                          0.3 s
+  000012334434350  undecided      -                          0.9 s
+  000012334435530  undecided      -                          0.4 s
+  000012334535434  undecided      -                          0.7 s
+  000012324333521  undecided      -                          4.0 s
+  000012334535530  undecided      -                          0.6 s
+  000111122321234  undecided      -                          0.1 s
+  000111123013200  undecided      -                          0.0 s
+  000111123021300  undecided      -                          0.1 s
+  000111123021304  undecided      -                          0.2 s
+  000111123023104  undecided      -                          0.2 s
+  000111234124313  undecided      -                          0.1 s
+  000012345335440  undecided      -                          1.2 s
+  000111234134210  undecided      -                          0.1 s
+  000111234124315  undecided      -                          0.3 s
+  000111234232424  undecided      -                          0.2 s
+  000112121021100  undecided      -                          0.0 s
+  000111234234221  undecided      -                          0.2 s
+  000112121031223  undecided      -                          0.1 s
+  000112121031304  undecided      -                          0.1 s
+  000112121034455  undecided      -                          0.8 s
+  000112121034534  undecided      -                          1.2 s
+  000112121342200  undecided      -                          0.3 s
+  000112121034545  undecided      -                          0.9 s
+  000112132222341  undecided      -                          0.2 s
+  000112132223130  undecided      -                          0.1 s
+  000112134024100  undecided      -                          0.5 s
+  000112132232134  undecided      -                          1.9 s
+  000112134031404  undecided      -                          2.3 s
+  000112134043143  undecided      -                          0.3 s
+  000112134223103  undecided      -                          2.1 s
+  000112134042105  undecided      -                          3.5 s
+  000112134535100  undecided      -                          3.2 s
+  000112134531454  undecided      -                          4.7 s
+  000112231032100  undecided      -                          0.1 s
+  000112231034131  undecided      -                          0.6 s
+  000112231043132  undecided      -                          0.5 s
+  000112231332130  undecided      -                          0.1 s
+  000112341043100  undecided      -                          0.3 s
+  000112134553103  undecided      -                          3.6 s
+  000112345335441  undecided      -                          2.0 s
+  000112345335445  undecided      -                          2.7 s
+  000112345345350  undecided      -                          1.0 s
+  000112345345351  undecided      -                          0.9 s
+  000112345353440  undecided      -                          0.8 s
+  000112345343531  undecided      -                          4.8 s
+  000112345353441  undecided      -                          1.0 s
+  000112345354354  undecided      -                          1.5 s
+  000112345354352  undecided      -                          2.0 s
+  000112345543552  undecided      -                          1.0 s
+  000123124321345  undecided      -                          2.4 s
+  000123124323110  undecided      -                          1.9 s
+  000123132021313  undecided      -                          0.1 s
+  000123132021304  undecided      -                          2.0 s
+  000123132021342  undecided      -                          2.2 s
+  000123132021345  undecided      -                          5.2 s
+  000123132121334  undecided      -                          0.4 s
+  000123132021450  undecided      -                          5.3 s
+  000123132221310  undecided      -                          0.2 s
+  000123132141202  undecided      -                          0.8 s
+  000123132421340  undecided      -                          0.5 s
+  000123132221341  undecided      -                          2.0 s
+  000123132423403  undecided      -                          0.4 s
+  000123231031200  undecided      -                          0.1 s
+  000123231431244  undecided      -                          0.1 s
+  001012021103344  undecided      -                          0.3 s
+  001012021110033  undecided      -                          0.1 s
+  001012021120334  undecided      -                          0.3 s
+  001012021202211  undecided      -                          0.0 s
+  001012021203344  undecided      -                          0.4 s
+  [21:29] 240 / 341 done this session {'undecided': 240}; elapsed 2 min
+  001012021203435  undecided      -                          2.1 s
+  001012021302313  undecided      -                          0.1 s
+  001012021302314  undecided      -                          0.5 s
+  001012021303423  undecided      -                          0.4 s
+  001012021303424  undecided      -                          0.5 s
+  000123132421350  undecided      -                          9.8 s
+  001012021303425  undecided      -                          4.4 s
+  001012021304534  undecided      -                          1.9 s
+  001012021304455  undecided      -                          5.7 s
+  001012032404331  undecided      -                          0.3 s
+  001012021304535  undecided      -                          3.8 s
+  001012032405543  undecided      -                          3.6 s
+  001012032404351  undecided      -                          6.3 s
+  001012034404351  undecided      -                          2.1 s
+  001012100310302  undecided      -                          0.1 s
+  001012100313032  undecided      -                          0.1 s
+  001012034503542  undecided      -                          1.6 s
+  001012100323405  undecided      -                          4.9 s
+  001012100324335  undecided      -                          4.9 s
+  001012100332140  undecided      -                          2.2 s
+  001012130313302  undecided      -                          0.1 s
+  001012130320334  undecided      -                          0.7 s
+  001012100342553  undecided      -                          4.7 s
+  001012130332143  undecided      -                          2.6 s
+  001012130323405  undecided      -                          5.4 s
+  001012203332143  undecided      -                          0.8 s
+  001023100424043  undecided      -                          0.6 s
+  001023100443220  undecided      -                          1.1 s
+  001023144024041  undecided      -                          0.6 s
+  001012203342550  undecided      -                          3.2 s
+  001100223323230  undecided      -                          0.1 s
+  001100223323231  undecided      -                          0.2 s
+  001100223333221  undecided      -                          0.2 s
+  001100223323425  undecided      -                          3.7 s
+  001100234524353  undecided      -                          5.4 s
+  001100234532542  undecided      -                          5.4 s
+  001100234535240  undecided      -                          5.9 s
+  001101110022334  undecided      -                          0.3 s
+  001100234554321  undecided      -                          4.7 s
+  001101223323240  undecided      -                          2.0 s
+  001101232432421  undecided      -                          0.5 s
+  001102120221201  undecided      -                          0.1 s
+  001102120321302  undecided      -                          0.2 s
+  001102120321303  undecided      -                          0.3 s
+  001101232434230  undecided      -                          2.2 s
+  001102120321304  undecided      -                          2.2 s
+  001102120331440  undecided      -                          1.2 s
+  001102120332414  undecided      -                          2.6 s
+  001102120343322  undecided      -                          3.0 s
+  001102120332415  undecided      -                          7.0 s
+  001102120343423  undecided      -                          2.6 s
+  001102120343524  undecided      -                          5.6 s
+  001102120343525  undecided      -                          5.7 s
+  001102122332044  undecided      -                          1.2 s
+  001102123421430  undecided      -                          3.1 s
+  001102123431402  undecided      -                          2.0 s
+  001102134434101  undecided      -                          1.6 s
+  001102120344553  undecided      -                          9.6 s
+  001102230332304  undecided      -                          1.7 s
+  001102231432412  undecided      -                          3.6 s
+  001102134531542  undecided      -                          8.9 s
+  001102231432413  undecided      -                          4.4 s
+  001102231432414  undecided      -                          3.0 s
+  001102231434230  undecided      -                          3.4 s
+  001102231434240  undecided      -                          0.6 s
+  001102231432415  undecided      -                          8.4 s
+  001102231434250  undecided      -                          6.8 s
+  001102231443524  undecided      -                          7.4 s
+  001102231445341  undecided      -                          6.2 s
+  001102231445351  undecided      -                          5.4 s
+  001102231454432  undecided      -                          6.1 s
+  001102231454533  undecided      -                          6.0 s
+  001102334445321  undecided      -                          6.0 s
+  001102334434355  undecided      -                         10.1 s
+  [21:31] 314 / 341 done this session {'undecided': 314}; elapsed 4 min
+  001102334445350  undecided      -                          5.3 s
+  001102340143100  undecided      -                          1.0 s
+  001102334445351  undecided      -                          6.0 s
+  001102341343312  undecided      -                          1.4 s
+  001102342545340  undecided      -                          4.7 s
+  001102342543523  undecided      -                          8.7 s
+  001102342554431  undecided      -                          7.0 s
+  001102343543530  undecided      -                          9.1 s
+  001102343543531  undecided      -                          9.2 s
+  001102343554532  undecided      -                          5.3 s
+  001122233450250  undecided      -                          5.1 s
+  001102344543540  undecided      -                          9.2 s
+  001122302432041  undecided      -                          2.0 s
+  001123214030230  undecided      -                          2.8 s
+  001123214530220  undecided      -                          5.4 s
+  001123230143105  undecided      -                          5.2 s
+  001203230134400  undecided      -                          1.4 s
+  001123245025431  undecided      -                          8.8 s
+  001213324044321  undecided      -                          3.0 s
+  001203230145533  undecided      -                          9.1 s
+  001213324054521  undecided      -                          5.1 s
+  001213324055432  undecided      -                          5.9 s
+  001233324034201  undecided      -                          3.4 s
+  001233345035401  undecided      -                          5.5 s
+  001234243132550  undecided      -                          7.2 s
+  001234325045201  undecided      -                          6.7 s
+  001234352042501  undecided      -                          6.1 s
+  round finished in 5 min: {'undecided': 341} (killed workers 0, largest worker memory 746 MB)
+
+========================================================================
+LISTS (this script's own result; the independent re-check must reproduce them)
+========================================================================
+  kills6_add.txt: 0 patterns   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L6_v2.txt     : 341 patterns   content SHA-256 10ad689f316b98296b454a479bae4fd6645848c3fc41ae5cce61d0ae09044185   (= 341 - 0)
+  [OK]   no certificate was rejected by the checker (0 rejected)
+  [OK]   no control among the new kills
+
+========================================================================
+INDEPENDENT RE-CHECK: p05_verify_recert.py (separate program; its own log in /home/claude/sbx/Erdős 132/P05/recert_test_controls)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/sbx/Erdős 132/P05/p05_verify_recert.py" --dir "/home/claude/sbx/Erdős 132/P05/recert_test_controls" --workers 2
+  p05_verify_recert.py: PASS ; verified kills 0 ; certificates failing 0
+  [OK]   the independent re-check passed
+  [OK]   kills6_add.txt: re-check content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = this script's
+  [OK]   L6_v2.txt     : re-check content hash 10ad689f316b98296b454a479bae4fd6645848c3fc41ae5cce61d0ae09044185 = this script's
+  recert6.tsv written: 341 lines + header, content SHA-256 4e4020242d543f9b1803fc9653aad7477385a2ee7a3f8573f1909cc63461b902
+
+  SUMMARY: 341 targets -> 0 newly verified kills, 341 still undecided
+    outcomes: {'undecided': 341}
+    by method: {}
+    L6_v2: 341 (was 341)
+RESULT: PASS

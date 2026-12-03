@@ -1,0 +1,121 @@
+{
+ "8": {
+  "by_colours": {
+   "4": 11,
+   "5": 94,
+   "6": 162
+  },
+  "by_source": {
+   "E12 (12-point 5-distance lattice set)": 59,
+   "H13 (hexagram+centre)": 126,
+   "R10": 3,
+   "R10+centre": 4,
+   "R11": 2,
+   "R11+centre": 4,
+   "R12": 21,
+   "R12+centre": 25,
+   "R13": 10,
+   "R7+centre": 1,
+   "R8": 1,
+   "R8+centre": 1,
+   "R9": 1,
+   "R9+centre": 2,
+   "random square-lattice set #0 (8 pts)": 1,
+   "random square-lattice set #3 (8 pts)": 1,
+   "random triangular-lattice set #2 (8 pts)": 1,
+   "random triangular-lattice set #9 (9 pts)": 4
+  },
+  "content_sha256": "f262c2a88b7830fbf792f4e6f577d43de56d5993fb3cbfa548223a9bcadcfe65",
+  "count": 267
+ },
+ "9": {
+  "by_colours": {
+   "4": 3,
+   "5": 47,
+   "6": 107
+  },
+  "by_source": {
+   "E12 (12-point 5-distance lattice set)": 35,
+   "H13 (hexagram+centre)": 74,
+   "R10": 1,
+   "R10+centre": 3,
+   "R11": 1,
+   "R11+centre": 2,
+   "R12": 9,
+   "R12+centre": 21,
+   "R13": 7,
+   "R8+centre": 1,
+   "R9": 1,
+   "R9+centre": 1,
+   "random triangular-lattice set #9 (9 pts)": 1
+  },
+  "content_sha256": "60802935587a2d61f013640b785a2ded20f08ed20d299795d1a5e1ac7c6b318b",
+  "count": 157
+ },
+ "10": {
+  "by_colours": {
+   "5": 18,
+   "6": 50
+  },
+  "by_source": {
+   "E12 (12-point 5-distance lattice set)": 13,
+   "H13 (hexagram+centre)": 33,
+   "R10": 1,
+   "R10+centre": 1,
+   "R11": 1,
+   "R11+centre": 1,
+   "R12": 5,
+   "R12+centre": 9,
+   "R13": 3,
+   "R9+centre": 1
+  },
+  "content_sha256": "4f27d36960481a7f30a5325ea38b4dd480b26858f9e22895f8c5777cc7211204",
+  "count": 68
+ },
+ "11": {
+  "by_colours": {
+   "5": 4,
+   "6": 20
+  },
+  "by_source": {
+   "E12 (12-point 5-distance lattice set)": 3,
+   "H13 (hexagram+centre)": 11,
+   "R10+centre": 1,
+   "R11": 1,
+   "R11+centre": 1,
+   "R12": 1,
+   "R12+centre": 5,
+   "R13": 1
+  },
+  "content_sha256": "c62dcb43a94fe844873ab6f671ea2a4ced160b3d7caae5d9b203ffb2e4f9841f",
+  "count": 24
+ },
+ "12": {
+  "by_colours": {
+   "5": 1,
+   "6": 7
+  },
+  "by_source": {
+   "E12 (12-point 5-distance lattice set)": 1,
+   "H13 (hexagram+centre)": 3,
+   "R11+centre": 1,
+   "R12": 1,
+   "R12+centre": 1,
+   "R13": 1
+  },
+  "content_sha256": "a60e10cc3c5f70f4978d50716aeb807a1ec957e018b5786368db371c5f67ae63",
+  "count": 8
+ },
+ "13": {
+  "by_colours": {
+   "6": 3
+  },
+  "by_source": {
+   "H13 (hexagram+centre)": 1,
+   "R12+centre": 1,
+   "R13": 1
+  },
+  "content_sha256": "fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17",
+  "count": 3
+ }
+}

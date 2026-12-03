@@ -1,0 +1,23 @@
+{
+ "bundle_sha256": "6c4e1884e072656072105a654f3b1709a7088e67f0e3c83cbbde8b3b65fbc49b",
+ "counts": {
+  "edge": [
+   836,
+   836
+  ],
+  "genuine": [
+   5009,
+   5009
+  ],
+  "tampered": [
+   3552,
+   0
+  ]
+ },
+ "cpu": {
+  "first": 456.390625,
+  "second": 145.0625
+ },
+ "disagreements": [],
+ "texts": 9397
+}

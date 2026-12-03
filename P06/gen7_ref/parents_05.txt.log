@@ -1,0 +1,13 @@
+p05_gen_ref.py  (P05 T1(e); pure Python, brute force)  started 2026-11-30 13:33:55
+Python 3.12.16
+this script: content SHA-256 036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  parent 000001010201201: brute force 32 children, generator 32 -> same
+  parent 000001010232445: brute force 4 children, generator 4 -> same
+  parent 001023104541410: brute force 3 children, generator 3 -> same
+  parent 000001021134253: brute force 1 children, generator 1 -> same
+  parent 001102334435345: brute force 1 children, generator 1 -> same
+  parent 000123234031523: brute force 0 children, generator 0 -> same
+  parent 001112203234245: brute force 0 children, generator 0 -> same
+completeness check: 7 parents, 41 children compared
+total 81 s
+RESULT: PASS

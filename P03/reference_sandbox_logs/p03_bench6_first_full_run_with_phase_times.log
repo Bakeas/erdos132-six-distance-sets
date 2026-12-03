@@ -1,0 +1,129 @@
+p03_bench6.py  (Erdos #132, worker prompt P03, task T3)
+Python  : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform: Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint: 0.9.0
+sympy   : 1.14.0 (not used by P03)
+CPU threads reported by os.cpu_count(): 2
+workers = 2, RAM budget 7.0 GB in total (per worker: kill above 3584 MB, task stops if it grows by 2509 MB)
+
+========================================================================
+PART A  input and samples
+========================================================================
+  [OK]   C6.txt.gz matches its .sha256 (49c49eb21f2dc2d9902a041e1159a0c8299587c8974b43f5d81fa9ab3ae2b0f1)
+  [OK]   |C6| = 537,230
+  main sample: 200 patterns, seed 20261126, SHA-256 of the sorted sample = 293c5c56113b6c4fb67ebe85432415ea0186766b257be8e6715f4d0aea6e4f13
+  extra E2 sample: 1000 patterns, seed 20261128, disjoint from the main sample, SHA-256 = 16c36ce444206e34e6b8b62b2fdfd91dddb9cb896370bfda6ef15916217a08a4
+  colours used in the main sample: {4: 1, 5: 47, 6: 152}
+  level-7 samples: 6 control patterns, 2 C7-like candidates (from 400 columns passing C6 membership, 13 s)
+
+========================================================================
+PART B  running the engines (one pool per group; hard cap 60 s per engine and system)
+========================================================================
+  E1        200 tasks,    0 already done
+    progress E1: 187 / 200 tasks, 120 s elapsed
+  E1       finished in 201.4 s wall (killed workers: 1, recycled after memory-heavy tasks: 5, largest worker memory seen: 2444 MB)
+  E2        200 tasks,    0 already done
+  E2       finished in 43.5 s wall (killed workers: 0, recycled after memory-heavy tasks: 0, largest worker memory seen: 111 MB)
+  E2x      1000 tasks,    0 already done
+    progress E2x: 440 / 1000 tasks, 120 s elapsed
+    progress E2x: 831 / 1000 tasks, 240 s elapsed
+    progress E2x: 986 / 1000 tasks, 361 s elapsed
+  E2x      finished in 365.2 s wall (killed workers: 0, recycled after memory-heavy tasks: 0, largest worker memory seen: 381 MB)
+  CTRL       40 tasks,    0 already done
+  CTRL     finished in 10.9 s wall (killed workers: 0, recycled after memory-heavy tasks: 0, largest worker memory seen: 59 MB)
+  L7          8 tasks,    0 already done
+  L7       finished in 0.3 s wall (killed workers: 0, recycled after memory-heavy tasks: 0, largest worker memory seen: 0 MB)
+  L7F         8 tasks,    0 already done
+  L7F      finished in 0.3 s wall (killed workers: 0, recycled after memory-heavy tasks: 0, largest worker memory seen: 0 MB)
+
+========================================================================
+PART C  results on the 200-system main sample
+========================================================================
+  E1 (flint) outcomes: {'gb_complete': 6, 'hard_timeout': 1, 'kill': 193}
+  E2 (pipe)  outcomes: {'kept_gb_complete': 6, 'kill': 194}
+  E2 on the extra sample (1000): {'kept_gb_complete': 29, 'kept_q_cap_time': 2, 'kill': 969}
+  time per system (CPU seconds of one worker; capped systems count as the cap):
+    E1 flint, main sample    n= 200  median 0.073 s, 90% 4.525 s, 99% 23.443 s, max 60.113 s, mean 1.809 s
+    E2 pipe, main sample     n= 200  median 0.098 s, 90% 1.057 s, 99% 3.684 s, max 15.008 s, mean 0.427 s
+    E2 pipe, main + extra    n=1200  median 0.103 s, 90% 1.160 s, 99% 7.876 s, max 60.395 s, mean 0.674 s
+    E2 stage (a), mod-p triage only (n=1200): median 0.013 s, 90% 0.031 s, max 0.917 s
+    mod-p triage verdicts (n=1200): {'gb_complete': 35, 'kill': 1165}
+
+  kill rates (E1: basis contains a constant; E2: certificate accepted by the checker):
+    cap    1 s :  E1 157/200 (78.5%)   E2 173/200 (86.5%)   E2 main+extra 1028/1200 (85.67%)
+    cap   10 s :  E1 183/200 (91.5%)   E2 193/200 (96.5%)   E2 main+extra 1155/1200 (96.25%)
+    cap   60 s :  E1 193/200 (96.5%)   E2 194/200 (97.0%)   E2 main+extra 1163/1200 (96.92%)
+    (SzO Table 9: 537,230 -> 20,229, i.e. 96.23% of C6 is killable)
+  [OK]   no E2 certificate was rejected by the checker (rejections: 0)
+
+  E2 kills (n=1163, main + extra sample): stage times and certificate sizes
+    mod-p triage                : median 0.013 s, 90% 0.028 s, 99% 0.127 s, max 0.205 s, mean 0.017 s
+    factor search (mod p)       : median 0.016 s, 90% 0.120 s, 99% 1.355 s, max 2.257 s, mean 0.074 s
+    exact computation over Q    : median 0.031 s, 90% 0.376 s, 99% 3.406 s, max 46.370 s, mean 0.302 s
+    certificate writing         : median 0.006 s, 90% 0.178 s, 99% 1.531 s, max 9.531 s, mean 0.095 s
+    independent check (worker)  : median 0.022 s, 90% 0.213 s, 99% 1.355 s, max 9.503 s, mean 0.102 s
+    chain steps                 : median 486, 90% 994, 99% 1366, max 1666, mean 528
+    stored terms                : median 1015, 90% 2018, 99% 2736, max 3329, mean 1080
+    largest integer (bits)      : median 762, 90% 72549, 99% 244168, max 737468, mean 19969
+    certificate text (bytes)    : median 54527, 90% 756344, 99% 2304956, max 6380234, mean 228691
+    gzip size (bytes)           : median 9848, 90% 321239, 99% 1044402, max 2962857, mean 89022
+    projected certificate storage for all ~517001 level-6 kills (gzip -6): 46.0 GB (95% CI 39.7..53.1 GB)
+    projected independent re-check of all level-6 certificates: 14.6 CPU-hours (in this run's units)
+    number of Rabinowitsch factors in Q (found mod p): {0: 639, 1: 489, 2: 29, 3: 5, 4: 1}
+  [OK]   every E2 kill has a certificate accepted by the independent checker
+
+  peak memory of one task (max of 1-second samples and the end value; workers of one engine only):
+    E1 2492 MB    E2 111 MB    E2 extra 381 MB    (budget per worker 3584 MB)
+    lifetime peak of a worker process: E1 2491 MB, E2 246 MB
+
+  re-check of the saved main-sample certificates (main process, separate from the workers):
+    194 certificates verified, 0 failed, total 18.3 s, max 1.96 s
+  [OK]   saved certificates re-verify and are exactly the E2 kills of the main sample
+
+  Agreement between the engines (main sample):
+    both decided and agree: 199 ; contradictions: 0
+  [OK]   no contradiction between E1 and E2 on systems both decided
+    killed by exactly one engine within the caps: 1
+      001112324454230  E1=hard_timeout (60.1 s)  E2=kill (modp kill, Q kill)
+
+========================================================================
+PART D  projection for the full level-6 rank stage (537,230 systems)
+========================================================================
+  Measured on: Linux-6.18.44-fc-v880-x86_64-with-glibc2.39, 2 workers running at the same time (per-task times include that load).
+  wall = 537,230 x (mean seconds per system with the cap) / 2 workers
+    E1 flint (no certificates)  cap 10 s: mean 1.182 s/system (95% CI 0.823..1.573) -> 88.2 h wall (CI 61.4..117.4 h)
+    E1 flint (no certificates)  cap 60 s: mean 1.808 s/system (95% CI 1.071..2.797) -> 134.9 h wall (CI 79.9..208.7 h)
+    E2 certified pipeline       cap 10 s: mean 0.471 s/system (95% CI 0.404..0.542) -> 35.1 h wall (CI 30.1..40.4 h)
+        not killed within the cap: 3.75% -> |L6| about 20146; of these undecided (no complete mod-p basis): 0.83% -> about 4476   (SzO |L6| = 20,229)
+    E2 certified pipeline       cap 60 s: mean 0.674 s/system (95% CI 0.485..0.896) -> 50.3 h wall (CI 36.2..66.9 h)
+        not killed within the cap: 3.08% -> |L6| about 16564; of these undecided (no complete mod-p basis): 0.17% -> about 895   (SzO |L6| = 20,229)
+  throughput check (wall time of the extra-sample phase / its size): 0.365 s per system -> 54.5 h for 537,230 (includes the slow tail at the end of the phase)
+
+  GATE G1 on this machine: E2 (certified), cap 60 s, 2 workers: 50.3 h (95% CI 36.2..66.9 h)  vs threshold 48 h  ->  threshold inside the error bar
+
+========================================================================
+PART E  positive controls at n = 6 (exact planar sets; must NEVER be killed)
+========================================================================
+  40 control patterns, outcomes: {'kept_cap_time': 1, 'kept_gb_complete': 39}
+  [OK]   no positive control was killed
+  [OK]   mod-p triage never says 'kill' for a control
+  mod-p triage time on controls: median 0.01 s, max 10.00 s
+
+========================================================================
+PART F  timed 7-point samples (rough level-7 cost; caps 30 s)
+========================================================================
+    control:E12 (12-point 5  010002320121303312201  E2=kept_gb_complete     0.06 s (modp gb_complete 0.06 s)   E1=gb_complete 0.02 s   mem 32 MB
+    control:random triangul  011213311031413003321  E2=kept_gb_complete     0.04 s (modp gb_complete 0.04 s)   E1=gb_complete 0.01 s   mem 32 MB
+    control:R12+centre       012342354221331222222  E2=kept_gb_complete     0.03 s (modp gb_complete 0.03 s)   E1=gb_complete 0.03 s   mem 33 MB
+    control:R12+centre       012304510203504222222  E2=kept_gb_complete     0.04 s (modp gb_complete 0.04 s)   E1=gb_complete 0.05 s   mem 33 MB
+    control:E12 (12-point 5  012010003010430243132  E2=kept_gb_complete     0.02 s (modp gb_complete 0.02 s)   E1=gb_complete 0.04 s   mem 33 MB
+    control:random square-l  012012304223242303210  E2=kept_gb_complete     0.02 s (modp gb_complete 0.02 s)   E1=gb_complete 0.03 s   mem 33 MB
+    C7-like #0               000123132021342421250  E2=kept_gb_complete     0.05 s (modp gb_complete 0.05 s)   E1=gb_complete 0.17 s   mem 34 MB
+    C7-like #1               000123132021342412521  E2=kept_gb_complete     0.04 s (modp gb_complete 0.04 s)   E1=gb_complete 0.11 s   mem 34 MB
+  [OK]   no 7-point control was killed
+  rough level-7 estimate: 14,732 x mean 0.0 s (capped at 30 s) / 2 workers = 0.1 h wall (lower bound if many systems hit the cap)
+
+  certificates of the main-sample kills: certs_bench6.jsonl.gz (re-check with: python p03_cert_check.py certs_bench6.jsonl.gz)
+
+Total runtime: 659.4 s
+RESULT: PASS

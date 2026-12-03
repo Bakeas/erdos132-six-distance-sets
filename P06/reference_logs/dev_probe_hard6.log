@@ -1,0 +1,8 @@
+== replay-normal-RABQ
+{"method": "replay-normal-RABQ", "factors": [["x", 1]], "t_modp": 0.0880656610000301, "modp_status": "kill", "t_replay": 16.57340592999998, "need": 93, "basis_modp": 120, "lm_mismatch": 0, "max_terms": 30, "t_cert": 45.946150622000005, "status": "cert", "cert_steps": 854, "cert_terms": 1770, "cert_bits": 1079243, "t": 62.607644169000025, "cert_len": 12752293, "check": [true, "ok: chain of 854 steps ends in a nonzero constant", 18.033843556999955], "maxrss_mb": 96.125}
+exit 0
+== replay-normal-RAB
+{"method": "replay-normal-RAB", "t_modp": 0.036232256000005236, "modp_status": "kill", "t_replay": 31.146159259, "need": 71, "basis_modp": 101, "lm_mismatch": 0, "max_terms": 721, "t_cert": 480.484251764, "status": "cert", "cert_steps": 722, "cert_terms": 10782, "cert_bits": 430745, "t": 511.66666487, "cert_len": 258656488, "check": [true, "ok: chain of 722 steps ends in a nonzero constant", 52.02712785699998], "maxrss_mb": 914.9375}
+exit 0
+== replay-sugar-RAB
+(the third probe, replay-sugar-RAB, was stopped by hand after the two results above; it has no result)

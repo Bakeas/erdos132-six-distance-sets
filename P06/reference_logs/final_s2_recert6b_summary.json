@@ -1,0 +1,88 @@
+{
+ "by_colours": {
+  "3": {
+   "SURV_PROVED_Q": 7
+  },
+  "4": {
+   "SURV_PROVED_Q": 104
+  },
+  "5": {
+   "SURV_PROVED_Q": 1509
+  },
+  "6": {
+   "SURV_3PRIMES": 204,
+   "SURV_PROVED_Q": 18397,
+   "UNDECIDED": 8
+  }
+ },
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p05_engine.py": "ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874",
+  "p06_engine.py": "b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29",
+  "p06_gen_check.py": "d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a",
+  "p06_rank7.py": "7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9",
+  "p06_recertify.py": "48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7",
+  "p06_regen7.py": "4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f",
+  "p06_util.py": "470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac",
+  "p06_verify7.py": "c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d",
+  "p06_verify_recert.py": "b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9"
+ },
+ "finished": "2026-11-30 12:08:34",
+ "kills_content_sha256": "4a5d9b5d8dadb0c9d061f10df0a84fd2ab4ff805f7c11b92edb405b1f18f039c",
+ "labels": {
+  "SURV_3PRIMES": 204,
+  "SURV_PROVED_Q": 20017,
+  "UNDECIDED": 8
+ },
+ "labels_content_sha256": "a8f5a138e01a1825c7f23ddbeb063980d8892a774fb2480223a0b4ed7e9658ce",
+ "level": 6,
+ "n_base": 20230,
+ "n_new": 20229,
+ "new_kills": [
+  "001023145143223"
+ ],
+ "newlist_content_sha256": "171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67",
+ "red_flags": [],
+ "source": {
+  "base_content_sha256": "bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296",
+  "base_hash_source": "accepted value (orchestrator, 30 Nov 2026); also ..\\P05\\recert6\\L6_v2.txt.content.sha256",
+  "base_name": "L6_v2.txt",
+  "base_path": "/home/claude/final/Erd\u0151s 132/P05/recert6/L6_v2.txt",
+  "controls_path": "/home/claude/final/Erd\u0151s 132/P03/controls6.txt",
+  "controls_sha256": "748d263455800aafc26255a74c9fea1661994af1134dad4084a6e5069b873055",
+  "inputs": {
+   "L6.txt": "fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b",
+   "L6_v2.txt": "bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296",
+   "kills6_add.txt": "cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10",
+   "recert6.tsv": "e29c80461b49397fcfb2841a28270e6cc4060fac13e45c5250f73b63dbd8b7ee",
+   "status6.tsv": "98514fae316976a5728d3f90ccd85a049f8395c3cd8f28151ffb1541c9405419"
+  },
+  "level": 6
+ },
+ "stage1": {
+  "cap_s": 180.0,
+  "new_constants": [],
+  "results": {
+   "gb_complete": 4
+  },
+  "targets": 4
+ },
+ "stage2": {
+  "budget_s": 3600.0,
+  "outcomes": {
+   "001023145143223": "kill"
+  },
+  "targets": [
+   "001023145143223"
+  ],
+  "workers": 2
+ },
+ "tsv_content_sha256": "fb15f6e70188e567ab5259def355fecb4b46c65c7964f8d436bfd046501d9dc2",
+ "upgrade_tsv_content_sha256": "03a3535115a42403056062dc5471943a883553edca6034b8e8ab511e4813e1b5",
+ "verify": {
+  "n_failed": 0,
+  "n_verified": 1,
+  "result": "PASS"
+ }
+}

@@ -1,0 +1,311 @@
+
+====================================================================================================
+log started 2026-12-03 00:37:09
+p07_check2.py  (Erdos #132, P07 T2: second independent certificate checker) mode go design A
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-03 00:37:09
+  python 3.12.16 on Windows-10-10.0.19045-SP0 (AMD64)
+  executable C:\Users\bakea\anaconda3\envs\c7\python.exe
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.4
+  psutil        7.2.2
+  zlib 1.3.2 (runtime 1.3.2)
+  cpu_count 8
+  code p07_check2.py                content SHA-256 e15ccca0cd4f8d4581c35896ec886b596d7b8e1ac4f57ad70e9fe634f0431f91
+  code p07_util.py                  content SHA-256 8865d4f5a8c02004046ba9f890fa0c6fcf24d9db59cc7591d42f90dca967a35e
+  [OK  ] genuine ..\P05\selftest_cert6.json (chain, 6 points): accepted (chain of 215 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 113)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 107)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 214)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 5])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 5])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 3, 4])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 9)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 000001010203435...): rejected (inexact division in step 55)
+  [OK  ] genuine ..\P06\selftest_cert7.json (chain, 7 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 6])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 6])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 1, 5])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 51)
+  [OK  ] genuine ..\P06b\selftest_cert8.json (chain, 8 points): accepted (chain of 285 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 284)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 7])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 7])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 1, 6])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 1)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 69)
+  [OK  ] genuine ..\P06b\selftest_cert9.json (chain, 9 points): accepted (chain of 285 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 284)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 8])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 8])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 1, 7])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 1)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 69)
+  [OK  ] genuine ..\P06b\selftest_cert10.json (chain, 10 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 9])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 9])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 2, 8])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 51)
+  [OK  ] genuine ..\P06b\selftest_cert11.json (chain, 11 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 10])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 10])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 2, 9])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 51)
+  [OK  ] genuine ..\P06b\selftest_cert12.json (chain, 12 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 11])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 11])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 2, 10])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 51)
+  [OK  ] genuine ..\P06b\selftest_cert13.json (chain, 13 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 12])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 12])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 2, 11])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 0000010102012010...): rejected (inexact division in step 51)
+  [OK  ] genuine ..\P06b\selftest_cert14.json (chain, 14 points): accepted (chain of 284 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 236)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 142)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 283)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 13])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 2, 13])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 2, 12])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 3)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ] genuine selftest_cof5.json (cof, 5 points): accepted (expanded certificate: sum c_k f_k = 2)
+  [OK  ]   tampered (D changed): rejected (sum c_k f_k is not the constant D)
+  [OK  ]   tampered (D = 0): rejected (D = 0)
+  [OK  ]   tampered (a coefficient changed): rejected (sum c_k f_k is not the constant D)
+  [OK  ]   tampered (a generator removed): rejected (sum c_k f_k is not the constant D)
+  [OK  ]   tampered (two Rabinowitsch polynomials): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (inadmissible factor x2 - x1): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (minor index outside the matrix): rejected (bad minor index set [0, 1, 4])
+  [OK  ] genuine selftest_rab6.json.gz (chain, 6 points): accepted (chain of 1206 steps ends in the nonzero constant 1)
+  [OK  ]   tampered (one coefficient in a middle step changed): rejected (inexact division in step 603)
+  [OK  ]   tampered (divisor of a middle step changed): rejected (inexact division in step 603)
+  [OK  ]   tampered (divisor 0 in the last step): rejected (B = 0 in step 1205)
+  [OK  ]   tampered (a second Rabinowitsch polynomial): rejected (more than one Rabinowitsch polynomial)
+  [OK  ]   tampered (Rabinowitsch factor x2 - x1 (not allowed)): rejected (factor ['xx', 2, 1] is not allowed (x_i - x_j needs i < j))
+  [OK  ]   tampered (a step refers to itself): rejected (bad reference ['e', 1] in step 1)
+  [OK  ]   tampered (minor column index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 5])
+  [OK  ]   tampered (minor row index n-1 (outside the matrix)): rejected (bad minor index set [0, 1, 5])
+  [OK  ]   tampered (a colour that does not exist (character 6)): rejected (bad pattern string)
+  [OK  ]   tampered (a colour that does not exist (first 1 -> 7, as in P06b)): rejected (bad pattern string)
+  [OK  ]   tampered (the certificate for its own first n-1 points): rejected (bad minor index set [0, 1, 4])
+  [OK  ]   tampered (the last 3 steps removed): rejected (the last step is not a nonzero constant)
+  [OK  ]   tampered (the generators reordered): rejected (inexact division in step 1)
+  [OK  ]   tampered (an exponent 2^22): rejected (bad exponent vector [4194304, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (an exponent vector of the wrong length): rejected (bad exponent vector [0, 0, 0, 0, 0, 0, 0])
+  [OK  ]   tampered (no steps): rejected (chain without generators or steps)
+  [OK  ]   tampered (the same certificate for a planar control 000001010203435...): rejected (inexact division in step 106)
+self-test: 176 tampered versions
+certificate files to check: 1453 (0 already done); recipe files: 11
+  P03 level-5 expanded (cof)       1 files      0.01 GB
+  P04 full run                  1146 files     49.80 GB
+  P05 recert6                     75 files      2.63 GB
+  P06 recert6b                     1 files      0.01 GB
+  P06 pilot7                       2 files      0.01 GB
+  P06 full run                    32 files      0.45 GB
+  P06b rank8                      32 files      0.00 GB
+  P06b pilot8                      2 files      0.00 GB
+  P06b rank9                      32 files      0.00 GB
+  P06b pilot9                      2 files      0.00 GB
+  P06b rank10                     32 files      0.00 GB
+  P06b rank11                     32 files      0.00 GB
+  P06b rank12                     32 files      0.00 GB
+  P06b rank13                     32 files      0.00 GB
+  [00:39] 25 / 1453 files, 1.7%, elapsed 2.0 min, ETA 115.9 min
+  [00:41] 55 / 1453 files, 3.8%, elapsed 4.1 min, ETA 103.0 min
+  [00:43] 102 / 1453 files, 7.0%, elapsed 6.1 min, ETA 80.5 min
+  [00:45] 148 / 1453 files, 10.2%, elapsed 8.1 min, ETA 71.2 min
+  [00:47] 194 / 1453 files, 13.4%, elapsed 10.1 min, ETA 65.5 min
+  [00:49] 240 / 1453 files, 16.5%, elapsed 12.1 min, ETA 61.2 min
+  [00:51] 286 / 1453 files, 19.7%, elapsed 14.1 min, ETA 57.7 min
+  [00:53] 334 / 1453 files, 23.0%, elapsed 16.2 min, ETA 54.1 min
+  [00:55] 383 / 1453 files, 26.4%, elapsed 18.2 min, ETA 50.7 min
+  [00:57] 434 / 1453 files, 29.9%, elapsed 20.2 min, ETA 47.3 min
+  [00:59] 483 / 1453 files, 33.2%, elapsed 22.2 min, ETA 44.6 min
+  [01:01] 533 / 1453 files, 36.7%, elapsed 24.2 min, ETA 41.9 min
+  [01:03] 584 / 1453 files, 40.2%, elapsed 26.3 min, ETA 39.1 min
+  [01:05] 636 / 1453 files, 43.8%, elapsed 28.3 min, ETA 36.3 min
+  [01:07] 688 / 1453 files, 47.4%, elapsed 30.3 min, ETA 33.7 min
+  [01:09] 741 / 1453 files, 51.0%, elapsed 32.4 min, ETA 31.1 min
+  [01:11] 795 / 1453 files, 54.7%, elapsed 34.4 min, ETA 28.5 min
+  [01:13] 849 / 1453 files, 58.4%, elapsed 36.4 min, ETA 25.9 min
+  [01:15] 906 / 1453 files, 62.4%, elapsed 38.5 min, ETA 23.3 min
+  [01:17] 962 / 1453 files, 66.2%, elapsed 40.5 min, ETA 20.7 min
+  [01:19] 1020 / 1453 files, 70.2%, elapsed 42.7 min, ETA 18.1 min
+  [01:21] 1081 / 1453 files, 74.4%, elapsed 44.8 min, ETA 15.4 min
+  [01:23] 1143 / 1453 files, 78.7%, elapsed 46.8 min, ETA 12.7 min
+  regenerating ..\P04\recipes6.jsonl (P04 full run (recipes)) in separate engine processes ...
+  regenerating ..\P06\pilot7\recipes7.jsonl (P06 pilot7 (recipes)) in separate engine processes ...
+  regenerating ..\P06\recipes7.jsonl (P06 full run (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank8\recipes8.jsonl (P06b rank8 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\pilot8\recipes8.jsonl (P06b pilot8 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank9\recipes9.jsonl (P06b rank9 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\pilot9\recipes9.jsonl (P06b pilot9 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank10\recipes10.jsonl (P06b rank10 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank11\recipes11.jsonl (P06b rank11 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank12\recipes12.jsonl (P06b rank12 (recipes)) in separate engine processes ...
+  regenerating ..\P06b\rank13\recipes13.jsonl (P06b rank13 (recipes)) in separate engine processes ...
+
+PER SOURCE (certificates accepted / checked, CPU seconds, text GB)
+  P03 level-5 expanded (cof)        272 / 272                2 s     0.02 GB
+  P04 full run                   516925 / 516925         16416 s   125.83 GB
+  P05 recert6                        75 / 75               253 s     5.86 GB
+  P06 recert6b                        1 / 1                  3 s     0.01 GB
+  P06 pilot7                        623 / 623                7 s     0.05 GB
+  P06 full run                    10065 / 10065            173 s     1.31 GB
+  P06b rank8                          0 / 0                  0 s     0.00 GB
+  P06b pilot8                         0 / 0                  0 s     0.00 GB
+  P06b rank9                          0 / 0                  0 s     0.00 GB
+  P06b pilot9                         0 / 0                  0 s     0.00 GB
+  P06b rank10                         0 / 0                  0 s     0.00 GB
+  P06b rank11                         0 / 0                  0 s     0.00 GB
+  P06b rank12                         0 / 0                  0 s     0.00 GB
+  P06b rank13                         0 / 0                  0 s     0.00 GB
+  P04 full run (recipes)              0 / 0                  0 s     0.00 GB
+  P06 pilot7 (recipes)               31 / 31                 4 s     0.04 GB
+  P06 full run (recipes)              0 / 0                  0 s     0.00 GB
+  P06b rank8 (recipes)                0 / 0                  0 s     0.00 GB
+  P06b pilot8 (recipes)               0 / 0                  0 s     0.00 GB
+  P06b rank9 (recipes)                0 / 0                  0 s     0.00 GB
+  P06b pilot9 (recipes)               0 / 0                  0 s     0.00 GB
+  P06b rank10 (recipes)               0 / 0                  0 s     0.00 GB
+  P06b rank11 (recipes)               0 / 0                  0 s     0.00 GB
+  P06b rank12 (recipes)               0 / 0                  0 s     0.00 GB
+  P06b rank13 (recipes)               0 / 0                  0 s     0.00 GB
+PER RUN (verified kills): P03 272, P04 516925, P05recert6 75, P06full7 10065, P06pilot7 654, P06recert6b 1
+  [OK  ] every certificate accepted (0 rejected)
+  [OK  ] no pattern has two accepted certificates in one level (0)
+  [OK  ] P03 certificates: 1 at level 4 + 271 at level 5 = 272 (no other sizes)
+
+LEVEL 4 (P03): 1 verified kills, list hash 2f1ab4cf0adb400efabfa05a6c1ca3791de7c1d2edadfba882dc9c8dba1992bb
+  [OK  ] level 4: 1 verified kill(s) = 25 - 24 (SzO); L4.txt not present, so only the count is compared
+LEVEL 5 (P03 expanded certificates): 271 verified kills, list hash 730f82188656cfb153b3be9aa1b66b308a0841e5d547fa65d3725db47421b77d
+  [OK  ] level 5: 271 verified kills + |L5| = 1193 = 1,193 (SzO #CGM), L5 = 922 (SzO up to (5)), disjoint
+  [OK  ] level 6, P05 recert6: 75 verified kills, list hash cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10 = cac7ac28...be10 (prompt)
+  [OK  ] level 6, P06 recert6b: verified kills ['001023145143223'] = [001023145143223] (prompt)
+  [OK  ] level 6, P04: 516925 verified kills = ..\P04\kills6.txt.gz (content 5f5241b87006...; 516925)
+  [OK  ] level 6, P04: 516925 verified kills = 516,925 (prompt)
+  [OK  ] level 6: the three runs killed disjoint sets of patterns
+  [OK  ] C6: 537230 patterns (= SzO #CGM 537,230), content hash = ..\P04\summary6.json
+  [OK  ] every level-6 kill is a pattern of C6
+  [OK  ] L6_v3 recomputed from scratch = C6 minus all 517001 verified level-6 kills: 20229 patterns, 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67 (= 171fd4dc...9b67, = ..\P06\recert6b\L6_v3.txt)
+  [OK  ] level 7, full run: 10065 verified kills, list hash 6824f0e783bea3521ea803c70b485515e2c022552eabb113913f43c0ab5db0fe = 6824f0e7...b0fe (prompt)
+  [OK  ] level 7, recert7: 0 verified kills (the accepted result: none)
+  [OK  ] C7: 14732 patterns (= SzO #CGM 14,732)
+  [OK  ] every level-7 kill is a pattern of C7
+  [OK  ] L7_v2 recomputed from scratch = C7 minus 10065 verified kills: 4667 patterns, 89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8 = 89b0f642...a7d8 (prompt)
+  [OK  ] level-7 pilot: 654 verified kills = ..\P06\pilot7\kills7.txt.gz
+  [OK  ] every pilot-7 kill is also a full-run kill
+  [OK  ] no level-6 control (341) has a verified certificate
+  [OK  ] no level-7 control (350) has a verified certificate
+
+certificates checked: 527992, CPU 16859 s, wall 48.9 min
+Total runtime 48.9 min
+RESULT: PASS

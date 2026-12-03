@@ -1,0 +1,4 @@
+path	size_bytes	sha256	hash_kind	role
+P04/pilot/certs6/c0000.jsonl.gz	12749192	19da90124d5d691b3580e12f21a919ab708f44629ef5afd62e003f7a2002ade8	raw	certificate bundle
+P04/pilot/certs6/c0537.jsonl.gz	13063070	80fab8e95a1d8eb4911f633d873973c90a1c0f1471b07bd43badfea7a3ed9a27	raw	certificate bundle
+P04/pilot/certs6/q0000.jsonl.gz	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	raw	certificate bundle

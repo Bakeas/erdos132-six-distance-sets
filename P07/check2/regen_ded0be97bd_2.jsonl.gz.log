@@ -1,0 +1,31 @@
+========================================================================
+p06_regen7.py  (Erdos #132, P06a: regenerate certificates from recipes)
+started  : 2026-12-03 01:25:46
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  001012021331454341451  replay-normal-RABQ       cert        0.53 s  hash matches the recipe
+  001023032111245145124  replay-normal-RABQ       cert        0.59 s  hash matches the recipe
+  001023032411254121452  replay-normal-RABQ       cert        0.55 s  hash matches the recipe
+  001102123421430441155  replay-normal-RABQ       cert        0.40 s  hash matches the recipe
+  001112134520104435421  replay-normal-RABQ       cert        0.98 s  hash matches the recipe
+regenerated 5 of 5
+RESULT: PASS

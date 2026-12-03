@@ -1,0 +1,4 @@
+pattern	colours	target_kind	result	method	time_s	cert_bytes	cert_gz_bytes	cert_steps	worker_check	verified	methods_tried
+001122134520344	6	TEST	cert_ok	replay-normal-RAB	39.878	97979150	44712366	1124	yes	yes	replay-normal-RAB:cert:31.4
+001023114523115	6	TEST	cert_ok	replay-normal-RAB	16.944	54066203	23062451	1115	yes	yes	replay-normal-RAB:cert:12.7
+001012324543311	6	TEST	cert_ok	replay-normal-RAB	0.466	93099	17663	746	yes	yes	replay-normal-RAB:cert:0.3

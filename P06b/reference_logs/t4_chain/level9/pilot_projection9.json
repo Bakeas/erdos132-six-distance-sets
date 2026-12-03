@@ -1,0 +1,92 @@
+{
+ "above_2h": false,
+ "disk_rule": "S1 fits (free >= S1 upper + 30 GB)",
+ "free_disk_gb": 30.286761984,
+ "level": 9,
+ "mem_max_mb": 0.0,
+ "methods": {
+  "q-normal-RABQ": {
+   "certified": 0,
+   "failures": {},
+   "gz_bytes_sum": 0,
+   "gz_max": 0,
+   "mean_t_s": 0.0,
+   "systems": 0,
+   "text_bytes_max": 0
+  },
+  "replay-normal-RAB": {
+   "certified": 0,
+   "failures": {},
+   "gz_bytes_sum": 0,
+   "gz_max": 0,
+   "mean_t_s": 0.0,
+   "systems": 0,
+   "text_bytes_max": 0
+  },
+  "replay-normal-RABQ": {
+   "certified": 0,
+   "failures": {},
+   "gz_bytes_sum": 0,
+   "gz_max": 0,
+   "mean_t_s": 0.0,
+   "systems": 0,
+   "text_bytes_max": 0
+  }
+ },
+ "n_C": 635,
+ "n_pilot": 38,
+ "orders": {
+  "P04-first": {
+   "S1_gb": 0.0,
+   "S1_hi_gb": 0.0,
+   "S3_gb": 0.0,
+   "S3_hi_gb": 0.0,
+   "fits_S1": true,
+   "kills_in_sample": 0,
+   "qstage_cpu_s": 0.0,
+   "qstage_wall_s": 0.0
+  },
+  "RAB-first": {
+   "S1_gb": 0.0,
+   "S1_hi_gb": 0.0,
+   "S3_gb": 0.0,
+   "S3_hi_gb": 0.0,
+   "fits_S1": true,
+   "kills_in_sample": 0,
+   "qstage_cpu_s": 0.0,
+   "qstage_wall_s": 0.0
+  },
+  "RABQ-first": {
+   "S1_gb": 0.0,
+   "S1_hi_gb": 0.0,
+   "S3_gb": 0.0,
+   "S3_hi_gb": 0.0,
+   "fits_S1": true,
+   "kills_in_sample": 0,
+   "qstage_cpu_s": 0.0,
+   "qstage_wall_s": 0.0
+  }
+ },
+ "pass_s": {
+  "pass1": 18.7825092830156,
+  "pass2": 0.0,
+  "pass2_worst": 0.0,
+  "pass3": 33.43211249301308,
+  "pass4": 199.32021120661182
+ },
+ "pilot_order": "RABQ-first",
+ "policy": "S1",
+ "recommended_order": "RABQ-first",
+ "recommended_workers": 2,
+ "storage": {
+  "S1_gb": 0.0,
+  "S1_hi_gb": 0.0,
+  "S3_gb": 0.0,
+  "S3_hi_gb": 0.0
+ },
+ "time": 1796063671.8714924,
+ "total_s": 251.5348329826405,
+ "total_worst_s": 251.5348329826405,
+ "verdict_40h": "within the rule",
+ "workers": 2
+}

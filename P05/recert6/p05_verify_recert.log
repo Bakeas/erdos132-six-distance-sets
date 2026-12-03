@@ -1,0 +1,115 @@
+========================================================================
+p05_verify_recert.py  (Erdos #132, worker prompt P05, task T2: independent re-check)
+started  : 2026-11-30 03:49:11
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py
+  p05_verify_recert.py   content SHA-256 f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p03_cert_check.py      content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert6.json present with the expected content hash
+    genuine                                                 -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient changed                                 -> rejected (inexact division in step 113)
+    divisor 0 in the last step                              -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                        -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)             -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    a step refers to itself                                 -> rejected (bad reference ['e', 3] in step 3)
+    the same certificate for the planar control 000001010203435 -> rejected (inexact division in step 55)
+    the last 3 steps removed                                -> rejected (last step is not a nonzero constant (18 terms))
+  [OK]   the checker accepts the genuine certificate and rejects all 7 tampered versions
+  [OK]   base_L6.txt content hash = the L6 hash recorded at the start
+  [OK]   the L6 hash recorded at the start = L6_content_sha256 in C:\Users\bakea\Desktop\big money problems\Erdos 132\P04\summary6.json
+  [OK]   every target is in the base list
+
+CERTIFICATES: 75 files in certs\
+  001012133454215  verified  11.0 s
+  001012133454235  verified  0.5 s
+  001012230334511  verified  3.7 s
+  001012232442513  verified  2.1 s
+  001012234542312  verified  5.9 s
+  001012234542313  verified  6.9 s
+  001012324543131  verified  0.6 s
+  001023104531211  verified  12.3 s
+  001023104531224  verified  27.1 s
+  001023104534141  verified  0.7 s
+  001023112443225  verified  0.1 s
+  001023114023115  verified  2.4 s
+  001023114223115  verified  1.7 s
+  001023114242513  verified  5.0 s
+  001023114245213  verified  8.5 s
+  001023114245312  verified  7.7 s
+  001023114245313  verified  1.6 s
+  001023114254110  verified  0.4 s
+  001023114345213  verified  5.0 s
+  001023114345312  verified  5.7 s
+  001023114514213  verified  8.2 s
+  001023114523115  verified  2.5 s
+  001023114542213  verified  10.1 s
+  001023114542312  verified  5.5 s
+  001023114542313  verified  5.6 s
+  001023114542315  verified  0.8 s
+  001023114543312  verified  18.3 s
+  001023114543512  verified  9.8 s
+  001023114545213  verified  10.2 s
+  001023122443511  verified  0.1 s
+  001023124523114  verified  8.3 s
+  001023124531241  verified  16.2 s
+  001023124543114  verified  5.6 s
+  001023124543224  verified  5.6 s
+  001023132224511  verified  1.2 s
+  001023132442511  verified  0.1 s
+  001023132443511  verified  0.1 s
+  001023134541213  verified  8.1 s
+  001023145040232  verified  36.0 s
+  001023145142113  verified  13.8 s
+  001023145143113  verified  3.1 s
+  001023145242131  verified  11.7 s
+  001100122341250  verified  15.6 s
+  001102123435241  verified  0.9 s
+  001102134024115  verified  3.4 s
+  001102134224315  verified  0.5 s
+  001102134524110  verified  4.1 s
+  001102134534112  verified  30.4 s
+  001102334545342  verified  17.1 s
+  001112133234551  verified  0.8 s
+  001112134325341  verified  1.1 s
+  001112134524331  verified  10.6 s
+  001112134524341  verified  9.7 s
+  001112233034151  verified  2.6 s
+  001112234543152  verified  0.2 s
+  001112300454401  verified  12.5 s
+  001112323042531  verified  10.1 s
+  001112323045231  verified  6.4 s
+  001112324543031  verified  14.5 s
+  001112324543232  verified  3.5 s
+  001112324543322  verified  9.8 s
+  001112341054245  verified  1.1 s
+  001112343453452  verified  6.5 s
+  001122123425230  verified  1.8 s
+  001122134324352  verified  7.0 s
+  001122334545542  verified  19.3 s
+  001123124523141  verified  20.1 s
+  001123145230241  verified  5.6 s
+  001123145242131  verified  11.5 s
+  001123145243101  verified  1.3 s
+  001123214524513  verified  0.6 s
+  001123230231245  verified  3.5 s
+  001123230241205  verified  1.3 s
+  001123240140253  verified  0.8 s
+  001203241543210  verified  4.4 s
+  [OK]   every certificate reported as accepted by the engine has a file (0 missing)
+  [OK]   no positive control has a verified certificate
+
+LISTS (recomputed here)
+  new kills: 75   content SHA-256 cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10
+  L6_v2    : 20230   content SHA-256 bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296
+  [OK]   kills6_add.txt of p05_recertify.py: content hash cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10 = recomputed
+  [OK]   L6_v2.txt of p05_recertify.py: content hash bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296 = recomputed
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 85.7 s
+RESULT: PASS

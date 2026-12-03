@@ -1,0 +1,5 @@
+{
+ "SANDBOX_STAND_IN": "P06b sandbox: this file was NOT written by p06_verify_recert.py. The Windows re-check (p06_verify_recert.log, 30 Nov 13:32, RESULT: PASS) recomputed L6_v3 content 171fd4dc...9b67; the attached L6_v3.txt has this content hash.",
+ "newlist_content_sha256": "171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67",
+ "result": "PASS"
+}

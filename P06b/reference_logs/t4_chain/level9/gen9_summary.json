@@ -1,0 +1,25 @@
+{
+ "C_content_sha256": "a3476bc72fc486e1a3c7baea70a607e758d027dce53835b88a60c37733da6c64",
+ "C_lines_sha256": "6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e",
+ "by_colours": {
+  "4": 4,
+  "5": 53,
+  "6": 578
+ },
+ "controls": "controls9.txt",
+ "engine": "p06b_gen.py",
+ "input": "/home/claude/clean/Erdos 132/P06b/recert8/L8_v2.txt",
+ "input_content_sha256": "23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf",
+ "level": 9,
+ "n_C": 635,
+ "n_input": 1565,
+ "stats": {
+  "candidates": 111254,
+  "children": 635,
+  "rejected_heredity": 93,
+  "rejected_not_canonical": 4813,
+  "rejected_signature": 105713
+ },
+ "szo_C": 635,
+ "wall_s": 5.158603191375732
+}

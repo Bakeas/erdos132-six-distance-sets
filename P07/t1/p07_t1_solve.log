@@ -1,0 +1,216 @@
+
+====================================================================================================
+log started 2026-12-02 11:24:47
+p07_t1_solve.py  (Erdos #132, P07 T1: the 13-point leaves)
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-02 11:24:47
+  python 3.12.16 on Windows-10-10.0.19045-SP0 (AMD64)
+  executable C:\Users\bakea\anaconda3\envs\c7\python.exe
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.4
+  psutil        7.2.2
+  zlib 1.3.2 (runtime 1.3.2)
+  cpu_count 8
+  code p07_t1_solve.py              content SHA-256 d65dbe5345bc8592588333521de9017cf39a471e420d1bb61493ab04f0a3e962
+  code p07_util.py                  content SHA-256 18bd64491d1c8a3e4643223842f65a4bd2dfb5fbeee0cb7e4c82708ac95d723b
+  [OK  ] L13_v2.txt (content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17) is the list recomputed by the engine-free re-check (recert13\verify_recert_summary.json: PASS)
+  [OK  ] L13_v2.txt: content hash = recert13_summary.json, whose re-check passed
+  [OK  ] the level-13 run (rank13\summary13.json) is a FULL run, its pass 3 passed, and its L13.txt is the base of the recertification
+  L13 = ..\P06b\recert13\L13_v2.txt (3 patterns, content SHA-256 fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17); recert13\L13_v2.txt (re-check PASS) from the full level-13 run rank13\summary13.json
+  [OK  ] controls13.txt content hash fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17 = fb0a3f12...bb17 (prompt) = its sidecar
+  [OK  ] L13 EQUALS controls13 (R13, R12 + centre, hexagram + centre)
+
+----------------------------------------------------------------------------------------------------
+LEAF 000001010201201021100033445503435450043535401045353410205453431201055443321100
+  24230 nonzero 3x3 minors (of 24310 pairs of triples); Rabinowitsch polynomial 1 + u*Q, Q of degree 20
+  (a1) flint lex GB of the FULL system (u > x1 > x2 > x3 > x4 > x5): 6 elements, 19.8 s
+        x5^2 - 4*x5 + 1
+        x2 - 4
+        x1 - 3
+        20736*u + x5 - 2
+        x3 + x5 - 4
+        x4 - 2
+  (a2) flint lex GB of the FULL system, second order (u > x5 > x4 > x3 > x2 > x1): 6 elements, 21.2 s
+        x3^2 - 4*x3 + 1
+        x5 + x3 - 4
+        x4 - 2
+        x2 - 4
+        20736*u - x3 + 2
+        x1 - 3
+  (a3) flint degrevlex GB of the minors alone (I0): 5 elements, 20.3 s
+        x5^2 - 4*x5 + 1
+        x1 - 3
+        x2 - 4
+        x3 + x5 - 4
+        x4 - 2
+  (a3) flint lex GB of the minors alone (I0): 5 elements, 19.8 s
+        x5^2 - 4*x5 + 1
+        x2 - 4
+        x1 - 3
+        x3 + x5 - 4
+        x4 - 2
+  [OK  ] lex basis of I0 is in shape position: f(x5) = 0 and x1, x2, x3, x4 = h_i(x5)
+  a seeded subset J of 200 distinct minors (of 7940 distinct) already generates I0 (flint: same reduced basis)
+  [OK  ] (a4) sympy (different engine) on the 200 minors of J gives the same reduced degrevlex basis as flint (118 s)
+  [OK  ] (a4) sympy FGLM to lex gives the same lex basis as flint
+    Macaulay degree 4 (126 rows, 1230 columns, rank 122 mod p): all 5 basis elements in the span mod p
+  (a5) membership certificates for all 5 elements of G0 (Macaulay degree 4, the 200 minors of J), 0.1 s
+  [OK  ] I0 is zero-dimensional (every variable has a pure power among the leading monomials of G0)
+  dim_Q Q[x]/I0 = 2 (standard monomials of G0)
+  [OK  ] eliminant factorisation: flint and sympy agree (1 irreducible factor(s))
+  [OK  ] eliminant squarefree and sum of factor degrees = dim Q[x]/I0 = 2: I0 is radical with 2 distinct complex zeros
+  component f = 1*x5^2 -4*x5 +1 : Rabinowitsch product nonzero -> 2 solution(s) of the full system
+  [OK  ] every element of the flint lex basis of the FULL system vanishes at the generic solution of every component (exact, mod f)
+  [OK  ] the full system's lex basis has an eliminant of degree 2 = number of non-degenerate solutions
+  ==> the full system (with the Rabinowitsch polynomial) has exactly 2 complex solution(s) [222.4 s so far]
+  component 1*x5^2 -4*x5 +1: 2 of 2 roots real (exact Sturm count)
+    root in (0, 3]  ~ 1.5 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (3, 6]  ~ 4.5 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+  [OK  ] all 24230 nonzero minors vanish at the generic solution of 1*x5^2 -4*x5 +1 (exact): rank C <= 2
+  (c) the pattern is realised by the R12+centre; labelling (pattern point -> model point): [12, 0, 2, 10, 4, 8, 6, 1, 11, 3, 9, 5, 7]
+  [OK  ] x^M (the model's squared distances, colour 0 = 1) satisfies the triangular system exactly in L = Q[y]/(psi); it lies on component 1*x5^2 -4*x5 +1
+  [OK  ] all admissible solutions lie on the component of x^M
+  [OK  ] every solution of the full system is real and admissible
+  [OK  ] SzO p. 16 (R12+centre): their parametrised solutions, renormalised, satisfy OUR triangular system exactly (variable map: colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z); with equal counts the two solution sets coincide
+  certificate written: t1\leaf_R12_plus_centre.json (content SHA-256 552954fa6680bf5baa1d014fd762e66a17e2847ba2fa4c82fa9086c794aa9113)
+
+----------------------------------------------------------------------------------------------------
+LEAF 000001010201201021100100223310203231120303214123030241513230204514133220054411
+  24210 nonzero 3x3 minors (of 24310 pairs of triples); Rabinowitsch polynomial 1 + u*Q, Q of degree 20
+  (a1) flint lex GB of the FULL system (u > x1 > x2 > x3 > x4 > x5): 6 elements, 30.4 s
+        x1 - 3
+        22348298649600*u + 1
+        x5 - 12
+        x3 - 7
+        x2 - 4
+        x4 - 9
+  (a2) flint lex GB of the FULL system, second order (u > x5 > x4 > x3 > x2 > x1): 6 elements, 27.8 s
+        x3 - 7
+        x5 - 12
+        x4 - 9
+        22348298649600*u + 1
+        x1 - 3
+        x2 - 4
+  (a3) flint degrevlex GB of the minors alone (I0): 5 elements, 30.8 s
+        x5^2 - 12*x5
+        4*x1 - x5
+        4*x2 - x5 - 4
+        2*x3 - x5 - 2
+        4*x4 - 3*x5
+  (a3) flint lex GB of the minors alone (I0): 5 elements, 30.4 s
+        4*x1 - x5
+        4*x4 - 3*x5
+        4*x2 - x5 - 4
+        2*x3 - x5 - 2
+        x5^2 - 12*x5
+  [OK  ] lex basis of I0 is in shape position: f(x5) = 0 and x1, x2, x3, x4 = h_i(x5)
+  a seeded subset J of 100 distinct minors (of 9408 distinct) already generates I0 (flint: same reduced basis)
+  [OK  ] (a4) sympy (different engine) on the 100 minors of J gives the same reduced degrevlex basis as flint (92 s)
+  [OK  ] (a4) sympy FGLM to lex gives the same lex basis as flint
+    Macaulay degree 4 (126 rows, 600 columns, rank 123 mod p): all 5 basis elements in the span mod p
+  (a5) membership certificates for all 5 elements of G0 (Macaulay degree 4, the 100 minors of J), 0.1 s
+  [OK  ] I0 is zero-dimensional (every variable has a pure power among the leading monomials of G0)
+  dim_Q Q[x]/I0 = 2 (standard monomials of G0)
+  [OK  ] eliminant factorisation: flint and sympy agree (2 irreducible factor(s))
+  [OK  ] eliminant squarefree and sum of factor degrees = dim Q[x]/I0 = 2: I0 is radical with 2 distinct complex zeros
+  component f = 1*x5 : Rabinowitsch product is 0 here -> NOT a solution of the full system (degenerate)
+  component f = 1*x5 -12 : Rabinowitsch product nonzero -> 1 solution(s) of the full system
+  [OK  ] every element of the flint lex basis of the FULL system vanishes at the generic solution of every component (exact, mod f)
+  [OK  ] the full system's lex basis has an eliminant of degree 1 = number of non-degenerate solutions
+  ==> the full system (with the Rabinowitsch polynomial) has exactly 1 complex solution(s) [215.2 s so far]
+  component 1*x5 -12: 1 of 1 roots real (exact Sturm count)
+    root in (11, 12]  ~ 11.5 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+  [OK  ] all 24210 nonzero minors vanish at the generic solution of 1*x5 -12 (exact): rank C <= 2
+  (c) the pattern is realised by the H13; labelling (pattern point -> model point): [0, 1, 2, 6, 3, 5, 4, 7, 12, 8, 11, 9, 10]
+  [OK  ] x^M (the model's squared distances, colour 0 = 1) satisfies the triangular system exactly in L = Q[y]/(psi); it lies on component 1*x5 -12
+  [OK  ] all admissible solutions lie on the component of x^M
+  [OK  ] every solution of the full system is real and admissible
+  [OK  ] SzO p. 16 (H13): their parametrised solutions, renormalised, satisfy OUR triangular system exactly (variable map: colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z); with equal counts the two solution sets coincide
+  certificate written: t1\leaf_H13.json (content SHA-256 106f92f821b0b421194bb821b188a82be5a53f7e49bbf341e996286323eaa345)
+
+----------------------------------------------------------------------------------------------------
+LEAF 001102120321304231405324150534251504435251403453524130254534231201554433221100
+  24310 nonzero 3x3 minors (of 24310 pairs of triples); Rabinowitsch polynomial 1 + u*Q, Q of degree 20
+  (a1) flint lex GB of the FULL system (u > x1 > x2 > x3 > x4 > x5): 6 elements, 26.8 s
+        x2 + 35*x5^5 - 725*x5^4 + 2243*x5^3 - 2302*x5^2 + 924*x5 - 126
+        x3 + 21*x5^5 - 436*x5^4 + 1366*x5^3 - 1435*x5^2 + 594*x5 - 84
+        x4 + x5^5 - 21*x5^4 + 70*x5^3 - 84*x5^2 + 44*x5 - 9
+        x5^6 - 21*x5^5 + 70*x5^4 - 84*x5^3 + 45*x5^2 - 11*x5 + 1
+        x1 + 7*x5^5 - 146*x5^4 + 469*x5^3 - 518*x5^2 + 231*x5 - 36
+        u + 2066157381*x5^5 - 42474711140*x5^4 + 125827054557*x5^3 - 117813035485*x5^2 + 40720370976*x5 - 4652619988
+  (a2) flint lex GB of the FULL system, second order (u > x5 > x4 > x3 > x2 > x1): 6 elements, 30.3 s
+        x3 - x1^3 + 4*x1^2 - 4*x1
+        x2 - x1^2 + 2*x1 - 1
+        x4 - x1^4 + 6*x1^3 - 11*x1^2 + 6*x1 - 1
+        x5 - x1^5 + 8*x1^4 - 22*x1^3 + 24*x1^2 - 9*x1
+        x1^6 - 11*x1^5 + 45*x1^4 - 84*x1^3 + 70*x1^2 - 21*x1 + 1
+        u + 23508616*x1^5 - 260076795*x1^4 + 1072635517*x1^3 - 2025190950*x1^2 + 1709263046*x1 - 501002403
+  (a3) flint degrevlex GB of the minors alone (I0): 15 elements, 25.6 s
+        x1^2 - 2*x1 - x2 + 1
+        x1*x2 - x1 - 2*x2 - x3 + 2
+        x1*x3 - x2 - 2*x3 - x4 + 2
+        x1*x4 - x3 - 2*x4 - x5 + 2
+        x1*x5 - x4 - 3*x5 + 2
+        x2^2 - 3*x2 - 2*x3 - x4 + 3
+        x2*x3 + x1 - 2*x2 - 3*x3 - 2*x4 - x5 + 4
+        x3^2 + 2*x1 - x2 - 4*x3 - 3*x4 - 3*x5 + 5
+        x2*x4 + 2*x1 - x2 - 2*x3 - 3*x4 - 3*x5 + 4
+        x3*x4 + 3*x1 - 3*x3 - 5*x4 - 5*x5 + 6
+        x4^2 + 4*x1 + x2 - 3*x3 - 7*x4 - 7*x5 + 7
+        x2*x5 + 2*x1 - x3 - 3*x4 - 5*x5 + 4
+        x3*x5 + 4*x1 + x2 - 3*x3 - 5*x4 - 7*x5 + 6
+        x4*x5 + 5*x1 + x2 - 3*x3 - 7*x4 - 9*x5 + 8
+        x5^2 + 5*x1 + x2 - 3*x3 - 7*x4 - 11*x5 + 9
+  (a3) flint lex GB of the minors alone (I0): 5 elements, 27.6 s
+        x2 + 35*x5^5 - 725*x5^4 + 2243*x5^3 - 2302*x5^2 + 924*x5 - 126
+        x3 + 21*x5^5 - 436*x5^4 + 1366*x5^3 - 1435*x5^2 + 594*x5 - 84
+        x4 + x5^5 - 21*x5^4 + 70*x5^3 - 84*x5^2 + 44*x5 - 9
+        x5^6 - 21*x5^5 + 70*x5^4 - 84*x5^3 + 45*x5^2 - 11*x5 + 1
+        x1 + 7*x5^5 - 146*x5^4 + 469*x5^3 - 518*x5^2 + 231*x5 - 36
+  [OK  ] lex basis of I0 is in shape position: f(x5) = 0 and x1, x2, x3, x4 = h_i(x5)
+  a seeded subset J of 60 distinct minors (of 8265 distinct) already generates I0 (flint: same reduced basis)
+  [OK  ] (a4) sympy (different engine) on the 60 minors of J gives the same reduced degrevlex basis as flint (43 s)
+  [OK  ] (a4) sympy FGLM to lex gives the same lex basis as flint
+    Macaulay degree 4 (126 rows, 360 columns, rank 120 mod p): all 15 basis elements in the span mod p
+  (a5) membership certificates for all 15 elements of G0 (Macaulay degree 4, the 60 minors of J), 0.1 s
+  [OK  ] I0 is zero-dimensional (every variable has a pure power among the leading monomials of G0)
+  dim_Q Q[x]/I0 = 6 (standard monomials of G0)
+  [OK  ] eliminant factorisation: flint and sympy agree (1 irreducible factor(s))
+  [OK  ] eliminant squarefree and sum of factor degrees = dim Q[x]/I0 = 6: I0 is radical with 6 distinct complex zeros
+  component f = 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1 : Rabinowitsch product nonzero -> 6 solution(s) of the full system
+  [OK  ] every element of the flint lex basis of the FULL system vanishes at the generic solution of every component (exact, mod f)
+  [OK  ] the full system's lex basis has an eliminant of degree 6 = number of non-degenerate solutions
+  ==> the full system (with the Rabinowitsch polynomial) has exactly 6 complex solution(s) [159.2 s so far]
+  component 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1: 6 of 6 roots real (exact Sturm count)
+    root in (129/512, 301/1024]  ~ 0.27294921875 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (301/1024, 43/128]  ~ 0.31494140625 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (43/128, 43/64]  ~ 0.50390625 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (43/64, 43/32]  ~ 1.0078125 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (43/32, 43/16]  ~ 2.015625 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+    root in (43/4, 43/2]  ~ 16.125 : squared distances all > 0; 2x2 block (0, 1) positive definite -> ADMISSIBLE (real planar)
+  [OK  ] all 24310 nonzero minors vanish at the generic solution of 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1 (exact): rank C <= 2
+  (c) the pattern is realised by the R13; labelling (pattern point -> model point): [0, 1, 12, 2, 11, 3, 10, 4, 9, 5, 8, 6, 7]
+  [OK  ] x^M (the model's squared distances, colour 0 = 1) satisfies the triangular system exactly in L = Q[y]/(psi); it lies on component 1*x5^6 -21*x5^5 +70*x5^4 -84*x5^3 +45*x5^2 -11*x5 +1
+  [OK  ] all admissible solutions lie on the component of x^M
+  [OK  ] every solution of the full system is real and admissible
+  [OK  ] SzO p. 16 (R13): their parametrised solutions, renormalised, satisfy OUR triangular system exactly (variable map: colour 0 <-> u, colour 1 <-> v, colour 2 <-> w, colour 3 <-> x, colour 4 <-> y, colour 5 <-> z); with equal counts the two solution sets coincide
+  [OK  ] SzO's sextic is irreducible and vanishes at sin^2(pi/13)/sin^2(6pi/13) = (2 - c1)/(2 - c6) exactly: it is that number's minimal polynomial
+  [OK  ] our eliminant (in x5) is the reciprocal polynomial of SzO's sextic (coefficients reversed): the six values of x5 are exactly the reciprocals 1/v of their six values of v (as sets)
+  [OK  ] no solution of OUR system satisfies v^2 - v + 1 = 0 (it has only the 6 real solutions above, with and without the Rabinowitsch polynomial)
+  analysis: the minors alone (no Rabinowitsch polynomial), each colour in turn normalised to 1 (looking for SzO's v^2 - v + 1 = 0)
+    colour 0 := 1, minors only: zero-dimensional; [{'variable': 'y5', 'factors': ['x^6 + (-21)*x^5 + 70*x^4 + (-84)*x^3 + 45*x^2 + (-11)*x + 1']}]
+    colour 1 := 1, minors only: zero-dimensional; [{'variable': 'y5', 'factors': ['x^6 + (-15)*x^5 + 71*x^4 + (-124)*x^3 + 83*x^2 + (-18)*x + 1']}]
+    colour 2 := 1, minors only: zero-dimensional; [{'variable': 'y5', 'factors': ['x^6 + (-11)*x^5 + 45*x^4 + (-84)*x^3 + 70*x^2 + (-21)*x + 1']}]
+    colour 3 := 1, minors only: zero-dimensional; [{'variable': 'y5', 'factors': ['x^6 + (-20)*x^5 + 80*x^4 + (-123)*x^3 + 80*x^2 + (-20)*x + 1']}]
+    colour 4 := 1, minors only: zero-dimensional; [{'variable': 'y5', 'factors': ['x^6 + (-18)*x^5 + 83*x^4 + (-124)*x^3 + 71*x^2 + (-15)*x + 1']}]
+    colour 5 := 1, minors only: zero-dimensional; [{'variable': 'y4', 'factors': ['x^6 + (-15)*x^5 + 71*x^4 + (-124)*x^3 + 83*x^2 + (-18)*x + 1']}]
+  certificate written: t1\leaf_R13.json (content SHA-256 f700bbfabde9ac0a91f3c178a63d19d2ccd871e6b8eef23b0fee6df1897258a3)
+
+SUMMARY
+  R12+centre   000001010201201021100033445503435450043535401045353410205453431201055443321100  complex solutions 2, admissible 2, all similar to the R12+centre
+  H13          000001010201201021100100223310203231120303214123030241513230204514133220054411  complex solutions 1, admissible 1, all similar to the H13
+  R13          001102120321304231405324150534251504435251403453524130254534231201554433221100  complex solutions 6, admissible 6, all similar to the R13
+Total runtime 19.7 min
+RESULT: PASS

@@ -1,0 +1,29 @@
+p05_gen_ref.py  (P05 T1(e); pure Python, brute force)  started 2026-11-28 21:00:45
+Python 3.13.18
+this script: content SHA-256 036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+controls7: 350 distinct canonical 7-point patterns from the control sets; content SHA-256 a44127ded709be4123fe752904569ee005c9cd0486a9a008e4d7ebd7367b1934
+   E12 (12-point 5-distance lattice set)         67
+   H13 (hexagram+centre)                         159
+   R10                                           4
+   R10+centre                                    9
+   R11                                           4
+   R11+centre                                    5
+   R12                                           25
+   R12+centre                                    32
+   R13                                           13
+   R6+centre                                     1
+   R7                                            1
+   R7+centre                                     1
+   R8                                            1
+   R8+centre                                     3
+   R9                                            2
+   R9+centre                                     3
+   random square-lattice set #0 (8 pts)          2
+   random square-lattice set #2 (7 pts)          1
+   random square-lattice set #3 (8 pts)          5
+   random triangular-lattice set #2 (8 pts)      2
+   random triangular-lattice set #5 (7 pts)      1
+   random triangular-lattice set #8 (7 pts)      1
+   random triangular-lattice set #9 (9 pts)      8
+total 110 s
+RESULT: PASS

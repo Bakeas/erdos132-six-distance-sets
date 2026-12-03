@@ -1,0 +1,328 @@
+========================================================================
+p06_recertify.py --level 6  (Erdos #132, worker prompt P06a, T0(c) + T0(b))
+started  : 2026-11-30 11:48:45
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           a8b0d19dee3d352ef11e12fcb8f005353d9bae7313c368852d11a9758d0050dc
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  [OK]   p03_core.py, p03_cert_check.py and p05_engine.py are the unchanged P03/P05 files (content hashes)
+  keep-awake: not Windows, nothing to do
+
+========================================================================
+INPUT
+========================================================================
+  [OK]   L6_v2.txt content SHA-256 bc6a16db682d2d165c1a06a16c1d8cff6e34af3eaa2d1d0f1c3be8aa65580296 = the accepted value
+  [OK]   kills6_add.txt content SHA-256 cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10 = the accepted value
+  [OK]   recert6.tsv content SHA-256 e29c80461b49397fcfb2841a28270e6cc4060fac13e45c5250f73b63dbd8b7ee = the accepted value
+  [OK]   status6.tsv content SHA-256 98514fae316976a5728d3f90ccd85a049f8395c3cd8f28151ffb1541c9405419 = the accepted value
+  [OK]   L6.txt content SHA-256 fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b = the accepted value
+  [OK]   L6_v2 = L6 minus kills6_add (20230 = 20305 - 75)
+  [OK]   controls6.txt content hash (341 controls)
+  base list L6_v2.txt: 20230 patterns; labels {'SURV_3PRIMES': 208, 'SURV_PROVED_Q': 20013, 'UNDECIDED': 9}
+  TEST: stage 1 limited to the first 10 targets
+  stage 1 (E1 upgrade) targets: 10 (SURV_3PRIMES 10, UNDECIDED without an E1 constant 0)
+  UNDECIDED with an E1 constant (stage 2 targets in any case): 1 ['001023145143223']
+  [OK]   base_list.txt in the output folder = L6_v2.txt (content hash)
+
+========================================================================
+STAGE 1  survivor upgrade: E1 (python-flint Buchberger over Q) with a longer time limit
+========================================================================
+  10 targets, cap 180 s per pattern (hard stop by the pool), 2 workers -> at most 15 min (rule: <= 1.5 h)
+  round with 2 workers (3.0 GB each): 10 patterns, cap 180 s
+  [11:50 stage 1] 2 / 10 {'gb_complete': 2}
+  [11:52 stage 1] 5 / 10 {'gb_complete': 5}
+  [11:54 stage 1] 6 / 10 {'gb_complete': 5, 'hard_timeout': 1}
+  [11:56 stage 1] 7 / 10 {'gb_complete': 5, 'hard_timeout': 2}
+  [11:58 stage 1] 9 / 10 {'gb_complete': 5, 'hard_timeout': 4}
+  round finished in 11 min: {'gb_complete': 6, 'hard_timeout': 4} (killed workers 4, largest worker memory 949 MB)
+  stage 1 results: {'gb_complete': 6, 'hard_timeout': 4} -> upgraded to SURV_PROVED_Q: 6; new E1 constants (stage-2 targets): 0
+
+========================================================================
+STAGE 2  certificates for the UNDECIDED patterns (every method is its own task with its own time limit)
+========================================================================
+  1 targets: ['001023145143223']
+  budget 3600 s per pattern, 2 workers, 6.0 GB in total; methods in this order (share of the remaining time):
+    replay-normal-RABQ (25%), replay-normal-RABQ-p2 (10%), replay-sugar-RABQ (10%), replay-normal-RAB (15%), replay-normal-RAB-p2 (10%), replay-sugar-RAB (10%), q-normal-RABQ (10%), q-sugar-reduced-RAB (10%)
+  projection (every target using its full budget): 30 min  (rule: <= 8 h)
+  already done: 0 of 1
+  round with 2 workers (3.0 GB each): 1 patterns
+  001023145143223  kill           replay-normal-RABQ          76.1 s  cert 12752293 bytes, 854 steps
+      replay-normal-RABQ       cert_ok               76.1 s (cap   900 s)
+  round finished in 76 s: {'kill': 1} (killed workers 0, largest worker memory 129 MB)
+
+========================================================================
+LISTS (this script's own result; the independent re-check must reproduce them)
+========================================================================
+  kills6_add_b.txt: 1 patterns   content SHA-256 4a5d9b5d8dadb0c9d061f10df0a84fd2ab4ff805f7c11b92edb405b1f18f039c
+  L6_v3.txt: 20229 patterns   content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67   (= 20230 - 1)
+  [OK]   no control among the new kills
+
+========================================================================
+INDEPENDENT RE-CHECK: p06_verify_recert.py (separate program; its own log in /home/claude/work/Erdős 132/sbx/t_recert6_e1sample)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/work/Erdős 132/P06/p06_verify_recert.py" --dir "/home/claude/work/Erdős 132/sbx/t_recert6_e1sample" --workers 2
+========================================================================
+p06_verify_recert.py  (Erdos #132, worker prompt P06a: independent re-check of p06_recertify.py)
+started  : 2026-11-30 12:01:19
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py
+  p06_verify_recert.py   content SHA-256 b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p03_cert_check.py      content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+  [OK]   341 positive controls read from /home/claude/work/Erdős 132/P03/controls6.txt
+
+SELF-TEST of the checker at level 6 (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert6.json present with the expected content hash
+    genuine (000001121334135, 215 steps)                           -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                       -> rejected (inexact division in step 130)
+    divisor of a middle step changed                               -> rejected (inexact division in step 107)
+    divisor 0 in the last step                                     -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                               -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                    -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    a step refers to itself                                        -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                     -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist               -> rejected (bad pattern string)
+    the last 3 steps removed                                       -> rejected (last step is not a nonzero constant (18 terms))
+    the same certificate for the planar control 000001010203435    -> rejected (inexact division in step 55)
+  [OK]   the checker accepts the genuine level-6 certificate and rejects all 10 tampered versions
+  [OK]   base_list.txt content hash = the hash recorded at the start
+  [OK]   base_list.txt = the accepted L6_v2 (bc6a16db...0296)
+  [OK]   every stage-2 target (1) is in the base list
+
+CERTIFICATES: 1 files in certs\
+  001023145143223  verified  17.1 s
+  [OK]   every certificate reported as accepted by the engine has a file (0 missing)
+  [OK]   no positive control has a verified certificate
+
+LISTS (recomputed here)
+  new kills: 1   content SHA-256 4a5d9b5d8dadb0c9d061f10df0a84fd2ab4ff805f7c11b92edb405b1f18f039c
+  L6_v3    : 20229   content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67
+  [OK]   kills6_add_b.txt of p06_recertify.py: content hash 4a5d9b5d8dadb0c9d061f10df0a84fd2ab4ff805f7c11b92edb405b1f18f039c = recomputed
+  [OK]   L6_v3.txt of p06_recertify.py: content hash 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67 = recomputed
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 17.3 s
+RESULT: PASS
+  p06_verify_recert.py: PASS ; verified kills 1 ; certificates failing 0
+  [OK]   the independent re-check passed
+  [OK]   kills6_add_b.txt: re-check content hash 4a5d9b5d8dadb0c9d061f10df0a84fd2ab4ff805f7c11b92edb405b1f18f039c = this script's
+  [OK]   L6_v3.txt: re-check content hash 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67 = this script's
+  L6_v3_labels.tsv: 20229 lines + header   content SHA-256 bc9936c7d79ed52294791fba235cda5394f103564cd2f5807d67b5c1a521168a
+  upgrade6b.tsv: 10 lines + header   content SHA-256 d0b0ec8ecc859e494ab7ba2ee09e02fb3a96332d794723666ec01f132b81b970
+  recert6b.tsv: 1 lines + header   content SHA-256 8d0e65690cdf663568bff2c1a20b02e16672587a9ae06f3aef0784790f399517
+
+  SUMMARY (level 6)
+    stage 1: 10 targets -> {'gb_complete': 6, 'hard_timeout': 4}
+    stage 2: 1 targets -> 1 newly verified kills; outcomes {'kill': 1}
+    |L6_v3.txt| = 20229   (SzO Table 9, level 6: 20229; difference +0)
+    labels: {'SURV_3PRIMES': 202, 'SURV_PROVED_Q': 20019, 'UNDECIDED': 8}
+    by number of colours: {3: {'SURV_PROVED_Q': 7}, 4: {'SURV_PROVED_Q': 104}, 5: {'SURV_PROVED_Q': 1509}, 6: {'SURV_PROVED_Q': 18399, 'SURV_3PRIMES': 202, 'UNDECIDED': 8}}
+  [OK]   no red flags (0)
+RESULT: PASS

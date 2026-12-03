@@ -1,0 +1,65 @@
+
+====================================================================================================
+log started 2026-12-01 19:15:25
+p07_agree.py  (Erdos #132, P07 T2: agreement of the two checkers)
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-01 19:15:25
+  python 3.13.18 on Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39 (x86_64)
+  executable /usr/local/bin/python3
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.3
+  psutil        7.2.2
+  zlib 1.3 (runtime 1.3.1.zlib-ng)
+  cpu_count 2
+  code p07_agree.py                 content SHA-256 b80b43ecbd33c34a113e5862aba0bfac3c909edf74447defe574100733c02181
+  code p07_check2.py                content SHA-256 1ddb9ba08468689692c758aa31e4a7ac391abd474b73c82e277e80ec345a6e7b
+  code p07_util.py                  content SHA-256 18bd64491d1c8a3e4643223842f65a4bd2dfb5fbeee0cb7e4c82708ac95d723b
+  code p03_cert_check.py            content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+genuine certificates available: 6337 (from 1083 files)
+texts to judge: 5009 genuine, 5172 tampered (from 309 certificates), 1212 edge cases
+bundle agree/bundle.jsonl.gz: content SHA-256 912c58815b1f06e7dd9d1d3bdcf0299ae9a361cd714afc466a89761223a4aa71
+  [OK  ] the first checker ran in its own process (exit code 0)
+  [OK  ] the second checker ran in its own process (exit code 0)
+  [OK  ] first checker process: the other checker / engine modules were not loaded (none)
+  [OK  ] second checker process: the other checker / engine modules were not loaded (none)
+  [OK  ] the two checkers agree on every one of the 11393 texts (0 disagreements)
+  [OK  ] all 5009 genuine certificates accepted by both
+  [OK  ] all 3952 tampered certificates of a structural kind rejected by both (0 accepted)
+  tampered certificates of a semantic kind that are STILL VALID proofs (accepted by both checkers, 1 of 1220):
+    T:l6_e2.jsonl.gz#380:0 [one coefficient in a middle step changed]: first: ok: chain of 744 steps ends in a nonzero constant / second: chain of 744 steps ends in the nonzero constant 1
+  edge cases: 1212 (still valid proofs or harmless changes; both verdicts per kind below)
+    EDGE: rows and columns of one minor swapped (the same polynomial: C is symmetric first: True / second: True
+    EDGE: sign of the last divisor changed (still a nonzero constant)                first: True / second: True
+    EDGE: one extra step 2*E_last (still a nonzero constant)                         first: True / second: True
+    EDGE: an unknown extra key                                                       first: True / second: True
+    EDGE: all signs changed (still a valid identity)                                 first: True / second: True
+  tampered versions by kind (count, rejected by first, rejected by second):
+    D = 0                                                              8     8     8
+    D changed                                                          8     8     8
+    Rabinowitsch factor x2 - x1 (not allowed)                        301   301   301
+    a coefficient changed                                              8     8     8
+    a colour that does not exist (character 6)                       301   301   301
+    a colour that does not exist (first 1 -> 7, as in P06b)          301   301   301
+    a generator removed                                                8     8     8
+    a second Rabinowitsch polynomial                                 301   301   301
+    a step refers to itself                                          301   301   301
+    an exponent 2^22                                                 301   301   301
+    an exponent vector of the wrong length                           301   301   301
+    divisor 0 in the last step                                       301   301   301
+    divisor of a middle step changed                                 301   301   301
+    inadmissible factor x2 - x1                                        8     8     8
+    minor column index n-1 (outside the matrix)                      301   301   301
+    minor index outside the matrix                                     8     8     8
+    minor row index n-1 (outside the matrix)                         301   301   301
+    no steps                                                         301   301   301
+    one coefficient in a middle step changed                         301   300   300
+    the certificate for its own first n-1 points                     301   301   301
+    the generators reordered                                         301   301   301
+    the last 3 steps removed                                         301   301   301
+    the same certificate for a planar control <pattern>              300   300   300
+    two Rabinowitsch polynomials                                       8     8     8
+  CPU seconds: first checker 299, second checker 94
+Total runtime 7.8 min
+RESULT: PASS

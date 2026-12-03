@@ -1,0 +1,5 @@
+path	size_bytes	sha256	hash_kind	role
+P03/certs_bench6.jsonl	41550069	3e541ad661639b9524451bceeca8c1fe98a137cf5f86a021d095fc2dcd0f4edd	content	run data
+P03/certs_bench6.jsonl.gz	16043183	9e389866ac3a8ccef73442c0851fb12096f51fc7a9ac222120a273a284cc4903	raw	other
+P03/certs_n5.jsonl.gz	7586070	a9bcd7817f51605acfd66ac6875c39b35e1561c530da34c833b5379fee5488a8	raw	certificate bundle
+P03/certs_n5.jsonl.gz.sha256	85	61d5c4da155abe6652e43f70d6fc176970f7c03fceb76bb61de648c55439a256	content	certificate bundle

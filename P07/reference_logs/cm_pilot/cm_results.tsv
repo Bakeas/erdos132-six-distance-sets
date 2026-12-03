@@ -1,0 +1,58 @@
+set	pattern	result	rabinowitsch	seconds	steps	bytes	mod_p	note
+REC	001023114345213	CAP	[["x", 1]]	241.05	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023124531241	CERT_VERIFIED	[["xx", 1, 3]]	19.81	92	32290998	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114345312	CAP	[["x", 2]]	240.04	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023122443511	CAP	[["x", 1]]	243.33	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114542313	CERT_VERIFIED	[["x", 1]]	0.40	63	126724	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114523115	CERT_VERIFIED	[["x", 2]]	0.56	69	73842	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023104531224	CERT_VERIFIED	[["x1", 2]]	1.83	68	81976	p1 (2^61-1): 1 in the ideal (factors [['x1', 2]]); p2 (2^62-57): 1 in the ideal	
+L6S	000012130431455	CERT_VERIFIED	"RAB"	62.23	43	12592557	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 5]]); p2 (2^62-57): 1 in the ideal	
+L6S	001012131334405	CERT_VERIFIED	[["x", 1]]	0.29	58	448985	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+L6S	000112134324320	CERT_VERIFIED	[["xx", 1, 2]]	0.52	50	796176	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 2]]); p2 (2^62-57): 1 in the ideal	
+L6S	001012301333402	CERT_VERIFIED	[]	0.06	33	32069	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	000012013234212	CERT_VERIFIED	[]	0.07	34	83684	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001023113435441	CERT_VERIFIED	[["x", 3]]	52.07	39	11761	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+L6S	001012032453514	CAP	[["x", 1]]	91.36	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+L6S	001102234144350	CERT_VERIFIED	[]	1.47	77	9486565	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001112134553102	CERT_VERIFIED	[["x1", 1]]	35.88	58	1007579	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+L6S	000012134252323	CERT_VERIFIED	[]	0.18	50	86346	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001012231430245	CERT_VERIFIED	[]	7.51	89	35298640	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001012032425013	CERT_VERIFIED	[["xx", 1, 3]]	32.83	42	58218	p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal	
+L6S	001023145445212	CAP	[["x", 1]]	90.01	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+L6S	001102230425153	CERT_VERIFIED	[]	0.14	47	92979	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001023415155413	CAP	null	90.45	-	-	p1 (2^61-1): full product: one; p2 (2^62-57): 1 in the ideal	
+L6S	001112122345040	CERT_VERIFIED	[["x1", 4]]	32.95	46	167233	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	
+L6S	001012302435314	CERT_VERIFIED	[]	2.33	88	15021801	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001102134423430	CERT_VERIFIED	[]	0.06	26	41306	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L6S	001023414544532	CAP	[["xx", 3, 4]]	90.91	-	-	p1 (2^61-1): 1 in the ideal (factors [['xx', 3, 4]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+L6S	001112322445045	CERT_VERIFIED	[["x", 1]]	0.36	56	1088669	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+L7S	000123132041504451403	CERT_VERIFIED	[]	0.15	34	95757	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001012314531542341155	CERT_VERIFIED	"RAB"	84.25	45	139003473	p1 (2^61-1): 1 in the ideal (factors RAB); p2 (2^62-57): 1 in the ideal	
+L7S	001023100411353204135	CERT_VERIFIED	[]	0.75	73	4017603	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001102113324452425421	CERT_VERIFIED	[]	0.36	51	236658	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001101123421430225511	CERT_VERIFIED	[]	0.23	50	45914	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001101123421434225511	CERT_VERIFIED	[]	1.91	83	10955021	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	000012034510231304125	CERT_VERIFIED	[]	0.20	48	222225	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001023104212502152453	CERT_VERIFIED	[]	0.07	27	9021	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001012103434005435505	CERT_VERIFIED	[]	0.14	39	159671	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001023134345100553210	CERT_VERIFIED	[]	0.13	47	77303	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001023032410514150413	CERT_VERIFIED	[]	0.34	53	454422	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	000011203441520514310	CERT_VERIFIED	[]	0.14	34	67069	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001102230332304445500	CERT_VERIFIED	[["x1", 4]]	68.86	60	4069375	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+L7S	001102233432431553300	CERT_VERIFIED	[]	0.71	68	1662260	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	000123132234534354432	CERT_VERIFIED	[]	0.13	39	43839	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001012021323451243154	CERT_VERIFIED	[["x", 2]]	14.73	98	55713444	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+L7S	000012134432520435135	CERT_VERIFIED	[]	0.40	48	418059	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001023032140255455021	CERT_VERIFIED	[["x", 1]]	0.48	64	896444	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+L7S	000011213032145345214	CERT_VERIFIED	[]	0.40	57	1566982	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+L7S	001012322445030531210	CERT_VERIFIED	[]	0.41	72	1601441	p1 (2^61-1): 1 in the ideal (factors []); p2 (2^62-57): 1 in the ideal	
+CTL	000001234523544	MODP_COMPLETE	null	1.63	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000012123024313	MODP_COMPLETE	null	1.31	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000011012003345	MODP_COMPLETE	null	1.34	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000012120323402	MODP_COMPLETE	null	0.93	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000012023042121	MODP_COMPLETE	null	0.89	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000001021123141243302	MODP_COMPLETE	null	1.50	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000001010212303313243	MODP_COMPLETE	null	0.69	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000001010220113331425	MODP_COMPLETE	null	1.86	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000001122312321342200	MODP_COMPLETE	null	1.48	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	
+CTL	000001021112032243303	MODP_COMPLETE	null	1.67	-	-	p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete	

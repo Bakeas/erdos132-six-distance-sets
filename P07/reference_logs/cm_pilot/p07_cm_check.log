@@ -1,0 +1,49 @@
+p07_cm_check.py  (Erdos #132, P07 T3: checker for Cayley-Menger certificates); python 3.13.18
+  own content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+000011203441520514310  OK          0.05 s  cm-chain of 34 steps ends in the nonzero constant 1
+000012013234212  OK          0.01 s  cm-chain of 34 steps ends in the nonzero constant 1
+000012034510231304125  OK          0.05 s  cm-chain of 48 steps ends in the nonzero constant 1
+000123132234534354432  OK          0.05 s  cm-chain of 39 steps ends in the nonzero constant 1
+001012103434005435505  OK          0.05 s  cm-chain of 39 steps ends in the nonzero constant 1
+001012131334405  OK          0.04 s  cm-chain of 58 steps ends in the nonzero constant 1
+001012301333402  OK          0.01 s  cm-chain of 33 steps ends in the nonzero constant 1
+001012314531542341155  OK          5.17 s  cm-chain of 45 steps ends in the nonzero constant 1
+001012322445030531210  OK          0.19 s  cm-chain of 72 steps ends in the nonzero constant 1
+001023032410514150413  OK          0.09 s  cm-chain of 53 steps ends in the nonzero constant 1
+001023134345100553210  OK          0.05 s  cm-chain of 47 steps ends in the nonzero constant 1
+001101123421430225511  OK          0.05 s  cm-chain of 50 steps ends in the nonzero constant 1
+001101123421434225511  OK          2.36 s  cm-chain of 83 steps ends in the nonzero constant 1
+001102113324452425421  OK          0.07 s  cm-chain of 51 steps ends in the nonzero constant 1
+001102230425153  OK          0.02 s  cm-chain of 47 steps ends in the nonzero constant 1
+001102234144350  OK          1.97 s  cm-chain of 77 steps ends in the nonzero constant 1
+001112134553102  OK          0.08 s  cm-chain of 58 steps ends in the nonzero constant 1
+001112322445045  OK          0.09 s  cm-chain of 56 steps ends in the nonzero constant 1
+accepted 18 of 18; SHA-256 of the sorted list of accepted patterns: 8d699b021cc5e3c8cf54209f6a5a39dbd46a4cae9d9c8435452275100defebfa
+RESULT: PASS
+
+p07_cm_check.py  (Erdos #132, P07 T3: checker for Cayley-Menger certificates); python 3.13.18
+  own content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+000011213032145345214  OK          0.19 s  cm-chain of 57 steps ends in the nonzero constant 1
+000012130431455  OK          0.35 s  cm-chain of 43 steps ends in the nonzero constant 1
+000012134252323  OK          0.02 s  cm-chain of 50 steps ends in the nonzero constant 1
+000012134432520435135  OK          0.06 s  cm-chain of 48 steps ends in the nonzero constant 1
+000112134324320  OK          0.06 s  cm-chain of 50 steps ends in the nonzero constant 1
+000123132041504451403  OK          0.05 s  cm-chain of 34 steps ends in the nonzero constant 1
+001012021323451243154  OK         26.63 s  cm-chain of 98 steps ends in the nonzero constant 1
+001012032425013  OK          0.01 s  cm-chain of 42 steps ends in the nonzero constant 1
+001012231430245  OK         14.02 s  cm-chain of 89 steps ends in the nonzero constant 1
+001012302435314  OK          3.62 s  cm-chain of 88 steps ends in the nonzero constant 1
+001023032140255455021  OK          0.11 s  cm-chain of 64 steps ends in the nonzero constant 1
+001023100411353204135  OK          0.59 s  cm-chain of 73 steps ends in the nonzero constant 1
+001023104212502152453  OK          0.04 s  cm-chain of 27 steps ends in the nonzero constant 1
+001023104531224  OK          0.03 s  cm-chain of 68 steps ends in the nonzero constant 1
+001023113435441  OK          0.01 s  cm-chain of 39 steps ends in the nonzero constant 1
+001023114523115  OK          0.03 s  cm-chain of 69 steps ends in the nonzero constant 1
+001023114542313  OK          0.02 s  cm-chain of 63 steps ends in the nonzero constant 1
+001023124531241  OK         18.72 s  cm-chain of 92 steps ends in the nonzero constant 1
+001102134423430  OK          0.01 s  cm-chain of 26 steps ends in the nonzero constant 1
+001102230332304445500  OK          0.66 s  cm-chain of 60 steps ends in the nonzero constant 1
+001102233432431553300  OK          0.18 s  cm-chain of 68 steps ends in the nonzero constant 1
+001112122345040  OK          0.02 s  cm-chain of 46 steps ends in the nonzero constant 1
+accepted 22 of 22; SHA-256 of the sorted list of accepted patterns: 94b54d09addea9e74f5ab5e23922a156147c2eb811b431090f985c0930a03187
+RESULT: PASS

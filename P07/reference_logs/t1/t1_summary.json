@@ -1,0 +1,31 @@
+{
+ "L13_content_sha256": "fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17",
+ "L13_equals_controls13": true,
+ "leaves": [
+  {
+   "content_sha256": "552954fa6680bf5baa1d014fd762e66a17e2847ba2fa4c82fa9086c794aa9113",
+   "file": "leaf_R12_plus_centre.json",
+   "n_admissible": 2,
+   "n_complex_solutions": 2,
+   "name": "R12+centre",
+   "pattern": "000001010201201021100033445503435450043535401045353410205453431201055443321100"
+  },
+  {
+   "content_sha256": "106f92f821b0b421194bb821b188a82be5a53f7e49bbf341e996286323eaa345",
+   "file": "leaf_H13.json",
+   "n_admissible": 1,
+   "n_complex_solutions": 1,
+   "name": "H13",
+   "pattern": "000001010201201021100100223310203231120303214123030241513230204514133220054411"
+  },
+  {
+   "content_sha256": "f700bbfabde9ac0a91f3c178a63d19d2ccd871e6b8eef23b0fee6df1897258a3",
+   "file": "leaf_R13.json",
+   "n_admissible": 6,
+   "n_complex_solutions": 6,
+   "name": "R13",
+   "pattern": "001102120321304231405324150534251504435251403453524130254534231201554433221100"
+  }
+ ],
+ "leaves_source": "recert13/L13_v2.txt (re-check PASS) from the full level-13 run rank13/summary13.json"
+}

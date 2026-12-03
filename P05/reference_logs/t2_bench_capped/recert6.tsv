@@ -1,0 +1,14 @@
+pattern	colours	target_kind	result	method	time_s	cert_bytes	cert_gz_bytes	cert_steps	worker_check	verified	methods_tried
+001012113452130	6	TEST	cert_ok	replay-normal-RAB	1.577	6298180	2655145	1337	yes	yes	replay-normal-RAB:cert:1.1
+001012130445322	6	TEST	cert_ok	replay-normal-RAB	0.180	156044	37642	1105	yes	yes	replay-normal-RAB:cert:0.1
+001102134532551	6	TEST	cert_ok	replay-normal-RAB	0.116	113532	27281	769	yes	yes	replay-normal-RAB:cert:0.1
+001102232452431	6	TEST	cert_ok	replay-normal-RAB	25.674	52346539	22990776	1293	yes	yes	replay-normal-RAB:cert:21.4
+001102340035242	6	TEST	cert_ok	replay-normal-RAB	0.107	87070	18137	752	yes	yes	replay-normal-RAB:cert:0.1
+001112203343152	6	TEST	cert_ok	replay-normal-RAB	0.531	2551063	1003104	890	yes	yes	replay-normal-RAB:cert:0.3
+001112203345340	6	TEST	cert_ok	replay-normal-RAB	1.994	7427389	3178125	636	yes	yes	replay-normal-RAB:cert:1.6
+001112234543505	6	TEST	cert_ok	replay-normal-RAB	0.074	64411	13861	524	yes	yes	replay-normal-RAB:cert:0.0
+001112324454230	6	TEST	cert_ok	replay-normal-RAB	30.060	57166078	25077962	1000	yes	yes	replay-normal-RAB:cert:24.7
+001122134325451	6	TEST	cert_ok	replay-normal-RAB	10.326	21490097	9883326	822	yes	yes	replay-normal-RAB:cert:8.8
+001122134342350	6	TEST	cert_ok	replay-normal-RAB	0.210	167835	44725	881	yes	yes	replay-normal-RAB:cert:0.1
+001123234142504	6	TEST	cert_ok	replay-normal-RAB	0.139	161148	43321	983	yes	yes	replay-normal-RAB:cert:0.1
+001203230145533	6	TEST	modp_proper	-	1.300	-	-	-	-	no	replay-normal-RAB:no_kill:1.3

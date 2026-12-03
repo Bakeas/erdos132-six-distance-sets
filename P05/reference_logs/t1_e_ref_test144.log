@@ -1,0 +1,17 @@
+p05_gen_ref.py  (P05 T1(e); pure Python, brute force)  started 2026-11-28 21:30:51
+Python 3.13.18
+this script: content SHA-256 036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+input test_ref_L6.txt: 144 patterns of 6 points; pruning on
+    14 / 144 parents, 9 children, 8 s
+    28 / 144 parents, 10 children, 30 s
+    42 / 144 parents, 13 children, 42 s
+    56 / 144 parents, 15 children, 54 s
+    70 / 144 parents, 15 children, 87 s
+    84 / 144 parents, 15 children, 116 s
+    98 / 144 parents, 16 children, 145 s
+    112 / 144 parents, 16 children, 175 s
+    126 / 144 parents, 16 children, 212 s
+    140 / 144 parents, 16 children, 256 s
+C_7(L): 16 patterns; pattern-list content SHA-256 a11e0aaa28dd92360f564e71f99eb5663a27b739b771ff07830123e1886c8ea1
+total 271 s
+RESULT: PASS

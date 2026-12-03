@@ -1,0 +1,242 @@
+========================================================================
+p06_gen_check.py --t1  (Erdos #132, worker prompt P06a)
+started  : 2026-11-30 18:31:12
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p05_gen.py             3d2ec0c84361d08a40fe98d167b7963870df1c01d7d2afff4180a30aba649d2c   (/home/claude/work/Erdos 132/P05/p05_gen.py)
+  p05_gen_ref.py         036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c   (/home/claude/work/Erdos 132/P05/p05_gen_ref.py)
+  p05_util.py            79e200245e13974e284819a112865617e622db422013f6861322a2c015439092   (/home/claude/work/Erdos 132/P05/p05_util.py)
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  [OK]   ..\P05\p05_gen.py is the unchanged P05 file (3d2ec0c84361d08a...)
+  [OK]   ..\P05\p05_gen_ref.py is the unchanged P05 file (036135393cb81a7c...)
+  [OK]   ..\P05\p05_util.py is the unchanged P05 file (79e200245e13974e...)
+  [OK]   ..\P05\p05_engine.py is the unchanged P05 file (ee04d663e4044c46...)
+  [OK]   ..\P05\p03_core.py is the unchanged P05 file (cba8a4e752f4f11b...)
+  [OK]   ..\P05\p03_cert_check.py is the unchanged P05 file (7eec832455d083dd...)
+  keep-awake: not Windows, nothing to do
+
+T1: C7 from recert6b\L6_v3.txt with the unchanged ..\P05\p05_gen.py
+  [OK]   L6_v3.txt (content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67) is the list recomputed by the engine-free re-check of T0(b)
+  [OK]   ..\P05\controls7.txt content hash a44127de...1934
+  running: /usr/local/bin/python3 "/home/claude/work/Erdos 132/P05/p05_gen.py" --input "/home/claude/work/Erdos 132/P06/recert6b/L6_v3.txt" --out "/home/claude/work/Erdos 132/P06/gen7" --controls "/home/claude/work/Erdos 132/P05/controls7.txt" --workers 2 --ram-gb 5.0
+  p05_gen.py finished in 23 s with exit code 0
+  [OK]   p05_gen.py ended with RESULT: PASS (exit code 0; its own log is p05_gen.log in the output folder)
+
+  RESULT OF T1 (numbers only; how to read them: P06a_report.md, T1)
+  |L6_v3| = 20229;  |C7| = 14732   (SzO Table 9, #CGM at n = 7: 14,732; difference +0)
+  C7.txt.gz content SHA-256 9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c   (local .gz file hash fa7c678bea0d76753cf689f0555bbe39fe64e00ccb3ccc10a6a77bd623c4e575, not comparable across machines)
+  pattern lines only (without the 3 header lines): content SHA-256 17b441740dddf7cd345eecb602b5a42f914f1c555fe67723c28d8f56f8c2a781
+  sandbox reference (P06a_report.md): pattern lines 17b441740dddf7cd... -> SAME; whole file for this L6_v3: 9c243f8f115d48c7... -> SAME
+  by number of colours: {3: 2, 4: 35, 5: 392, 6: 14303}
+  [OK]   all 350 controls7 are in C7
+  parents: 20229; with at least one child: 5393; with none: 14836; max children 86
+  distribution (children: parents): {0: 14836, 1: 2449, 2: 931, 3: 666, 4: 576, 5: 339, 6: 128, 7: 69, 8: 37, 9: 32, 10: 26, 11: 20, 12: 19, 13: 20, 14: 19, 15: 14, 16: 4, 17: 6, 18: 4, 19: 3, 20: 7, 21: 7, 22: 1, 23: 1, 25: 4, 26: 1, 27: 1, 29: 1, 31: 1, 32: 2, 35: 1, 36: 1, 37: 1, 47: 1, 86: 1}
+  the 10 parents with most children: 000012120313221:86, 000012132214301:47, 001102120321304:37, 000012132223403:36, 000012023012042:35, 000001010201201:32, 001012130413402:32, 000001123412433:31, 000012120321314:29, 001023102420453:27
+  pruning statistics (rows kept after each entry of the new column; tie checks): {'candidates_complete': 16753, 'children': 14732, 'parents_with_automorphisms': 666, 'rows_level1': 121256, 'rows_level2': 727071, 'rows_level3': 4360587, 'rows_level4': 26114806, 'rows_level5': 122694541, 'rows_level6': 14024545, 'tie_checks': 8286}
+  C7 patterns with 001023145143223 as a 6-point sub-pattern: 0 []
+RESULT: PASS

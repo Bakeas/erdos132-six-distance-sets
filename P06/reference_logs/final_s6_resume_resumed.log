@@ -1,0 +1,425 @@
+========================================================================
+p06_rank7.py  (Erdos #132, worker prompt P06a, task T2)  mode: PILOT
+started  : 2026-11-30 12:21:54
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  log file: /home/claude/final/Erdős 132/sbx/pilot7_resume/p06_rank7_pilot.log (appended on every start)
+  (an old lock file was found; the previous run is not active any more -- taking over)
+  keep-awake: not Windows, nothing to do
+
+========================================================================
+INPUT
+========================================================================
+  L6_v3.txt: content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67  (/home/claude/final/Erdős 132/P06/recert6b/L6_v3.txt)
+  [OK]   L6_v3.txt content hash = its .content.sha256 sidecar
+  [OK]   the engine-free re-check of T0(b) passed and recomputed this L6_v3 (verify_recert_summary.json)
+  C7.txt.gz: content SHA-256 9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c   (local .gz file hash fa7c678bea0d76753cf689f0555bbe39fe64e00ccb3ccc10a6a77bd623c4e575, not comparable across machines)
+  [OK]   C7 content hash = its .content.sha256 sidecar (written by p05_gen.py)
+  [OK]   C7 was generated from this L6_v3.txt (header: # L6_v3.txt SHA-256: 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67)
+  [OK]   |C7| = 14732, sorted, distinct, 21 entries each, = the header count
+  controls7.txt: content SHA-256 a44127ded709be4123fe752904569ee005c9cd0486a9a008e4d7ebd7367b1934 ; 350 control patterns
+  [OK]   controls7.txt is the P05 file (a44127de...1934), 350 patterns, all in C7
+  chunks: 32 (chunk of a pattern = first 48 bits of its SHA-256, mod 32; sizes 421..500)
+  PILOT: chunks c0000, c0001 -> 918 patterns (22 of them controls); pass 0 runs all 350 controls
+  p03_core.py in P06 is identical to the P05 copy
+  p03_cert_check.py in P06 is identical to the P05 copy
+  p05_engine.py in P06 is identical to the P05 copy
+
+========================================================================
+SETUP
+========================================================================
+  resuming: run_config.json found (started 2026-11-30 12:21:01, policy S3, Q-stage order RABQ-first)
+  run folder: /home/claude/final/Erdős 132/sbx/pilot7_resume
+  workers 2, RAM budget 5.0 GB in total (per worker: hard limit 2560 MB, a task stops if it grows by 1792 MB)
+  Q-stage methods, in this order: replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ (each its own task; method 1 may use half of the remaining budget, ...)
+  storage policy: S3 (S3 threshold 300000 bytes gzip); free disk 31.2 GB
+
+========================================================================
+PASS 0  the 350 positive controls (exact planar sets: must NEVER be killed; mod p must never say kill)
+========================================================================
+  already done: {'kept_gb_complete': 350}
+
+========================================================================
+PASS 1  triage + Q stage (replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ), budget 10 s per system, 2 workers
+========================================================================
+  pass1: 918 systems in 2 chunks; already done: 667 systems (1 chunks finished)
+  pass1: session finished in 29 s wall: {'kept_gb_complete': 47, 'kill': 204} (killed workers 0, recycled 0, largest worker memory 336 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s; then a memory retry round
+========================================================================
+  pass 1 took 29 s wall; 0 systems go to pass 2: {}
+  projection: pass 2 at most 0 s (every system using its full 120 s, +50% for the memory retry round), pass 3 ~19 s, pass 4 at most ~2.2 h -> total at most 2.2 h (rule: <= 40 h)
+  0 systems, budget 120 s each
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills7.txt.gz : 654 patterns   content SHA-256 c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d   (local .gz file hash 9af36d810f85ad9f06b1592991ddb2ec3f139ad1b8f6735101e83549d21e74d5, not comparable across machines)
+  L7.txt        : 264 patterns   content SHA-256 dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564
+  recipes7.jsonl: 31 recipes
+  stored certificates: 623 in certs7\ (0.01 GB on disk); recipe-only: 31
+
+========================================================================
+PASS 3  independent re-check (p06_verify7.py, separate program; its own log: p06_verify7.log in the run folder)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/final/Erdős 132/P06/p06_verify7.py" --dir "/home/claude/final/Erdős 132/sbx/pilot7_resume" --workers 2 --ram-gb 5.0
+========================================================================
+p06_verify7.py  (Erdos #132, worker prompt P06a, task T2: independent pass 3)
+started  : 2026-11-30 12:22:24
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no numpy, no engine code)
+code files (content SHA-256):
+  p06_verify7.py     c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p03_cert_check.py  7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p06_regen7.py      4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p06_engine.py      b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py      ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py        cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+run folder: /home/claude/final/Erdős 132/sbx/pilot7_resume  (mode pilot)
+  [OK]   C7 content hash 9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c = the hash recorded when the run started
+  [OK]   |C7| = 14732 distinct patterns
+  [OK]   L6_v3 content hash = the hash recorded when the run started
+  pilot: pattern list recomputed here = chunks [0, 1] of 32 (SHA-256 rule) -> 918 patterns
+  [OK]   controls7.txt content hash a44127de...1934
+  [OK]   350 positive controls read
+
+SELF-TEST of the checker at n = 7 (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert7.json present with its recorded content hash
+    genuine (000012311435412453355, 284 steps)                         -> accepted (ok: chain of 284 steps ends in a nonzero constan)
+    one coefficient in a middle step changed                           -> rejected (inexact division in step 236)
+    divisor of a middle step changed                                   -> rejected (inexact division in step 142)
+    divisor 0 in the last step                                         -> rejected (B = 0 in step 283)
+    a second Rabinowitsch polynomial                                   -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                        -> rejected (factor ['xx', 2, 1] is not a forbidden linear fo)
+    step refers to itself                                              -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 6x6 matrix (column 6)              -> rejected (bad minor index set (0, 1, 6))
+    pattern string with a colour that does not exist                   -> rejected (bad pattern string)
+    the same certificate for its own first 6 points (a 6-point pattern) -> rejected (bad minor index set (0, 1, 5))
+    the last 3 steps removed                                           -> rejected (last step is not a nonzero constant (3 terms))
+    same certificate for the controls7 pattern 000001010201201033445   -> rejected (inexact division in step 51)
+  [OK]   the checker accepts the genuine level-7 certificate and rejects all 11 tampered versions
+
+STORED CERTIFICATES: 2 files in certs7\ (0.014 GB)
+  checking 2 files (0 already checked earlier), 2 worker processes
+  stored certificates: 623 accepted, 0 rejected, check CPU time 17 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   every stored certificate has the content hash recorded when the kill was made (623 compared)
+
+RECIPES (kills whose certificate was not stored): 31
+  4 batches of up to 10; 4 still to do; regenerating with p06_regen7.py (separate engine processes)
+  [12:23 pass3 recipes] 4 / 4 batches, 31 s
+  recipes: 31 regenerated, checked and hash-matched; 0 failed; CPU 47 s
+  [OK]   every recipe regenerates a certificate that the checker accepts, with the recorded content hash
+  recipe self-test (on the smallest recipe, 001023032421521251124, method replay-normal-RABQ; at most 120 s per tampered recipe):
+    recipe with a changed Rabinowitsch factor list           -> rejected
+    recipe with a wrong certificate hash                     -> rejected
+  [OK]   tampered recipes are rejected
+
+KILL LIST AND L7 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 654   content SHA-256 c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d
+  L7 = list minus kills: 264   content SHA-256 dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564
+  p06_rank7's kills7.txt.gz: content SHA-256 c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d
+  p06_rank7's L7.txt       : content SHA-256 dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564
+  [OK]   kill list: identical content hash
+  [OK]   L7: identical content hash
+
+HEREDITY CHECK: every 6-point sub-pattern of every L7 pattern (canonical form by brute force) is in L6_v3
+  264 patterns x 7 sub-patterns checked in 1 s; failures: 0 []
+  [OK]   heredity: all 1848 sub-patterns are in L6_v3
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 43.6 s
+RESULT: PASS
+  p06_verify7.py result: PASS
+  verified kills: 654 (stored 623, from recipes 31); certificates failing: 0; heredity check: PASS
+  [OK]   kill list: pass 3 content hash c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d = this script's
+  [OK]   L7      : pass 3 content hash dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564 = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 2^62-57 and 2^63-25, cap 15 s each, for all 264 kept patterns; already done: 0
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261130): 264 patterns, already done 0
+  E1 sample: {'gb_complete': 264} ; mean 0.24 s per pattern -> all 264 kept patterns: 32 s wall
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status7.tsv   : 918 lines + header   content SHA-256 b06f29f8b1142436230c787d2a356793bf57b6b7a8a8fbd29fc840aae94bc14c
+  L7_labels.tsv : 264 lines + header   content SHA-256 d78c494f3ed7cabfdad3bc57a33d8fe964588b6c354b682d89b2be6e3585d32d
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 7)  --  PILOT (2 chunks only; numbers are NOT the level-7 result)
+========================================================================
+  patterns tested: 918 (pilot)
+  KILL_CERT      :    654   (certificate verified in pass 3)
+  kept (|L7|)    :    264   
+    SURV_PROVED_Q:    264   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :      0   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :      0
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          4 |         1 |          0 |      1 |        1 |       0 |         0
+          5 |        23 |          2 |     21 |       21 |       0 |         0
+          6 |       894 |        652 |    242 |      242 |       0 |         0
+
+  kills by method: {'replay-normal-RABQ': 654}
+  UNDECIDED by final pipeline outcome: {}
+  UNDECIDED where E1 over Q found a constant (no checked certificate, so kept): 0
+  positive controls in this pattern list: 22, killed: 0  (pass 0 checked all 350)
+  wall time per pass on this PC: pass0 4 s, pass1 29 s, pass3 44 s, pass4 41 s
+  largest worker memory: 336 MB
+  summary7.json written (content SHA-256 6039014ac9e6b123a6b479cf3a45431df7f9f406d370686f6be6c9310ca3b182)
+
+========================================================================
+PASS M (pilot only)  the three Q-stage methods on the same systems: time and certificate size
+========================================================================
+  654 pilot systems where the triage said kill; each method separately, cap 60 s (hard 120 s); already done 0
+  [12:25 pass M] 330 / 654
+  [12:27 pass M] 540 / 654
+
+========================================================================
+PILOT -> PROJECTION FOR THE FULL RUN (|C7| = 14732 systems, 2 workers on this PC)
+========================================================================
+  method                 certified  mean time   median gz   max gz     mean check   failures
+  replay-normal-RAB       654/654      0.56 s        11 KB    131264 KB     0.10 s   {}
+  replay-normal-RABQ      654/654      0.21 s         9 KB      1426 KB     0.05 s   {}
+  q-normal-RABQ           654/654      0.34 s         9 KB      1426 KB     0.05 s   {}
+
+  projected Q stage of the full run per order (pilot systems x 16.0; simulation with 60 s per method):
+  order        kills/sample  Q-stage wall   S1 storage (upper)   S3 storage (upper)   S1 fits the disk rule
+  RAB-first      654/654         49 min     11.84 GB ( 17.95)      0.19 GB (  0.22)   no
+  RABQ-first     654/654         19 min      0.48 GB (  0.60)      0.22 GB (  0.26)   yes
+  P04-first      654/654         30 min      0.48 GB (  0.60)      0.22 GB (  0.26)   yes
+  -> recommended order for the full run: RABQ-first (rule: S1 must fit; then most kills within the caps; then the shortest Q stage; then the least storage)
+  storage need, this pilot (upper 95% bounds): S1 (keep all certificates) 0.6 GB, S3 (recipes above 300 KB) 0.3 GB
+  free disk space on this drive: 31.2 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: S1
+
+  PROJECTED FULL RUN on this PC (2 workers), order RABQ-first, storage policy S1:
+    pass 1 8 min | pass 2 0 s (worst case 0 s) | pass 3 12 min | pass 4 11 min
+    (pass 1 and pass 2 are measured with the pilot's order RABQ-first)
+    TOTAL about 30 min (with the pass-2 worst case: 30 min)   rule: <= 40 h -> within the rule
+    memory: largest worker 1591 MB (per-worker limit 2560 MB with 5.0 GB and 2 workers)
+  pilot_projection7.json written
+
+PILOT FINISHED. Do NOT start the full run (--go) until the orchestrator says GO.
+RESULT: PASS

@@ -1,0 +1,13 @@
+p07_cm_check.py  (Erdos #132, P07 T3: checker for Cayley-Menger certificates); python 3.12.16
+  own content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+000012134252323  OK          0.05 s  cm-chain of 50 steps ends in the nonzero constant 1
+000123132042542452245  OK          0.06 s  cm-chain of 21 steps ends in the nonzero constant 1
+001012131334405  OK          0.05 s  cm-chain of 58 steps ends in the nonzero constant 1
+001012301333402  OK          0.02 s  cm-chain of 33 steps ends in the nonzero constant 1
+001012302444153445152  OK          0.08 s  cm-chain of 33 steps ends in the nonzero constant 1
+001023113435441  OK          0.02 s  cm-chain of 39 steps ends in the nonzero constant 1
+001101110232405342504  OK          0.27 s  cm-chain of 65 steps ends in the nonzero constant 1
+001102232432425553311  OK          3.95 s  cm-chain of 92 steps ends in the nonzero constant 1
+001112134553102  OK          0.09 s  cm-chain of 58 steps ends in the nonzero constant 1
+accepted 9 of 9; SHA-256 of the sorted list of accepted patterns: 1a771f97d95c3a05d0284af6ee034ecd808c5e9d8309af1ab942456f873614a1
+RESULT: PASS

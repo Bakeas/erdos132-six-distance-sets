@@ -1,0 +1,40 @@
+========================================================================
+p05_verify_recert.py  (Erdos #132, worker prompt P05, task T2: independent re-check)
+started  : 2026-11-28 21:32:30
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py
+  p05_verify_recert.py   content SHA-256 f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p03_cert_check.py      content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert6.json present with the expected content hash
+    genuine                                                 -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient changed                                 -> rejected (inexact division in step 113)
+    divisor 0 in the last step                              -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                        -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)             -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    a step refers to itself                                 -> rejected (bad reference ['e', 3] in step 3)
+    the same certificate for the planar control 000001010203435 -> rejected (inexact division in step 55)
+    the last 3 steps removed                                -> rejected (last step is not a nonzero constant (18 terms))
+  [OK]   the checker accepts the genuine certificate and rejects all 7 tampered versions
+  [OK]   base_L6.txt content hash = the L6 hash recorded at the start
+  [OK]   every target is in the base list
+
+CERTIFICATES: 0 files in certs\
+  [OK]   every certificate reported as accepted by the engine has a file (0 missing)
+  [OK]   no positive control has a verified certificate
+  [OK]   controls smoke test: no target has a verified certificate (found 0)
+
+LISTS (recomputed here)
+  new kills: 0   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L6_v2    : 341   content SHA-256 10ad689f316b98296b454a479bae4fd6645848c3fc41ae5cce61d0ae09044185
+  [OK]   kills6_add.txt of p05_recertify.py: content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = recomputed
+  [OK]   L6_v2.txt of p05_recertify.py: content hash 10ad689f316b98296b454a479bae4fd6645848c3fc41ae5cce61d0ae09044185 = recomputed
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 0.1 s
+RESULT: PASS

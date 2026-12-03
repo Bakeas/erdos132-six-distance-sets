@@ -1,0 +1,119 @@
+{
+ "levels": [
+  {
+   "C_content_sha256": "80eedea71b124dc2f83009bb86ff81a1fc300f26e9eb12c3e7d826ba4fa42f70",
+   "Lv2_content_sha256": "23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 1565
+   },
+   "level": 8,
+   "n_C": 1565,
+   "n_L": 1565,
+   "n_Lv2": 1565,
+   "szo_C": 1565,
+   "szo_L": 1565
+  },
+  {
+   "C_content_sha256": "a3476bc72fc486e1a3c7baea70a607e758d027dce53835b88a60c37733da6c64",
+   "Lv2_content_sha256": "6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 635
+   },
+   "level": 9,
+   "n_C": 635,
+   "n_L": 635,
+   "n_Lv2": 635,
+   "szo_C": 635,
+   "szo_L": null
+  },
+  {
+   "C_content_sha256": "56573ba2cc6022a65787c43b817ddbd571f52f30f4dddd580ed8505f3587f27c",
+   "Lv2_content_sha256": "57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 228
+   },
+   "level": 10,
+   "n_C": 228,
+   "n_L": 228,
+   "n_Lv2": 228,
+   "szo_C": 228,
+   "szo_L": null
+  },
+  {
+   "C_content_sha256": "124f95d24a458b63f78ad326e3c7860796577b444e022cd3973d169d00b51cf5",
+   "Lv2_content_sha256": "ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 62
+   },
+   "level": 11,
+   "n_C": 62,
+   "n_L": 62,
+   "n_Lv2": 62,
+   "szo_C": 62,
+   "szo_L": null
+  },
+  {
+   "C_content_sha256": "b44ec0c82742ac69a5a19ee3fbb7fd110f7d122ff93d623d8a0b519adc0a9aa0",
+   "Lv2_content_sha256": "0ad687526380688862d78590597207688919c8c708cf74d87acd1b64cd0bd26b",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 15
+   },
+   "level": 12,
+   "n_C": 15,
+   "n_L": 15,
+   "n_Lv2": 15,
+   "szo_C": 15,
+   "szo_L": null
+  },
+  {
+   "C_content_sha256": "a32230d8b69904d0f35b0de5d7036b36e27b24f1aa5b09e087e28bbd364a4b04",
+   "Lv2_content_sha256": "fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17",
+   "kills": 0,
+   "labels": {
+    "SURV_PROVED_Q": 3
+   },
+   "level": 13,
+   "n_C": 3,
+   "n_L": 3,
+   "n_Lv2": 3,
+   "szo_C": 3,
+   "szo_L": null
+  },
+  {
+   "C_content_sha256": "23cb4a84907e3a125322f85f2df405c2c8bf1df282b431487d75b577097df635",
+   "Lv2_content_sha256": null,
+   "kills": "-",
+   "labels": "-",
+   "level": 14,
+   "n_C": 0,
+   "n_L": "-",
+   "n_Lv2": "-",
+   "szo_C": 0,
+   "szo_L": null
+  }
+ ],
+ "szo_convention": {
+  "counts": {
+   "10": 228,
+   "11": 62,
+   "12": 15,
+   "13": 3,
+   "14": 0,
+   "9": 635
+  },
+  "szo": {
+   "10": 228,
+   "11": 62,
+   "12": 15,
+   "13": 3,
+   "14": 0,
+   "9": 635
+  }
+ },
+ "time": "2026-12-01 03:23:58"
+}

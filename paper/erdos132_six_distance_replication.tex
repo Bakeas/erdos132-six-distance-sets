@@ -1,0 +1,460 @@
+\documentclass[a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\emergencystretch=2em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\SzO}{Sz\"oll\H{o}si--\"Osterg\aa rd}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\canon}{\operatorname{canon}}
+\newcommand{\hash}[1]{{\scriptsize\texttt{\detokenize{#1}}}}
+\newcommand{\pat}[1]{\texttt{\detokenize{#1}}}
+
+\begin{document}
+
+\title[Planar six-distance sets: a replication]{Planar six-distance sets: a computer-assisted replication of the Sz\"oll\H{o}si--\"Osterg\aa rd classification}
+
+\author{Vasileios Bakeas}
+\address{Department of Mechanical Engineering, University of Thessaly, Volos, Greece}
+\email{bakeasb@gmail.com}
+\urladdr{https://orcid.org/0009-0002-9714-9372}
+
+\date{December 2026.}
+\subjclass[2020]{Primary 52C10; Secondary 13P10, 13P15, 68V05}
+\keywords{Few-distance sets, planar six-distance sets, Erd\H{o}s problem \#132, Gr\"obner bases, Nullstellensatz certificates, orderly generation, computer-assisted proof, replication}
+
+\begin{abstract}
+A finite set of points in the plane is a $k$-distance set if its points determine exactly $k$ distinct distances. Sz\"oll\H{o}si and \"Osterg\aa rd proved in 2020, by an exhaustive computer search combined with Gr\"obner bases, that a planar $6$-distance set has at most $13$ points and that there are exactly three $13$-point examples: the regular $13$-gon, the regular $12$-gon with its centre, and a regular hexagram with its centre. We could not find a public release of their code, and recent unrefereed arguments for the cases $n=13$ and $n=14$ of Erd\H{o}s problem \#132 take $g(6)=13$ or this classification as an input. We give an independent computer-assisted replication. We generate all candidate distance patterns with at most six distances on $n=4,\dots,14$ points, remove every pattern whose polynomial system has no complex solution by an explicit Nullstellensatz certificate, and solve the three remaining $13$-point systems exactly. All $527{,}992$ certificates were accepted by two separately written checkers, and every intermediate count agrees with Table~9 of Sz\"oll\H{o}si and \"Osterg\aa rd. We obtain the same classification, relative to a short list of stated assumptions, chiefly the soundness of our checkers and the completeness of our generators. The work was done with substantial help from AI models; it has not been refereed.
+\end{abstract}
+
+\maketitle
+
+%======================================================================
+\section{Introduction}
+
+For a finite set $X\subset\R^2$ let $A(X)$ be the set of distances between distinct points of $X$. The set $X$ is a \emph{$k$-distance set} if $|A(X)|=k$, and $g(k)$ denotes the largest size of a planar $k$-distance set.
+
+\subsection*{Known results}
+Erd\H{o}s and Fishburn \cite{EF96} determined $g(1),\dots,g(5)=3,5,7,9,12$ and conjectured that $g(6)=13$, realised only by the regular $13$-gon $R_{13}$, the regular $12$-gon with its centre $R_{12}^{+}$, and a $13$-point subset of the triangular lattice (a regular hexagram with its centre; we write $H_{13}$). Shinohara proved that the $12$-point $5$-distance set is unique \cite{Shi08} and classified the planar $3$-distance sets \cite{Shi04}. Wei \cite{Wei12} proved $g(6)=13$ by hand; some proofs there are omitted for length, and the argument uses lemmas from his paper on $11$-point $5$-distance sets \cite{Wei11}. Sz\"oll\H{o}si and \"Osterg\aa rd \cite[Theorem~16]{SzO20} proved $g(6)=13$ together with the classification: there are exactly three $13$-point $6$-distance sets, $R_{13}$, $R_{12}^{+}$ and $H_{13}$. Their proof is an exhaustive search over ``candidate Gram matrices'' with Gr\"obner-basis pruning \cite[Prop.~12, Thm.~11]{SzO20}, and the intermediate counts are listed in their Table~9 \cite[p.~16]{SzO20}. We could not find a public release of their code.
+
+\subsection*{Why Theorem 16 matters for Erd\H{o}s problem \#132}
+Erd\H{o}s problem \#132 \cite{EP132}, which goes back to Erd\H{o}s and Pach, asks whether every set of $n$ points in the plane has two distances that each occur at least once but between at most $n$ pairs of points, and whether the number of such distances tends to infinity; Erd\H{o}s believed the first statement for every $n\ge5$. The diameter is always such a distance (Hopf--Pannwitz \cite{HP34}); the cases $n=5,6$ are due to Erd\H{o}s and Fishburn \cite{EF95}, and convex and ``not too convex'' sets are settled by Clemen, Dumitrescu and Liu \cite{CDL25}. An elementary counting argument (see, e.g., Zeraoulia \cite{Zer26} for $n=7,8$ and Marchetto \cite{Mar26}) shows that a counterexample with $n$ points has at most $\lfloor n/2\rfloor$ distinct distances. For $n=13$ a counterexample would therefore be a $13$-point set with at most $6$ distances. For $n=14$ the counting argument and $g(1),\dots,g(6)\le13$ leave only sets with exactly $7$ distances whose diameter occurs once, and deleting one endpoint of the diametral pair leaves a $13$-point set with at most $6$ distances. Unrefereed treatments of the case $n=13$ (Marchetto \cite{Mar26}, mathematiclover1337 \cite{ML26}) and of the case $n=14$ (Lyfar \cite{Lyf26}, a Lean development; Tar\l owski \cite{Tar26}) need, at this point, $g(6)=13$ or the classification of the $13$-point $6$-distance sets, which they take from \cite[Theorem~16]{SzO20} or from Wei \cite{Wei12}, as an input or as a stated hypothesis. As far as we could find (searches on 28~November and 3~December 2026), no independent replication of that theorem had been published. Independent re-checks of older computer-assisted classifications are an established kind of contribution; see, e.g., \cite{BKS26}. We make no claim about problem \#132 itself.
+
+\subsection*{Results}
+We repeat the search of \cite{SzO20} with our own code and with a certificate for every pattern that is removed. Our main result is the following.
+
+\begin{theorem}[computer-assisted; relative to the assumptions H1--H10 of Section~\ref{sec:discussion}]\label{thm:main}
+\leavevmode
+\begin{enumerate}
+\item[(i)] Every set of points in $\R^2$ with at most $6$ distinct distances has at most $13$ points.
+\item[(ii)] Every $13$-point set in $\R^2$ with at most $6$ distinct distances has exactly $6$ distances and is similar to $R_{13}$, to $R_{12}^{+}$, or to $H_{13}$.
+\item[(iii)] Each of these three sets realises exactly one of the three $13$-point patterns that survive our search, and every complex solution of the polynomial system of that pattern gives the same set up to similarity.
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:main} is the statement of \cite[Theorem~16]{SzO20}, read ``up to similarity'' (which is the same as ``up to isometry'' once a distance is normalised, as in \cite{SzO20}). It is computer-assisted and has not been refereed; ``proved'' below always means ``proved relative to H1--H10''. The proof has five parts.
+
+\begin{enumerate}
+\item \emph{Formulation} (Section~\ref{sec:system}). A planar $n$-point set with at most $6$ distances gives a \emph{pattern} (an edge colouring of the complete graph $K_n$ with at most $6$ colours) and a complex solution of a polynomial system $S(w)$: the $3\times3$ minors of the matrix of \cite[Prop.~12]{SzO20}, one distance normalised to $1$, and a Rabinowitsch polynomial.
+\item \emph{Search} (Section~\ref{sec:search}). Level by level, $n=4,\dots,14$, we generate all canonical patterns whose $(n-1)$-point sub-patterns all survived level $n-1$, and remove those whose system has no complex solution. Kept lists are supersets, so only the removals need proofs.
+\item \emph{Certificates} (Section~\ref{sec:certs}). Every removal (\emph{kill}) comes with a Nullstellensatz certificate. All $527{,}992$ certificates were re-checked by two separately written checkers.
+\item \emph{End of the search}. At $n=14$ no candidate pattern exists; two different generators agree on this.
+\item \emph{The leaves} (Section~\ref{sec:leaves}). The three $13$-point systems are solved exactly; every solution is real, admissible, and similar to the expected set. A separate checker re-proves this from stored certificates.
+\end{enumerate}
+
+\begin{table}[ht]
+\caption{Results on planar few-distance sets mentioned here. ``Computer'' marks computer-assisted proofs.}\label{tab:status}
+\small
+\begin{tabular}{@{}p{5.2cm}p{3.2cm}p{3.6cm}@{}}
+\toprule
+result & source & status\\
+\midrule
+$g(1),\dots,g(5)=3,5,7,9,12$ & Erd\H{o}s--Fishburn \cite{EF96} & refereed\\
+uniqueness of the $12$-point $5$-distance set & Shinohara \cite{Shi08} & refereed\\
+$11$-point $5$-distance sets & Wei \cite{Wei11} & refereed; some proofs omitted; a gap in one case and a repair reported in unrefereed work \cite{Lyf26b}\\
+$g(6)=13$ & Wei \cite{Wei12} & refereed; partly sketched\\
+$g(6)=13$ and the three $13$-point sets & \SzO\ \cite[Thm.~16]{SzO20} & refereed; computer; no public code found\\
+the same, with certificates (Theorem~\ref{thm:main}) & this paper & unrefereed; computer\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{The search, level by level. $C_n$: candidate patterns generated from $L_{n-1}$; kills: patterns removed with a verified certificate; $L_n=C_n\setminus\{\text{kills}\}$. The columns ``\#CGM'' and ``up to (5)'' are the two rows of \cite[Table~9]{SzO20}. At $n=6$ the kills come from three runs ($516{,}925+75+1$).}\label{tab:counts}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$n$ & $|C_n|$ (ours) & \#CGM \cite{SzO20} & certified kills & $|L_n|$ (ours) & up to (5) \cite{SzO20}\\
+\midrule
+4 & 25 & 25 & 1 & 24 & 24\\
+5 & 1{,}193 & 1{,}193 & 271 & 922 & 922\\
+6 & 537{,}230 & 537{,}230 & 517{,}001 & 20{,}229 & 20{,}229\\
+7 & 14{,}732 & 14{,}732 & 10{,}065 & 4{,}667 & 4{,}667\\
+8 & 1{,}565 & 1{,}565 & 0 & 1{,}565 & 1{,}565\\
+9 & 635 & 635 & 0 & 635 & --\\
+10 & 228 & 228 & 0 & 228 & --\\
+11 & 62 & 62 & 0 & 62 & --\\
+12 & 15 & 15 & 0 & 15 & --\\
+13 & 3 & 3 & 0 & 3 & --\\
+14 & 0 & 0 & -- & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All our counts equal those of \cite[Table~9]{SzO20} (Table~\ref{tab:counts}). The final list $L_{13}$ consists exactly of the patterns of $R_{13}$, $R_{12}^{+}$ and $H_{13}$, and $C_{14}=\emptyset$. Survivor labels are not needed for Theorem~\ref{thm:main} (Section~\ref{sec:search}), but for the comparison with the second row of Table~9 we note that $20{,}186$ of the $20{,}229$ patterns of $L_6$ are proved solvable over $\C$ (a Gr\"obner basis over $\Q$ without a constant), $35$ are solvable modulo three primes and $8$ are undecided; at levels $7$ to $13$ every kept pattern is proved solvable.
+
+\subsection*{Organization}
+Section~\ref{sec:system} defines patterns and the polynomial system. Section~\ref{sec:search} describes the search and Section~\ref{sec:certs} the certificates and the two checkers. Section~\ref{sec:leaves} solves the three $13$-point systems and compares them with \cite[p.~16]{SzO20}. Section~\ref{sec:cm} reports a second formulation (Cayley--Menger determinants) on samples. Section~\ref{sec:discussion} lists the assumptions, explains how errors are controlled, and ends with open questions. Appendix~\ref{app:leaves} lists the three $13$-point patterns and their exact solutions, Appendix~\ref{app:hashes} the hashes, and Appendix~\ref{app:repro} how to reproduce the computation.
+
+\subsection*{Status}
+The final computation ran on the author's Windows PC. During development, levels $7$ to $14$ and the three $13$-point systems were also computed in a Linux sandbox, and the two machines agree on every list hash that both computed. The work was carried out with substantial help from AI models (see the statement at the end). It has not been refereed, and no professional mathematician has checked the arguments or the code yet.
+
+%======================================================================
+\section{Patterns, the matrix \texorpdfstring{$C$}{C} and the polynomial system}\label{sec:system}
+
+\subsection{Patterns}
+Let $n\ge4$. The edges $\{i,j\}$, $0\le i<j\le n-1$, of $K_n$ are ordered by the index $j(j-1)/2+i$. A \emph{pattern} on $n$ points is a word $w$ of length $\binom n2$ over the colours $\{0,\dots,5\}$, in which the colours that occur are exactly $0,\dots,k-1$ for some $k\le6$. Two patterns are \emph{equivalent} if they differ by a relabelling of the points and a renaming of the colours. The \emph{canonical form} $\canon(w)$ is the lexicographically smallest word obtained by listing the edge colours in some point order and renaming the colours by first appearance; equivalent patterns have the same canonical form. This is the convention of \cite[\S3.1]{SzO20}. For a point $i$, $w-i$ is the pattern on the other $n-1$ points.
+
+A point set $X=\{p_0,\dots,p_{n-1}\}\subset\R^2$ \emph{realises} $w$ if there are distinct positive numbers $\delta_0,\dots,\delta_{k-1}$ with $|p_i-p_j|^2=\delta_{w(ij)}$ for all $i<j$. Every planar set with $n$ points and at most $6$ distances realises some pattern.
+
+\subsection{The matrix $C$ and the system $S(w)$}
+Let $b=n-1$ be the base point and $d(i,j)$ the squared distance. Following \cite[Thm.~11, Prop.~12]{SzO20} we use the $(n-1)\times(n-1)$ matrix
+\[
+C_{ij}=d(i,b)+d(j,b)-d(i,j),\qquad C_{ii}=2d(i,b),
+\]
+which equals $2\,\mathrm{Gram}(p_i-p_b)$. By \cite[Thm.~11]{SzO20} (Schoenberg \cite{Sch35}; see also \cite{LLMM14}), squared distances come from $n$ distinct points of $\R^2$ if and only if $C$ is positive semidefinite of rank at most $2$, $C_{ii}>0$ and $C_{ij}<(C_{ii}+C_{jj})/2$.
+
+For a pattern $w$ with $k$ colours we put $d=1$ for colour $0$ and $d=x_c$ for colour $c=1,\dots,k-1$. The system $S(w)$ in $\Q[x_1,\dots,x_{k-1},u]$ consists of
+\begin{itemize}
+\item all $3\times3$ minors $\det C[R,S]$, for triples $R\le S$ of rows and columns;
+\item the Rabinowitsch polynomial $1+u\,Q$, where $Q=\prod_{c}x_c(x_c-1)\prod_{c<e}(x_c-x_e)$.
+\end{itemize}
+This is system (5) of \cite[Prop.~12]{SzO20} with $d=2$.
+
+\begin{lemma}\label{lem:necessary}
+If $X$ realises $w$, then $x_c=\delta_c/\delta_0$, $u=-1/Q(x)$ is a complex solution of $S(w)$.
+\end{lemma}
+
+\begin{proof}
+$C$ is a Gram matrix of vectors in $\R^2$ up to the factor $2$, so its rank is at most $2$ and every $3\times3$ minor vanishes; the minors are homogeneous of degree $3$, so dividing all squared distances by $\delta_0$ keeps them zero. The values $\delta_c/\delta_0$ are nonzero, different from $1$ and pairwise different, so $Q\ne0$.
+\end{proof}
+
+We also use sub-products: if $1$ lies in the ideal generated by the minors and $1+uQ'$, where $Q'$ divides $Q$, then substituting $u\mapsto uQ/Q'$ shows that $1$ lies in the ideal of $S(w)$. A sub-product with a single factor is called a RABQ certificate below, the full product RAB. Coincident points are excluded by $x_c\ne0$, collinear sets are allowed (rank $1$), a centre point is not special, and the normalisation uses only that colour $0$ is a nonzero distance. This formulation audit is in the project report of stage P04 (\S7), which is part of the repository \cite{Bak26}.
+
+\begin{lemma}[heredity]\label{lem:heredity}
+If $S(w)$ has a complex solution, then so does $S(w-i)$ for every point $i$, after the colours of $w-i$ are renamed and renormalised.
+\end{lemma}
+
+\begin{proof}
+Changing the base point multiplies $C$ on both sides by an invertible integer matrix, so the rank condition does not depend on the base point. Take a base point different from $i$; the matrix of $w-i$ is a principal submatrix, so its rank is at most $2$. The values of the remaining colours are still nonzero and pairwise distinct; if colour $0$ disappears, divide by the value of the smallest remaining colour.
+\end{proof}
+
+\subsection{Certificates}
+A pattern is \emph{killed} by a certificate that proves $1\in\langle S(w)\rangle$, hence that $S(w)$ has no complex solution. Two formats are used. A \emph{cof} certificate lists polynomials $c_f$ with $\sum_f c_f f=D$ for a nonzero constant $D$. A \emph{chain} certificate is a straight-line sequence of steps $B_t E_t=\sum_j P_{t,j}\,g_j$, where each $g_j$ is a generator or an earlier $E_s$, $B_t$ is a nonzero integer that must divide the right-hand side exactly, and the last $E_t$ is a nonzero constant. A checker reads only the pattern string and the certificate: it rebuilds every generator itself from the pattern, multiplies out every step in exact arithmetic, and rejects anything unexpected.
+
+%======================================================================
+\section{The search}\label{sec:search}
+
+\subsection{Levels}
+For a list $L$ of canonical $(n-1)$-point patterns, $C_n(L)$ is the set of canonical $n$-point patterns with at most $6$ colours all of whose sub-patterns $w-i$ have their canonical forms in $L$. This is orderly generation in the sense of Read \cite{Rea78} and Kaski--\"Osterg\aa rd \cite{KO06}, as in \cite[\S3.1, \S3.3]{SzO20}. We put $L_n=C_n(L_{n-1})\setminus\{\text{kills}\}$. The base is $L_4$: the $25$ canonical $4$-point patterns except the monochromatic $K_4$, whose matrix $C$ has determinant $4\ne0$.
+
+\begin{lemma}[superset]\label{lem:superset}
+If an $n$-point pattern $w$ with at most $6$ colours has a solution of $S(w)$, then $\canon(w)\in L_n$.
+\end{lemma}
+
+\begin{proof}
+Induction on $n$. By Lemma~\ref{lem:heredity} every $w-i$ has a solution, so $\canon(w-i)\in L_{n-1}$, hence $\canon(w)\in C_n(L_{n-1})$ by completeness of the generator. It is not killed, because a verified certificate would show that $S(w)$ has no solution.
+\end{proof}
+
+So the kept lists are supersets of what is realisable, and keeping a pattern is always safe: only the kills need proofs. In particular the labels of kept patterns (``proved solvable'', ``undecided'') play no role in Theorem~\ref{thm:main}(i)--(ii).
+
+\subsection{Reading Table 9 of \cite{SzO20}}
+\SzO\ describe the two rows of their tables for Table~4 \cite[p.~10]{SzO20}: the first row is the number of candidate Gram matrices found by augmentation, the second the number surviving the rank condition. In our notation these are $|C_n(L_{n-1})|$ and $|L_n|$. For $n\ge9$ the second row is empty; for Table~4 they state that the second round of filtering ``was not effective'' for $i=8$ and was not performed on larger matrices. Our filter removed nothing at $n\ge8$ either, so the comparison in Table~\ref{tab:counts} holds under both readings.
+
+\subsection{Two generators}
+Two generators were written separately. The first (\texttt{p05\_gen.py}, used for $n\le8$) builds a table of all relabelled canonical forms of $L_{n-1}$ with numpy. The second (\texttt{p06b\_gen.py}, used for $n\ge9$) computes canonical forms recursively together with all point orders that achieve them, and builds candidates by joining extension columns; its completeness and soundness are proved in the stage report P06b (Lemmas~A--C there; repository \cite{Bak26}). The two agree at $n=6,7,8$ ($537{,}230$, $14{,}732$ and $1{,}565$ identical patterns); a brute-force reference generator agrees on small inputs; and a third, independent search with its own canonical-form code regenerated every level $9,\dots,14$, with identical lists and with $C_{14}=\emptyset$.
+
+\subsection{Runs}
+Each level was run as a first pass with time caps (cheap kills), then a recertification pass for the survivors with longer caps and sub-product Rabinowitsch polynomials. At level~6 the first pass killed $516{,}925$ patterns and took about $19.7$ hours on the PC (28--29 November 2026; $49.8$\,GB of compressed certificates); the two recertification passes killed $75$ and $1$ more. Level~7 took about $15$ minutes ($10{,}065$ kills, none in recertification), and levels $8$ to $14$ took minutes each, with no kill at all. Every kill was verified by an engine-free re-check before the next level was generated, and every level was generated only from the list that was accepted at the level below (enforced by content hashes).
+
+%======================================================================
+\section{Certificates and the two checkers}\label{sec:certs}
+
+\subsection{The first checker}
+\texttt{p03\_cert\_check.py} uses only the Python standard library: polynomials with packed exponents and Python integers. It enforces the rules listed in Section~\ref{sec:system}: at most one Rabinowitsch polynomial with allowed factors only ($x_c$, $x_c-1$, $x_c-x_e$), index ranges, at most $6$ colours, exponent bounds, exact division by $B_t$, references only to generators or earlier steps, and a nonzero constant at the end. Each run of a level ended with this checker on every certificate and with a battery of tampered certificates that it had to reject.
+
+\subsection{The second checker}
+\texttt{p07\_check2.py} was written from the description of the format and the mathematics only, not from the code of the first checker. It uses python-flint \cite{FLINT} (multivariate polynomials over $\Z$ in C), so a bug in one kind of arithmetic is unlikely to repeat in the other. It covers both formats and the recipes from which large certificates are regenerated. A similarity tool found no shared line of at least $25$ characters between the second checker and the first checker or the search engines; the longest common run of tokens ($32$ tokens) is the edge-index function, which is part of the format. Its self-test accepts $11$ genuine certificates (levels $5$--$14$, all formats) and rejects $176$ tampered ones.
+
+\subsection{Agreement test}
+Both checkers were run in separate processes on the same texts: genuine certificates, systematically tampered ones (a changed coefficient or divisor, a second Rabinowitsch polynomial, a forbidden factor, an index outside the matrix, the certificate attached to a planar control pattern, and so on) and harmless edge cases. In the sandbox they agreed on all $11{,}393$ texts; on the PC, with the real stored certificates, on all $9{,}397$ texts ($5{,}009$ genuine, $3{,}552$ tampered, $836$ edge cases), with no disagreement.
+
+\subsection{The full re-check}
+On the PC the second checker re-checked every certificate of the project: $527{,}992$ certificates, $0$ rejected, in $48.9$ minutes. They are $272$ from stage P03 (levels $4$ and $5$), $516{,}925+75+1$ at level $6$, $10{,}065$ at level $7$ and $654$ of the level-$7$ pilot run (which are also full-run kills). The text checked was $125.8$\,GB (P04), $5.9$\,GB (P05) and $1.3$\,GB (P06) uncompressed. From the verified kills alone the second checker recomputed $L_6=C_6$ minus $517{,}001$ kills ($20{,}229$ patterns) and $L_7=C_7$ minus $10{,}065$ kills ($4{,}667$ patterns), with the same content hashes as the accepted lists; it also confirmed that the three level-$6$ runs killed disjoint sets, that every kill is a pattern of its $C_n$, that no pattern has two certificates, and that none of the $341$ level-$6$ and $350$ level-$7$ positive controls (patterns of explicit planar point sets) has a certificate.
+
+The hardest system of the project is the level-$6$ pattern \pat{001023145143223}; it was killed only in the second recertification pass, by a RABQ certificate of $854$ steps ($12.75$\,MB of text). The largest certificate, from the first recertification pass at level~$6$, has $332{,}658{,}983$ bytes of text.
+
+%======================================================================
+\section{The three \texorpdfstring{$13$}{13}-point configurations}\label{sec:leaves}
+
+$L_{13}$ consists of three patterns (Appendix~\ref{app:leaves}). Their systems have $24{,}230$ ($R_{12}^{+}$), $24{,}210$ ($H_{13}$) and $24{,}310$ ($R_{13}$) nonzero $3\times3$ minors in five variables $x_1,\dots,x_5$.
+
+\subsection{All complex solutions}
+For each pattern we computed reduced Gr\"obner bases with python-flint: lexicographic bases of the full system in two variable orders, and a degree-reverse-lexicographic basis $G_0$ and a lexicographic basis $T_0$ of the ideal $I_0$ of the minors alone. A second engine (SymPy \cite{SymPy}, with FGLM) recomputed the bases from a subset of minors that already generates $I_0$. In each case $T_0$ is in shape position: $f(x_5)=0$ and $x_i=h_i(x_5)$, with $f$ squarefree and $\deg f=\dim_\Q\Q[x]/I_0$. So $I_0$ is zero-dimensional and radical. The Rabinowitsch product is nonzero modulo every irreducible factor of $f$, except the factor $x_5$ of the hexagram's eliminant (below).
+\begin{itemize}
+\item $R_{12}^{+}$: $x_5^2-4x_5+1=0$, $(x_1,x_2,x_3,x_4)=(3,4,4-x_5,2)$: two solutions.
+\item $H_{13}$: $x_5(x_5-12)=0$. The point $x_5=0$ ($x_1=x_4=0$, $x_2=x_3=1$) is degenerate and is removed by the Rabinowitsch polynomial; $x_5=12$ gives $(x_1,\dots,x_5)=(3,4,7,9,12)$: one solution.
+\item $R_{13}$: the irreducible sextic $x_5^6-21x_5^5+70x_5^4-84x_5^3+45x_5^2-11x_5+1$, with $x_i=h_i(x_5)$ of degree $5$ (Appendix~\ref{app:leaves}): six solutions.
+\end{itemize}
+
+\subsection{Admissibility}
+For every solution, the real roots of $f$ are isolated by exact Sturm sequences in rational intervals (all roots are real), and signs are decided by exact interval arithmetic with refinement. At every root the six squared distances are positive, all minors vanish, and the principal $2\times2$ block on rows $\{0,1\}$ of $C$ is positive definite; with rank at most $2$, Cauchy interlacing then gives that $C$ is positive semidefinite of rank exactly $2$. Together with $C_{ii}>0$ and $C_{ij}<(C_{ii}+C_{jj})/2$, \cite[Thm.~11]{SzO20} gives a planar point set for every one of the $2+1+6$ solutions.
+
+\subsection{Identification up to similarity}
+The models are written exactly: $R_{13}$ and $R_{12}^{+}$ in $\Q(2\cos(2\pi/m))$, with squared chords $2-2\cos(2\pi a/m)$ and the centre at squared distance $1$; $H_{13}$ as Eisenstein integers $a+b\omega$ with squared distance $a^2+ab+b^2$. A labelling of each model that gives exactly the pattern is stored, and the model's squared distances divided by its colour-$0$ distance satisfy $T_0$ exactly. Since $f$ is irreducible and has this value of $x_5$ as a root, every root of $f$ is its image under an embedding $\sigma$ of the field. For the cyclotomic models the checker verifies the Galois action exactly: $\sigma_j$ maps $2\cos(2\pi a/m)$ to $2\cos(2\pi ja/m)$ for every $j$ prime to $m$, so it maps the model onto itself relabelled by $a\mapsto ja$. Hence every solution gives the squared distances of the known set up to a positive factor, and since a finite point set is determined up to isometry by its distances, every solution is the known set up to similarity.
+
+\subsection{Independent checks}
+The script \texttt{p07\_leaves\_check.py} uses only the standard library (and SymPy in pure-Python mode as a second opinion on irreducibility). From each stored certificate file it re-proves that every element of $G_0$ is an explicit combination of minors, that all $S$-polynomials of $G_0$ reduce to $0$, that all minors reduce to $0$ modulo $G_0$, that $f$ is squarefree and each stored factor is irreducible (Rabin's test modulo a prime), all signs at the isolated roots, the labelling, the Galois action, and the comparison below. On the PC it ended with PASS in $187$ seconds, and the three certificate files were byte-identical to the sandbox's. Separately, the orchestrating AI instance (see ``Use of AI'') wrote its own code (arithmetic in $\Z[t]/(f)$; SymPy Gr\"obner bases of random subsets of minors). It found that all $24{,}310$ minors vanish at the generic $R_{13}$ solution, that $f$ is irreducible and that every Rabinowitsch factor is nonzero; Gr\"obner bases over $\Q$ of random subsets of minors bound the numbers of solutions from above: $25$ minors of $R_{13}$ already give a zero-dimensional ideal with $6$ standard monomials, and $400$ minors of $R_{12}^{+}$ and of $H_{13}$ give exactly the bases above ($2$ solutions, and $2$ before and $1$ after the Rabinowitsch polynomial).
+
+\subsection{Comparison with \texorpdfstring{\cite[p.~16]{SzO20}}{[SzO20, p. 16]}}
+With $u=1$ and the identity map between our colours $0,\dots,5$ and their letters $u,v,w,x,y,z$, their parametrised solutions satisfy our triangular systems exactly, and the numbers of solutions agree. For $R_{12}^{+}$ and $H_{13}$ the solutions are literally the same. For $R_{13}$ their sextic $v^6-11v^5+45v^4-84v^3+70v^2-21v+1$ is irreducible and is the minimal polynomial of $\sin^2(\pi/13)/\sin^2(6\pi/13)$ (checked exactly); our eliminant in $x_5$ is its reciprocal polynomial, and their formulas for $w,x,y,z$ give our $x_2,\dots,x_5$.
+
+\SzO\ write that for the $13$-gon they first discarded ``the meaningless complex solutions satisfying $v^2-v+1=0$'' \cite[p.~16]{SzO20}. Our system has no such solutions: with $u=1$ it has exactly six complex solutions, with or without the Rabinowitsch polynomial, and the leaf certificate proves this. Their formulas reduced with $v^2=v-1$ give the point $(v,w,x,y,z)=(v,-v,3,4v-4,3-8v)$, at which $22{,}200$ of our $24{,}310$ minors and $140$ of the $220$ principal $3\times3$ minors do not vanish. To see whether a natural variant of the formulation produces such solutions, we computed the complex solution sets, with $u=1$ and $v=x_1$, of: (i) the principal $3\times3$ minors of $C$ only; (ii) its principal minors of orders $3$ and $4$; (iii) the Cayley--Menger determinants of the $4$-point subsets containing the base point; (iv) the Cayley--Menger determinants of all $4$-point subsets; (v) the condition that all $13$ points lie on one circle, both as $\operatorname{rank}(rJ-D)\le2$ in the squared distances and as the unit-diagonal Gram matrix of \cite[\S3]{SzO20} in the inner products; and (vi) our full system with base points $0$ and $6$. Every one of these systems is zero-dimensional; each has exactly the six solutions of the $13$-gon (the eliminant in $v$ is their sextic), except that the inner-product circle system also has the degenerate point where all inner products are $1$ (all points equal; multiplicity $7$), which the Rabinowitsch polynomial removes. No tested variant has a solution with $v^2-v+1=0$ (exact Gr\"obner bases with python-flint; the six solutions were confirmed independently by exact evaluation in $\Q(2\cos(2\pi/13))$ and by SymPy). A literal reading of the circle condition with $u=1$ as an off-diagonal entry of a unit-diagonal matrix gives only the degenerate point $x_1=\dots=x_5=1$. This does not affect the classification, since the discarded solutions are not real; we make no further statement about the computation of \cite{SzO20}.
+
+%======================================================================
+\section{A second formulation: Cayley--Menger determinants}\label{sec:cm}
+
+As a check of the formulation and of the certifier, we repeated part of the search with different generators. For every $S\subseteq\{0,\dots,n-2\}$ with $3\le|S|\le n-1$ we take the Cayley--Menger determinant of the points $S\cup\{b\}$ \cite{LLMM14}. The classical identity $\mathrm{CM}(S\cup\{b\})=(-1)^{|S|+1}\det C_S$ and the fact that a symmetric matrix has rank at most $2$ if and only if all its principal minors of order at least $3$ vanish give the same complex zero set as the minor system. The certifier is a separate implementation of Buchberger's algorithm with the criteria of Gebauer and M\"oller \cite{GM88} (see also \cite[Ch.~5]{BW93}), run modulo $2^{61}-1$ with a trace; when $1$ appears, the steps that lead to it are replayed exactly over $\Q$ and written as a chain certificate, and the result is confirmed modulo $2^{62}-57$. The CM checker uses only the Python standard library (Laplace expansion of the bordered matrices) and shares nothing with the two checkers above except the format conventions.
+
+On the PC ($41.1$ minutes, $7$ processes; caps $90$\,s and $240$\,s for the recertified kills) the CM path certified, and its checker accepted, $41$ of the $76$ recertified level-$6$ kills (including \pat{001023145143223}), $176$ of a seeded sample of $200$ level-$6$ kills and $193$ of a seeded sample of $200$ level-$7$ kills: $410$ certificates, $2.70$\,GB. For every target without a CM certificate, $1$ lies in the ideal modulo both primes. None of $80$ planar control patterns was certified; for each of them a complete basis without $1$ was found modulo both primes. Some targets have no CM certificate because the Gr\"obner basis of the CM ideal over $\Q$ has huge coefficients (more than $300{,}000$ bits in one measured case), so the exact replay does not finish. The modular agreement is evidence, not proof; the CM path is a partial second path.
+
+%======================================================================
+\section{Discussion}\label{sec:discussion}
+
+\subsection{What is proved, relative to what}
+Theorem~\ref{thm:main} rests on the following assumptions. For each we say what supports it.
+\begin{itemize}
+\item[H1] \emph{Checker soundness}: an accepted certificate proves that the system has no complex solution. Support: two separately written checkers, with different arithmetic (Python integers; FLINT), both accept all $527{,}992$ certificates and agree on every tamper test; no human has reviewed them.
+\item[H2] \emph{Formulation}: the checkers' equations are necessary conditions for a planar realisation (Lemma~\ref{lem:necessary}), sub-product kills imply full-product kills, and the checker builds the same system as the search engine at every level (tested for $n=8,\dots,14$). The CM path (Section~\ref{sec:cm}) reaches the same kills on part of the samples.
+\item[H3] \emph{Generator completeness}: each $C_n$ contains every canonical pattern whose sub-patterns lie in $L_{n-1}$. Support: written proofs of the algorithms; two generators agree at $n=6,7,8$; an independent search agrees at $n=9,\dots,14$; a brute-force generator agrees on small cases; and all counts equal those of \cite[Table~9]{SzO20}. The code itself is not formally verified.
+\item[H4] \emph{Bookkeeping}: each level is generated from exactly the accepted list of the level below, and every kill was verified. Support: a chain of content hashes checked at run time; a manifest with the SHA-256 of all $10{,}345$ files ($58.69$\,GB); the second checker's recomputation of $L_6$ and $L_7$.
+\item[H5] \emph{Base}: $L_4$ is the $25$ canonical $4$-point patterns minus the monochromatic $K_4$.
+\item[H6] \emph{Colour convention}: lists contain patterns with $1$ to $6$ colours; no generator creates a seventh colour and the checkers refuse one. ``At most $6$'' covers ``exactly $6$''.
+\item[H7] \emph{Degenerate cases}: coincident points are excluded, collinear sets are included, a centre point is not special, and the normalisation uses only that colour $0$ is a nonzero distance.
+\item[H8] \emph{Exact decisions}: no kill and no list depends on floating point; python-flint only searches for certificates and labels survivors, and the second checker uses its exact integer polynomials.
+\item[H9] \emph{The leaf computations} of Section~\ref{sec:leaves}: re-verified from the stored certificates by a standard-library checker and by separately written code.
+\item[H10] \emph{Classical facts}: Cauchy interlacing; a finite point set is determined up to isometry by its distances (\cite[Thm.~11]{SzO20}, \cite{Sch35}); the Galois theory of $\Q(\zeta_m)^{+}$.
+\end{itemize}
+
+\subsection{How the error is controlled}
+Every step that removes a pattern is backed by an exact certificate, and every certificate was checked by two programs written separately, with different arithmetic, which also agree on all tampered and edge-case texts. The candidate lists were produced by two generators and, from level $9$ on, confirmed by an independent search; the counts agree with \cite{SzO20} at every level. The computation ran on two machines, which agree on every list hash both computed. Positive controls (patterns of explicit planar point sets: $341$ at level~$6$, $350$ at level~$7$ and $267,157,68,24,8,3$ at levels $8$ to $13$) were never killed. The leaves were solved exactly and re-checked by an independent checker and by separately written code. On samples, the CM path reaches the same kills with a different formulation, certifier and checker wherever its exact replay finishes ($410$ of $476$ targets), and agrees modulo two primes on the rest.
+
+There are limits. All the code was written by AI models of one family (Section ``Use of AI''); code independence, which we measured, is not independence of understanding, so a shared misunderstanding of the mathematics would not be caught by running both checkers. The second checker relies on FLINT's polynomial arithmetic. Two bugs appeared only on the PC, because the development sandbox lacked two real input files; neither touches the verification of a certificate. First, the list reader of the second checker kept whole lines, but the control file has lines ``pattern description''; the self-test crashed, and the check ``no control is killed'' would have passed vacuously. The reader now keeps the first token. Second, the P03 certificate file holds the certificates of levels $4$ and $5$ ($1+271$), and the level-$5$ count check counted all $272$ as level~$5$, a false failure in the pilot; the kills are now split by pattern length ($6$ for level~$4$, $10$ for level~$5$). Finally, no professional mathematician has reviewed the arguments or the code.
+
+\subsection{Open questions}
+The value of $g(7)$ and the classification of the maximum planar $7$-distance sets are open; \SzO\ expected them to be ``doable in the near-term future'' \cite[p.~16]{SzO20}, and our pipeline extends to seven colours at a much higher cost. Erd\H{o}s problem \#132 is open; the cases $n\le14$ have so far been treated only in unrefereed work, and the cases $n=11,12$ depend on Wei's classification \cite{Wei11}. A human review of the two checkers, a formally verified certificate checker, and a CM-type second pipeline run to completion would each strengthen H1--H3.
+
+%======================================================================
+\section*{Use of AI}
+This work was carried out with substantial help from AI models (Claude, Anthropic). An orchestrator instance (Claude Opus 5.5) planned the stages, reviewed every report and wrote its own check scripts; worker instances of Claude wrote all the code, the derivations and the drafts (this text was drafted by a Claude Opus 5.5 worker instance). The author planned and directed the work, ran all computations on his PC, and checked the results and the references. The second checker and the CM checker were written without reusing the first checker's code (measured by a similarity tool), but by the same family of models. No professional mathematician has checked the arguments or the code yet. Corrections are very welcome.
+
+\section*{Data and code}
+All code, the pattern lists of every level with their hash files, all logs and summaries, the manifest, the three leaf certificates and the orchestrator's check scripts are in the repository \cite{Bak26}, archived on Zenodo. The manifest \texttt{manifest.tsv} lists all $10{,}345$ files of the computation ($58.69$\,GB) with their SHA-256; the certificate bundles (about $56$\,GB in all; the largest parts are the $49.80$\,GB of level-$6$ certificates of the first pass and the $2.91$\,GB of CM certificates, pilot included) are too large for the repository. Their SHA-256 hashes are in \texttt{manifest.tsv}; they are kept by the author and will be archived separately on Zenodo, by level, as described in \texttt{certificates\_plan.md} of the repository. Until then they are available from the author on request. Appendix~\ref{app:repro} explains how to reproduce the computation.
+
+%======================================================================
+\begin{thebibliography}{99}
+
+\bibitem{Bak26}
+V.~Bakeas, \emph{erdos132-six-distance-sets: code, pattern lists, logs and certificates for the replication of the planar six-distance classification} (2026), \url{https://github.com/Bakeas/erdos132-six-distance-sets}, archived on Zenodo.
+% DOI: add after the Zenodo upload
+
+\bibitem{BW93}
+T.~Becker and V.~Weispfenning, \emph{Gr\"obner Bases: A Computational Approach to Commutative Algebra}, Graduate Texts in Mathematics 141, Springer-Verlag, New York, 1993.
+
+\bibitem{BKS26}
+C.~Bright, A.~Keita and B.~Stevens, Myrvold's results on orthogonal triples of $10\times10$ Latin squares: a SAT investigation, Electron. J. Combin. \textbf{33}(1) (2026), \#P1.30, doi:10.37236/13960.
+
+\bibitem{CDL25}
+F.~C.~Clemen, A.~Dumitrescu and D.~Liu, On multiplicities of interpoint distances, Acta Math. Hungar. \textbf{177} (2025), 231--245, doi:10.1007/s10474-025-01562-y; \url{https://arxiv.org/abs/2505.04283}.
+
+\bibitem{EF95}
+P.~Erd\H{o}s and P.~C.~Fishburn, Multiplicities of interpoint distances in finite planar sets, Discrete Appl. Math. \textbf{60} (1995), 141--147.
+
+\bibitem{EF96}
+P.~Erd\H{o}s and P.~C.~Fishburn, Maximum planar sets that determine $k$ distances, Discrete Math. \textbf{160} (1996), 115--125.
+
+\bibitem{EP132}
+T.~Bloom, Erd\H{o}s problem \#132, \url{https://www.erdosproblems.com/132} (accessed 3 December 2026).
+
+\bibitem{FLINT}
+The FLINT team, FLINT: Fast Library for Number Theory, \url{https://flintlib.org}; python-flint (version 0.9.0), \url{https://github.com/flintlib/python-flint}.
+
+\bibitem{GM88}
+R.~Gebauer and H.~M.~M\"oller, On an installation of Buchberger's algorithm, J. Symbolic Comput. \textbf{6} (1988), 275--286.
+
+\bibitem{HP34}
+H.~Hopf and E.~Pannwitz, Aufgabe 167, Jber. Deutsch. Math.-Verein. \textbf{43} (1934), 114.
+
+\bibitem{KO06}
+P.~Kaski and P.~R.~J.~\"Osterg\aa rd, \emph{Classification Algorithms for Codes and Designs}, Springer, Berlin, 2006.
+
+\bibitem{LLMM14}
+L.~Liberti, C.~Lavor, N.~Maculan and A.~Mucherino, Euclidean distance geometry and applications, SIAM Rev. \textbf{56} (2014), 3--69.
+
+\bibitem{Lyf26}
+E.~Lyfar, \emph{erdos-132-moment-obstruction-lean}: kernel-checked conditional fourteen-point theorem for Erd\H{o}s problem 132, Lean development, unrefereed (July 2026), \url{https://github.com/lyfar/erdos-132-moment-obstruction-lean}.
+
+\bibitem{Lyf26b}
+E.~Lyfar, \emph{erdos132-wei-certificates}, certificates for the classification of eleven-point five-distance sets, unrefereed (2026), \url{https://github.com/lyfar/erdos132-wei-certificates}.
+
+\bibitem{Mar26}
+J.~P.~Marchetto, On distances of low multiplicity: the cases $7\le n\le13$ of a problem of Erd\H{o}s, unrefereed note (July 2026), \url{https://github.com/JuanMarchetto/erdos-132-note}.
+
+\bibitem{ML26}
+mathematiclover1337, \emph{erdos-132-note}, unrefereed (2026), \url{https://github.com/mathematiclover1337/erdos-132-note}.
+
+\bibitem{Rea78}
+R.~C.~Read, Every one a winner, or how to avoid isomorphism search when cataloguing combinatorial configurations, Ann. Discrete Math. \textbf{2} (1978), 107--120.
+
+\bibitem{Sch35}
+I.~J.~Schoenberg, Remarks to Maurice Fr\'echet's article, Ann. of Math. \textbf{36} (1935), 724--732.
+
+\bibitem{Shi04}
+M.~Shinohara, Classification of three-distance sets in two dimensional Euclidean space, European J. Combin. \textbf{25} (2004), 1039--1058.
+
+\bibitem{Shi08}
+M.~Shinohara, Uniqueness of maximum planar five-distance sets, Discrete Math. \textbf{308} (2008), 3048--3055.
+
+\bibitem{SymPy}
+A.~Meurer et al., SymPy: symbolic computing in Python, PeerJ Comput. Sci. \textbf{3} (2017), e103, doi:10.7717/peerj-cs.103; \url{https://www.sympy.org}.
+
+\bibitem{SzO20}
+F.~Sz\"oll\H{o}si and P.~R.~J.~\"Osterg\aa rd, Constructions of maximum few-distance sets in Euclidean spaces, Electron. J. Combin. \textbf{27}(1) (2020), \#P1.23, doi:10.37236/8565; arXiv:1804.06040 (we use the theorem numbering of the journal version).
+
+\bibitem{Tar26}
+T.~Tar\l owski, \emph{erdos-132-rare-distances}: partial results and a regular-polygon moment obstruction for Erd\H{o}s problem \#132, unrefereed (22 November 2026), \url{https://github.com/tomasztarlowski/erdos-132-rare-distances}, doi:10.5281/zenodo.24442667.
+
+\bibitem{Wei11}
+X.~Wei, Classification of eleven-point five-distance sets in the plane, Ars Combin. \textbf{102} (2011), 505--515.
+
+\bibitem{Wei12}
+X.~Wei, A proof of Erd\H{o}s--Fishburn's conjecture for $g(6)=13$, Electron. J. Combin. \textbf{19}(4) (2012), \#P38, doi:10.37236/2917.
+
+\bibitem{Zer26}
+R.~Zeraoulia, Erd\H{o}s--Pach ``rich-but-not-too-rich'' distances (Erd\H{o}s problem \#132): verification for $n=7$ and a reduction for $n=8$, working draft, ResearchGate, unrefereed (January 2026), doi:10.13140/RG.2.2.26754.95684.
+
+\end{thebibliography}
+
+%======================================================================
+\appendix
+
+\section{The three \texorpdfstring{$13$}{13}-point patterns and their solutions}\label{app:leaves}
+
+The patterns are words of length $78$; edge $\{i,j\}$, $i<j$, is at position $j(j-1)/2+i$ (counting from $0$), and the base point is $12$.
+
+\medskip\noindent
+$R_{12}^{+}$:\\
+{\footnotesize\pat{000001010201201021100033445503435450043535401045353410205453431201055443321100}}\\
+$H_{13}$:\\
+{\footnotesize\pat{000001010201201021100100223310203231120303214123030241513230204514133220054411}}\\
+$R_{13}$:\\
+{\footnotesize\pat{001102120321304231405324150534251504435251403453524130254534231201554433221100}}
+
+\medskip
+With colour $0$ normalised to $1$, the solutions are as follows (lexicographic bases of the full systems with the Rabinowitsch polynomial).
+
+\smallskip\noindent\emph{$R_{12}^{+}$.} $x_5^2-4x_5+1=0$, $x_1=3$, $x_2=4$, $x_3=4-x_5$, $x_4=2$, so $x_5=2\pm\sqrt3$. In the model ($R_{12}$ with circumradius $1$ and its centre) colour $0$ is the squared radius $1$, which is also the chord over two steps.
+
+\smallskip\noindent\emph{$H_{13}$.} $(x_1,\dots,x_5)=(3,4,7,9,12)$. The model consists of the points $a+b\omega$, $\omega=e^{i\pi/3}$, with $(a,b)=(0,0)$ (the centre), $(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)$ (norm $1$) and $(1,1),(-1,2),(-2,1),(-1,-1),(1,-2),(2,-1)$ (the six tips, norm $3$); squared distances are $a^2+ab+b^2$, and colour $0$ is the unit distance.
+
+\smallskip\noindent\emph{$R_{13}$.} With $t=x_5$,
+\begin{align*}
+& t^6-21t^5+70t^4-84t^3+45t^2-11t+1=0,\\
+x_1 &= -7t^5+146t^4-469t^3+518t^2-231t+36,\\
+x_2 &= -35t^5+725t^4-2243t^3+2302t^2-924t+126,\\
+x_3 &= -21t^5+436t^4-1366t^3+1435t^2-594t+84,\\
+x_4 &= -t^5+21t^4-70t^3+84t^2-44t+9.
+\end{align*}
+In the model ($R_{13}$ on the unit circle, $c_a=2\cos(2\pi a/13)$) colour $j$ is the chord over $j+1$ steps, and $x_j=(2-c_{j+1})/(2-c_1)$; for example $x_1=2+c_1$. The six real roots of the sextic lie in the intervals $(129/512,301/1024]$, $(301/1024,43/128]$, $(43/128,43/64]$, $(43/64,43/32]$, $(43/32,43/16]$ and $(43/4,43/2]$.
+
+\section{Hashes}\label{app:hashes}
+
+Content hashes are SHA-256 of the uncompressed text with LF line endings; ``raw'' means the bytes of the file.
+
+\smallskip
+{\small\noindent\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{8.4cm}@{}}
+\toprule
+list & content SHA-256\\
+\midrule
+$L_5$ (922) & \hash{80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794}\\
+$C_6$ (537,230) & \hash{8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba}\\
+kills, level 6, P04 (516,925) & \hash{5f5241b8700698a15877aebbeb439653b6e29f8688f8422e943a488757319b9e}\\
+kills, level 6, P05 (75) & \hash{cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10}\\
+$L_6$ (20,229) & \hash{171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67}\\
+$C_7$ (14,732) & \hash{9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c}\\
+kills, level 7 (10,065) & \hash{6824f0e783bea3521ea803c70b485515e2c022552eabb113913f43c0ab5db0fe}\\
+$L_7$ (4,667) & \hash{89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8}\\
+$L_8$ (1,565) & \hash{23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf}\\
+$L_9$ (635) & \hash{6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e}\\
+$L_{10}$ (228) & \hash{57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a}\\
+$L_{11}$ (62) & \hash{ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1}\\
+$L_{12}$ (15) & \hash{0ad687526380688862d78590597207688919c8c708cf74d87acd1b64cd0bd26b}\\
+$L_{13}$ (3) & \hash{fb0a3f12f5be59500b60503c9102eb9c8ec92bb7b6faa996b672311add04bb17}\\
+\bottomrule
+\end{tabular}}
+
+\smallskip
+The level-6 kill of the second recertification is the single pattern \pat{001023145143223}. The list of the $271$ level-5 kills and the list of the single level-4 kill have the content hashes
+\begin{center}\hash{730f82188656cfb153b3be9aa1b66b308a0841e5d547fa65d3725db47421b77d}\\ \hash{2f1ab4cf0adb400efabfa05a6c1ca3791de7c1d2edadfba882dc9c8dba1992bb}.\end{center} The content hashes of the uncompressed lists $C_8,\dots,C_{14}$ are given in the file \texttt{manifest\_summary.md}.
+
+\smallskip
+{\small\noindent\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{8.4cm}@{}}
+\toprule
+file & content SHA-256\\
+\midrule
+\texttt{leaf\_R12\_plus\_centre.json} & \hash{552954fa6680bf5baa1d014fd762e66a17e2847ba2fa4c82fa9086c794aa9113}\\
+\texttt{leaf\_H13.json} & \hash{106f92f821b0b421194bb821b188a82be5a53f7e49bbf341e996286323eaa345}\\
+\texttt{leaf\_R13.json} & \hash{f700bbfabde9ac0a91f3c178a63d19d2ccd871e6b8eef23b0fee6df1897258a3}\\
+\texttt{p07\_check2.py} & \hash{e15ccca0cd4f8d4581c35896ec886b596d7b8e1ac4f57ad70e9fe634f0431f91}\\
+\texttt{p07\_util.py} & \hash{8865d4f5a8c02004046ba9f890fa0c6fcf24d9db59cc7591d42f90dca967a35e}\\
+\texttt{p07\_leaves\_check.py} & \hash{578786257a36303bfa7a7bd6ce16d1309bf8cd05d2c8c3c7c19ebb9a41b4c103}\\
+\texttt{p07\_t1\_solve.py} & \hash{d65dbe5345bc8592588333521de9017cf39a471e420d1bb61493ab04f0a3e962}\\
+\texttt{p07\_cm\_check.py} & \hash{9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6}\\
+\texttt{manifest.tsv} & \hash{3ad27d14d85f9c07ecb54fa991bb388bb8735098f93c989d51ed9391f44980fe}\\
+\texttt{manifest\_summary.md} & \hash{22880cec737cffcdf6a56edd379cd3564d07010259ae32fb63fde81a63d01f0c}\\
+\bottomrule
+\end{tabular}}
+
+\smallskip
+The content hashes of every other code file, list, log and certificate bundle are in \texttt{manifest.tsv}.
+
+\section{How to reproduce}\label{app:repro}
+
+Every script is run from its own stage folder in an Anaconda environment with Python~3.12, python-flint~0.9.0, SymPy~1.14.0, mpmath~1.3.0, numpy and psutil. Each script prints the versions, writes a log next to itself and ends with the line \texttt{RESULT: PASS} or \texttt{RESULT: FAIL}; inputs are read through relative paths and checked against their hashes. Times are for the author's PC (Windows~10, $8$ threads, $16$\,GB RAM).
+
+{\sloppy\begin{itemize}
+\item[P03] Levels $4$, $5$ and the generation of $C_6$: \texttt{p03\_n5\_certified.py}, \texttt{p03\_gen6.py} (see \texttt{README\_P03.txt}); minutes.
+\item[P04] Level $6$: \texttt{p04\_hashes.py -{}-t0 ..\textbackslash{}P03\textbackslash{}C6.txt.gz}, then \texttt{p04\_rank6.py -{}-pilot} and \texttt{p04\_rank6.py -{}-go} (about $19.7$\,h; resumable), with the engine-free re-check \texttt{p04\_verify6.py}.
+\item[P05] Recertification of level $6$ and generation of $C_7$: \texttt{p05\_recertify.py -{}-go}, \texttt{p05\_verify\_recert.py}, \texttt{p05\_gen.py -{}-input recert6\textbackslash{}L6\_v2.txt -{}-out gen7 -{}-controls controls7.txt}.
+\item[P06] Second recertification of level $6$ and level $7$: \texttt{p06\_recertify.py -{}-level 6 -{}-go}, \texttt{p06\_gen\_check.py}, \texttt{p06\_rank7.py -{}-pilot}, \texttt{p06\_rank7.py -{}-go} (about $15$\,min), \texttt{p06\_recertify.py -{}-level 7 -{}-go}.
+\item[P06b] Levels $8$--$14$: \texttt{p06b\_controls.py}, \texttt{p06b\_checker\_tests.py}, \texttt{p06b\_gen.py -{}-level 8}, \texttt{p06b\_rankn.py -{}-level 8 -{}-go}, \texttt{p06b\_recertify.py -{}-level 8 -{}-go}, then \texttt{p06b\_chain.py -{}-auto -{}-from 9} (minutes per level; stops at ``C14 is EMPTY'').
+\item[P07] The leaves: \texttt{p07\_t1\_solve.py} ($19.7$\,min) and \texttt{p07\_leaves\_check.py} ($187$\,s); the second checker: \texttt{p07\_check2.py -{}-selftest}, \texttt{p07\_agree.py -{}-p04-files 8 -{}-p06-files 4} ($10.6$\,min), \texttt{p07\_check2.py -{}-go} ($48.9$\,min); the CM path: \texttt{p07\_cm.py -{}-go} ($41.1$\,min); \texttt{p07\_manifest.py}.
+\item[P08] \texttt{p08\_variants.py} (the variant systems of Section~\ref{sec:leaves}) and \texttt{p08\_make\_archive.py} (builds the repository).
+\end{itemize}}
+
+\end{document}

@@ -1,0 +1,89 @@
+{
+ "disk_rule": "S1 fits (free >= S1 upper + 30 GB)",
+ "free_disk_gb": 31.931191296,
+ "mem_max_mb": 1719.88671875,
+ "methods": {
+  "q-normal-RABQ": {
+   "certified": 654,
+   "failures": {},
+   "gz_bytes_sum": 30129988,
+   "gz_max": 1426203,
+   "mean_t_s": 0.28622728104587,
+   "systems": 654,
+   "text_bytes_max": 3141607
+  },
+  "replay-normal-RAB": {
+   "certified": 654,
+   "failures": {},
+   "gz_bytes_sum": 737711917,
+   "gz_max": 131264492,
+   "mean_t_s": 0.48088041916360746,
+   "systems": 654,
+   "text_bytes_max": 281110493
+  },
+  "replay-normal-RABQ": {
+   "certified": 654,
+   "failures": {},
+   "gz_bytes_sum": 30129988,
+   "gz_max": 1426203,
+   "mean_t_s": 0.1782519676559626,
+   "systems": 654,
+   "text_bytes_max": 3141607
+  }
+ },
+ "n_c7": 14732,
+ "n_pilot": 918,
+ "orders": {
+  "P04-first": {
+   "S1_gb": 0.4835239468583878,
+   "S1_hi_gb": 0.5992594214945534,
+   "S3_gb": 0.21913259436165575,
+   "S3_hi_gb": 0.256700285620915,
+   "fits_S1": true,
+   "kills_in_sample": 654,
+   "qstage_cpu_s": 3004.054465203173,
+   "qstage_wall_s": 1502.0272326015865
+  },
+  "RAB-first": {
+   "S1_gb": 11.838749413119825,
+   "S1_hi_gb": 17.95496799241394,
+   "S3_gb": 0.18692032210893245,
+   "S3_hi_gb": 0.2192273413420479,
+   "fits_S1": false,
+   "kills_in_sample": 654,
+   "qstage_cpu_s": 5047.006578613666,
+   "qstage_wall_s": 2523.503289306833
+  },
+  "RABQ-first": {
+   "S1_gb": 0.4835239468583878,
+   "S1_hi_gb": 0.5992594214945534,
+   "S3_gb": 0.21913259436165575,
+   "S3_hi_gb": 0.256700285620915,
+   "fits_S1": true,
+   "kills_in_sample": 654,
+   "qstage_cpu_s": 1870.8161479629598,
+   "qstage_wall_s": 935.4080739814799
+  }
+ },
+ "pass_s": {
+  "pass1": 1015.6718196920839,
+  "pass2": 0.0,
+  "pass2_worst": 0.0,
+  "pass3": 577.7677535699083,
+  "pass4": 526.1161300983679
+ },
+ "pilot_order": "RABQ-first",
+ "policy": "S1",
+ "recommended_order": "RABQ-first",
+ "storage": {
+  "S1_gb": 0.4835239468583878,
+  "S1_hi_gb": 0.5992594214945534,
+  "S3_gb": 0.21913259436165575,
+  "S3_hi_gb": 0.256700285620915
+ },
+ "time": 1796056773.8686197,
+ "total_s": 2119.55570336036,
+ "total_worst_s": 2119.55570336036,
+ "verdict_40h": "within the rule",
+ "workers": 2
+}

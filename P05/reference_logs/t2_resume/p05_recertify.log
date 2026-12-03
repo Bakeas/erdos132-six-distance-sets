@@ -1,0 +1,490 @@
+========================================================================
+p05_recertify.py  (Erdos #132, worker prompt P05, task T2)
+started  : 2026-11-28 21:34:21
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : not installed
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           9f17a588f0cade3682e38e954e61c1688ca9b139b8b740f7c162c3e14acf581a
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  [OK]   p03_core.py and p03_cert_check.py are the unchanged P03 files (content hashes)
+
+========================================================================
+INPUT
+========================================================================
+  controls6.txt: 341 patterns
+  [OK]   controls6.txt content hash
+  TEST MODE: 13 targets from /home/claude/sbx/t2_pass2_targets.txt
+  [OK]   every target is in the base list (a kept pattern)
+  [OK]   base_L6.txt in the output folder = the input L6 (content hash)
+  targets: 13   budget 300 s per pattern (hard limit 420 s), 1 workers
+  projection (every target using its full budget): 1.1 h wall  (rule: <= 8 h)
+  methods, in this order: replay-normal-RAB, replay-normal-RABQ, replay-normal-RAB-p2, replay-sugar-RAB, q-normal-RAB, q-sugar-reduced-RAB
+
+========================================================================
+ENGINE STAGE (certificates are searched in worker processes)
+========================================================================
+  already done: 0 of 13
+  001012121332425  cert_ok        replay-normal-RAB          0.7 s  cert 2624737 bytes, 1093 steps
+  001012132425543  cert_ok        replay-normal-RAB          1.5 s  cert 6840114 bytes, 665 steps
+  001012203452131  cert_ok        replay-normal-RAB          0.7 s  cert 4560531 bytes, 1405 steps
+  001012231434252  cert_ok        replay-normal-RAB          4.3 s  cert 18460564 bytes, 938 steps
+  001012233452412  cert_ok        replay-normal-RAB          0.4 s  cert 1673100 bytes, 875 steps
+========================================================================
+p05_recertify.py  (Erdos #132, worker prompt P05, task T2)
+started  : 2026-11-28 21:37:44
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : not installed
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p05_util.py          79e200245e13974e284819a112865617e622db422013f6861322a2c015439092
+  p05_l6_analysis.py   c31da31fad0295e4791385aa721eb0af4460042390c3876614f85ee44046d138
+  p05_engine.py        ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p05_recertify.py     99b7e0094aff911894063604eb622fd8bcdc68308c6594ea39f61d884fce386e
+  p05_verify_recert.py f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p05_gen.py           9f17a588f0cade3682e38e954e61c1688ca9b139b8b740f7c162c3e14acf581a
+  p05_gen_ref.py       036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c
+  p03_core.py          cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py    7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  [OK]   p03_core.py and p03_cert_check.py are the unchanged P03 files (content hashes)
+
+========================================================================
+INPUT
+========================================================================
+  controls6.txt: 341 patterns
+  [OK]   controls6.txt content hash
+  TEST MODE: 13 targets from /home/claude/sbx/t2_pass2_targets.txt
+  [OK]   every target is in the base list (a kept pattern)
+  resuming: config.json found (budget 300 s per pattern)
+  [OK]   base_L6.txt in the output folder = the input L6 (content hash)
+  targets: 13   budget 300 s per pattern (hard limit 420 s), 2 workers
+  projection (every target using its full budget): 34 min wall  (rule: <= 8 h)
+  methods, in this order: replay-normal-RAB, replay-normal-RABQ, replay-normal-RAB-p2, replay-sugar-RAB, q-normal-RAB, q-sugar-reduced-RAB
+
+========================================================================
+ENGINE STAGE (certificates are searched in worker processes)
+========================================================================
+  already done: 5 of 13
+  001012322453123  cert_ok        replay-normal-RAB          1.7 s  cert 7337858 bytes, 682 steps
+  001012324543311  cert_ok        replay-normal-RAB          0.1 s  cert 93099 bytes, 746 steps
+  001012300452101  cert_ok        replay-normal-RAB          5.2 s  cert 14489259 bytes, 784 steps
+  001023124545231  cert_ok        replay-normal-RAB          0.6 s  cert 2457183 bytes, 1202 steps
+  001112134322345  cert_ok        replay-normal-RAB          0.2 s  cert 228692 bytes, 756 steps
+  001023114523115  cert_ok        replay-normal-RAB         17.8 s  cert 54066203 bytes, 1115 steps
+  001112344345342  cert_ok        replay-normal-RAB         17.1 s  cert 42247942 bytes, 906 steps
+  001122134520344  cert_ok        replay-normal-RAB         37.2 s  cert 97979150 bytes, 1124 steps
+  round finished in 57 s: {'cert_ok': 8} (killed workers 0, largest worker memory 578 MB)
+
+========================================================================
+LISTS (this script's own result; the independent re-check must reproduce them)
+========================================================================
+  kills6_add.txt: 13 patterns   content SHA-256 36cf0920879a38351fc997758207ff2ff07ec49fa2286224bcd07747d951dadf
+  L6_v2.txt     : 0 patterns   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855   (= 13 - 13)
+  [OK]   no certificate was rejected by the checker (0 rejected)
+  [OK]   no control among the new kills
+
+========================================================================
+INDEPENDENT RE-CHECK: p05_verify_recert.py (separate program; its own log in /home/claude/sbx/Erdős 132/P05/recert_test_resume)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/sbx/Erdős 132/P05/p05_verify_recert.py" --dir "/home/claude/sbx/Erdős 132/P05/recert_test_resume" --workers 2
+  p05_verify_recert.py: PASS ; verified kills 13 ; certificates failing 0
+  [OK]   the independent re-check passed
+  [OK]   kills6_add.txt: re-check content hash 36cf0920879a38351fc997758207ff2ff07ec49fa2286224bcd07747d951dadf = this script's
+  [OK]   L6_v2.txt     : re-check content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = this script's
+  recert6.tsv written: 13 lines + header, content SHA-256 d7ec90fe90bde2562ef90864db796af59bc0633bf3ec96bc2a447a05f55cb650
+
+  SUMMARY: 13 targets -> 13 newly verified kills, 0 still undecided
+    outcomes: {'cert_ok': 13}
+    by method: {'replay-normal-RAB': 13}
+    time per new kill: median 1.5 s, max 37.2 s
+    L6_v2: 0 (was 13)
+RESULT: PASS

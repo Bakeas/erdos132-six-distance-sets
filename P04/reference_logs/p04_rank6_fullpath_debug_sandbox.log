@@ -1,0 +1,316 @@
+========================================================================
+p04_rank6.py  (Erdos #132, worker prompt P04, task T1)  mode: FULL RUN
+started  : 2026-11-28 19:23:38
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint: 0.9.0
+psutil   : 7.2.2
+sympy    : 1.14.0
+numpy    : 2.5.3
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text; file SHA-256 = bytes on disk):
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p04_rank6.py       content f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3  file f081255bb7769dba1a6b9016c8666c799b226b52c4ffb1b28561f8996f4515d3
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_hashes.py      content e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee  file e0079953d3cab8749f931097927b1eeb0a7c97e743156706cb39fd33f56dc4ee
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | pyflakes==4.1.0
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  log file: /home/claude/fulltest/Erdős 132/P04/p04_rank6.log (appended on every start)
+  keep-awake: not Windows, nothing to do
+
+========================================================================
+INPUT
+========================================================================
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba   (local .gz file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802, not comparable across machines)
+  [OK]   C6 content hash = 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba (the orchestrator's value)
+  [OK]   |C6| = 537,230, sorted, no duplicates
+  L5.txt: content SHA-256 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794   (file hash 80d5abff73ffcf515d85ecfe9ae5cec504c8cdc55bb71520055eef6ab541a794)
+  certs_n5.jsonl.gz: content SHA-256 97620606074390239e5463dd46d1b342fe917381b646c89f434e216f4c3249b9   (local .gz file hash a9bcd7817f51605acfd66ac6875c39b35e1561c530da34c833b5379fee5488a8, not comparable across machines)
+  controls6.txt: content SHA-256 748d263455800aafc26255a74c9fea1661994af1134dad4084a6e5069b873055   (file hash b7970f674e3aeb8c3482d521c13514af061bb7f5143fc34f04a8ab55e869ec4f) ; 341 control patterns
+  [OK]   341 positive-control patterns, all in C6
+  p03_core.py in P04 is identical to the P03 copy
+  p03_cert_check.py in P04 is identical to the P03 copy
+  DEBUG: each chunk limited to its first 1 patterns (sandbox testing only)
+  chunks: 1075 fixed chunks of C6 (chunk j = every 1075th pattern of the sorted list, starting at j)
+
+========================================================================
+SETUP
+========================================================================
+  WARNING: no finished pilot found in pilot\ (the orchestrator asked for the pilot first)
+  storage need, P03 bench on this PC (upper 95% bounds): S1 (keep all certificates) 54.8 GB, S3 (recipes above 300 KB) 14.5 GB
+  free disk space on this drive: 31.9 GB  -> rule: S1 if free >= S1 + 30 GB; S3 if free >= S3 + 20 GB
+  -> storage policy for the FULL run: NONE (not enough disk space: the full run would refuse to start)
+  DEBUG: storage policy forced to S1 (sandbox testing only)
+  run folder: /home/claude/fulltest/Erdős 132/P04
+  workers 2, RAM budget 4.0 GB in total (per worker: hard limit 2048 MB, a task stops if it grows by 1434 MB)
+  storage policy: S1 (S3 threshold 300000 bytes gzip)
+  free disk: 31.9 GB
+
+========================================================================
+PASS 0  the 341 positive controls (exact planar sets: must NEVER be killed)
+========================================================================
+  outcomes: {'kept_cap_time': 4, 'kept_gb_complete': 337}
+  [OK]   no positive control was killed
+  [OK]   the mod-p triage never said 'kill' for a control
+
+========================================================================
+PASS 1  E2 pipeline, budget 10 s per system (hard limit 60 s), 2 workers
+========================================================================
+  pass1: 1075 systems in 1075 chunks; already done: 0 systems (0 chunks finished)
+  pass1: session finished in 1 min wall: {'kept_gb_complete': 146, 'kill': 929} (killed workers 0, recycled 0, largest worker memory 182 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s
+========================================================================
+  pass 1 took 1 min wall; 0 systems go to pass 2: {}
+  projection: pass 2 at most 0 min (every system using its full 120 s), pass 3 ~0 min, pass 4 at most ~4.2 h -> total at most 4.2 h (rule: <= 40 h)
+  0 systems, budget 120 s each (hard limit 300 s)
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills6.txt.gz : 929 patterns   content SHA-256 16f0a8458d96b74e4059c68f3e035de3c14e186acb1888fe195e8ba4995202ab   (local .gz file hash 9fbc0069a9fd1d0cb6f2ef30d144df19ebc00c22b0d091204d05fbf98d47d63d, not comparable across machines)
+  L6.txt        : 146 patterns   content SHA-256 5a8952e91140f39ccc6943a307f19f6066ef50e6c0217b7686b7443387a653c6   (file hash 5a8952e91140f39ccc6943a307f19f6066ef50e6c0217b7686b7443387a653c6)
+  recipes6.jsonl: 0 recipes    content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855   (file hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+  stored certificates: 929 in certs6\ (0.00 GB on disk); recipe-only: 0
+
+========================================================================
+PASS 3  independent re-check (p04_verify6.py, separate program; its own log: ./p04_verify6.log)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/fulltest/Erdős 132/P04/p04_verify6.py" --dir "/home/claude/fulltest/Erdős 132/P04" --workers 2 --ram-gb 4.0
+  p04_verify6.py result: PASS
+  verified kills: 929 (stored 929, from recipes 0); certificates failing: 0
+  [OK]   kill list: pass 3 content hash 16f0a8458d96b74e4059c68f3e035de3c14e186acb1888fe195e8ba4995202ab = this script's
+  [OK]   L6       : pass 3 content hash 5a8952e91140f39ccc6943a307f19f6066ef50e6c0217b7686b7443387a653c6 = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 4611686018427387847 and mod 9223372036854775783 (2^62-57, 2^63-25), cap 15 s each, for all 146 kept patterns; already done: 0
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261129): 146 patterns, already done 0
+  E1 sample: {'gb_complete': 146} ; mean 0.02 s per pattern (95% CI 0.01..0.02) -> all 146 kept patterns: 0 min wall
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status6.tsv   : 1075 lines + header   content SHA-256 9c7fbb61de04bed7126d6baf8b2d36dc50f067cf5a34cb027bb724794f14f402   (file hash 9c7fbb61de04bed7126d6baf8b2d36dc50f067cf5a34cb027bb724794f14f402)
+  L6_labels.tsv : 146 lines + header   content SHA-256 5c0ade0f79948ee92b944044506300e40a4016dde113f3f19149b53feff554ff   (file hash 5c0ade0f79948ee92b944044506300e40a4016dde113f3f19149b53feff554ff)
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 6)
+========================================================================
+  patterns tested: 1075   (SzO Table 9, #CGM at n = 6: 537,230)
+  KILL_CERT      :     929   (certificate verified in pass 3)
+  kept (|L6|)    :     146   (SzO Table 9, '#CGM up to (5)' at n = 6: 20,229; difference -20083)
+    SURV_PROVED_Q:     146   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :       0   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :       0
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          3 |         2 |          0 |      2 |        2 |       0 |         0
+          4 |        66 |         57 |      9 |        9 |       0 |         0
+          5 |       526 |        500 |     26 |       26 |       0 |         0
+          6 |       481 |        372 |    109 |      109 |       0 |         0
+
+  UNDECIDED by final pipeline outcome: {} ; by mod-p triage: {}
+  UNDECIDED where E1 over Q found a constant (1 in the ideal, but NO checked certificate, so kept): 0
+  positive controls in this pattern list: 36, killed: 0  (pass 0 checked all 341)
+  wall time per pass on this PC: pass0 1 min, pass1 1 min, pass3 0 min, pass4 0 min
+
+  WATCH ITEM: |L6| = 146 is BELOW SzO's 20,229. Not interpreted here (P05). See the formulation audit in P04_report.md.
+  summary6.json written (content SHA-256 d6b6251a2d3847d66bf5b12766d4d2ae856ebc4ccad8142cd517c814bf3ae357   (file hash d6b6251a2d3847d66bf5b12766d4d2ae856ebc4ccad8142cd517c814bf3ae357))
+RESULT: PASS

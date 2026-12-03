@@ -1,0 +1,88 @@
+{
+ "by_colours": {
+  "3": {
+   "SURV_PROVED_Q": 2
+  },
+  "4": {
+   "SURV_PROVED_Q": 34
+  },
+  "5": {
+   "SURV_PROVED_Q": 362
+  },
+  "6": {
+   "SURV_PROVED_Q": 4269
+  }
+ },
+ "code_sha256": {
+  "p03_cert_check.py": "7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11",
+  "p03_core.py": "cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9",
+  "p05_engine.py": "ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874",
+  "p06_engine.py": "b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29",
+  "p06_gen_check.py": "d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a",
+  "p06_rank7.py": "7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9",
+  "p06_recertify.py": "48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7",
+  "p06_regen7.py": "4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f",
+  "p06_util.py": "470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac",
+  "p06_verify7.py": "c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d",
+  "p06_verify_recert.py": "b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9"
+ },
+ "comparison": {
+  "hard6_in_L6_v3": false,
+  "labels": {
+   "SURV_PROVED_Q": 4667
+  },
+  "n_L7_v2": 4667,
+  "n_sample": 200,
+  "n_without_hard6_sub": 4667,
+  "sample_content_sha256": "a9f1d9d79e29e1d00c71d336e6d14d2ba4f9447904a91fd517994303f628a312",
+  "szo": 4667
+ },
+ "finished": "2026-11-30 19:24:43",
+ "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "labels": {
+  "SURV_PROVED_Q": 4667
+ },
+ "labels_content_sha256": "3dad98a8d78fa4ebbbb3397d8c62a1883b648ca8a1484d9a5e371c4170120c8c",
+ "level": 7,
+ "n_base": 4667,
+ "n_new": 4667,
+ "new_kills": [],
+ "newlist_content_sha256": "89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8",
+ "red_flags": [],
+ "source": {
+  "base_content_sha256": "89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8",
+  "base_hash_source": "summary7.json",
+  "base_name": "L7.txt",
+  "base_path": "/home/claude/work/Erdos 132/P06/L7.txt",
+  "controls_path": "/home/claude/work/Erdos 132/P05/controls7.txt",
+  "controls_sha256": "a44127ded709be4123fe752904569ee005c9cd0486a9a008e4d7ebd7367b1934",
+  "inputs": {
+   "L7.txt": "89b0f6421788dac3162666d64e3da18a972e1a5685e31da2a1440c08318aa7d8",
+   "kills7.txt.gz": "6824f0e783bea3521ea803c70b485515e2c022552eabb113913f43c0ab5db0fe",
+   "status7.tsv": "d030bf733a14ee25bec2502dacd2c8e879cdebf875bb24dcefb9a06b1785762f"
+  },
+  "level": 7,
+  "summary_path": "/home/claude/work/Erdos 132/P06/summary7.json"
+ },
+ "stage1": {
+  "cap_s": 180.0,
+  "new_constants": [],
+  "results": {
+   "gb_complete": 3
+  },
+  "targets": 3
+ },
+ "stage2": {
+  "budget_s": 300.0,
+  "outcomes": {},
+  "targets": [],
+  "workers": 2
+ },
+ "tsv_content_sha256": "439ef110fbeb804dfd1d0b5c2dd4eed6f204b44b2b65e7a132715be2cd2e2484",
+ "upgrade_tsv_content_sha256": "617461aa30b408d2c4b9436d37077762bbb6b0209a1365e2674dd82ae346846e",
+ "verify": {
+  "n_failed": 0,
+  "n_verified": 0,
+  "result": "PASS"
+ }
+}

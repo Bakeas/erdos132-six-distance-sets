@@ -1,0 +1,28 @@
+  control 001012100323405: CM mod p gb_complete 0.16s (must not be 'kill')
+  control 000012123013301: CM mod p gb_complete 0.01s (must not be 'kill')
+  control 001012130313302: CM mod p gb_complete 0.00s (must not be 'kill')
+  control 001100234524353: CM mod p gb_complete 1.07s (must not be 'kill')
+  control 000001120324333: CM mod p gb_complete 0.01s (must not be 'kill')
+CM probe: 20 sampled kills, Q cap 30 s
+  000011203244525  CM: 23 gens, mod p kill 0.01s, over Q kill 0.04s  | minors: 56 gens, mod p kill 0.02s
+  000012313043140  CM: 23 gens, mod p kill 0.01s, over Q kill 0.00s  | minors: 56 gens, mod p kill 0.01s
+  000012324145143  CM: 23 gens, mod p kill 0.02s, over Q kill 0.10s  | minors: 56 gens, mod p kill 0.02s
+  000112233442503  CM: 23 gens, mod p kill 0.03s, over Q kill 0.59s  | minors: 56 gens, mod p kill 0.02s
+  001012132444433  CM: 23 gens, mod p kill 0.01s, over Q kill 0.01s  | minors: 56 gens, mod p kill 0.01s
+  001012223425153  CM: 23 gens, mod p kill 0.03s, over Q kill 1.42s  | minors: 56 gens, mod p kill 0.02s
+  001012301443345  CM: 23 gens, mod p kill 0.07s, over Q kill 0.26s  | minors: 56 gens, mod p kill 0.03s
+  001012302453523  CM: 23 gens, mod p kill 0.04s, over Q kill 0.05s  | minors: 56 gens, mod p kill 0.01s
+  001012312455442  CM: 22 gens, mod p kill 0.04s, over Q kill 0.10s  | minors: 52 gens, mod p kill 0.01s
+  001012344554330  CM: 22 gens, mod p kill 0.07s, over Q cap_time 30.67s  | minors: 52 gens, mod p kill 0.04s
+  001023102430155  CM: 23 gens, mod p kill 0.06s, over Q kill 0.12s  | minors: 56 gens, mod p kill 0.03s
+  001023122430412  CM: 23 gens, mod p kill 0.02s, over Q kill 0.23s  | minors: 56 gens, mod p kill 0.02s
+  001023145040313  CM: 23 gens, mod p kill 0.07s, over Q cap_time 40.17s  | minors: 56 gens, mod p kill 0.05s
+  001101123443450  CM: 23 gens, mod p kill 0.02s, over Q kill 0.04s  | minors: 56 gens, mod p kill 0.02s
+  001102131245403  CM: 23 gens, mod p kill 0.03s, over Q kill 0.13s  | minors: 56 gens, mod p kill 0.01s
+  001102230243504  CM: 23 gens, mod p kill 0.04s, over Q kill 0.44s  | minors: 56 gens, mod p kill 0.02s
+  001102234125425  CM: 23 gens, mod p kill 0.03s, over Q kill 0.09s  | minors: 56 gens, mod p kill 0.02s
+  001102332454310  CM: 23 gens, mod p kill 0.27s, over Q cap_time 50.41s  | minors: 56 gens, mod p kill 0.13s
+  001112302333425  CM: 23 gens, mod p kill 0.02s, over Q kill 0.08s  | minors: 56 gens, mod p kill 0.02s
+  001123415554203  CM: 23 gens, mod p kill 0.06s, over Q kill 12.12s  | minors: 56 gens, mod p kill 0.03s
+CM over Q reached the constant for 17 of 20 within 30 s; mean time of those 0.93 s
+CM mod p reached 1 for 20 of 20

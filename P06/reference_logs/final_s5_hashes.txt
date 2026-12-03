@@ -1,0 +1,4 @@
+dcb2124529a4d8c0df1e0aed518b3536a6d93e6efaa8e640a32007c567667564  L7.txt  (content SHA-256: uncompressed ASCII text, LF line endings)
+d78c494f3ed7cabfdad3bc57a33d8fe964588b6c354b682d89b2be6e3585d32d  L7_labels.tsv  (content SHA-256: uncompressed ASCII text, LF line endings)
+c85c5a3a7fa1b5d95b187740f3f397afb8660003c337fdd912abfb37366a5f4d  kills7.txt.gz  (content SHA-256: uncompressed ASCII text, LF line endings)
+a295713ad2e351ebd5cb5a1eb39dbdb3fa0c8d76cd3f3f714ea843f8959a2ec7  status7.tsv  (content SHA-256: uncompressed ASCII text, LF line endings)

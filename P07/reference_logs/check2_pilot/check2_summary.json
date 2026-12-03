@@ -1,0 +1,37 @@
+{
+ "certificates": 278,
+ "cpu_seconds": 1.3225811129999998,
+ "design": "A",
+ "lists": {
+  "kills5": {
+   "n": 271,
+   "sha": "730f82188656cfb153b3be9aa1b66b308a0841e5d547fa65d3725db47421b77d"
+  }
+ },
+ "mode": "pilot",
+ "per_source": {
+  "P03 level-5 expanded (cof)": {
+   "bytes": 22409228,
+   "certs": 271,
+   "cpu": 1.2986701789999997,
+   "files": 1,
+   "ok": 271
+  },
+  "P04 full run": {
+   "bytes": 63282,
+   "certs": 7,
+   "cpu": 0.02391093400000001,
+   "files": 8,
+   "ok": 7
+  }
+ },
+ "projection": {
+  "cpu_A": 12.636805062485875,
+  "wall_A_h": 0.0020183785863692716,
+  "wall_B_h": 0.0002783686545761228,
+  "workers": 2
+ },
+ "rejected": [],
+ "result": "PASS",
+ "wall_seconds": 2.3325557708740234
+}

@@ -1,0 +1,12 @@
+{
+ "fails": [],
+ "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "level": 8,
+ "n_failed": 0,
+ "n_new": 1565,
+ "n_verified": 0,
+ "newlist_content_sha256": "23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf",
+ "result": "PASS",
+ "time": "2026-12-01 02:00:41",
+ "verified": []
+}

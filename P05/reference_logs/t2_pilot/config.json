@@ -1,0 +1,25 @@
+{
+ "base_count": 44,
+ "base_list": null,
+ "budget": 300.0,
+ "controls_path": "/home/claude/sbx/Erd\u0151s 132/P03/controls6.txt",
+ "controls_smoke": false,
+ "method_cap": null,
+ "source": {
+  "L6_content_sha256": "67b04452d74ee3972523a7c05a9a62abe281654ebb9aa1c468d4ba559058c8fd",
+  "L6_path": "/home/claude/sbx/Erd\u0151s 132/P04/pilot/L6.txt",
+  "mode": "pilot",
+  "status6_content_sha256": "cc7af6cd8d8e9983abd470a20da858b9af4a0de6020af86ba60d60c536203cce",
+  "summary6": "/home/claude/sbx/Erd\u0151s 132/P04/pilot/summary6.json",
+  "summary6_content_sha256": "ee0d67d8fe33268e51c130c903c99634b66a631075cd743317273f0363a59487"
+ },
+ "stop_if_proper": true,
+ "targets": [
+  "001023114523115"
+ ],
+ "targets_content_sha256": "47a3ede3ab38ee27de97ce65e69b78ddf6d684f393dcbacd98fc66aea6cbbd65",
+ "why": {
+  "001023114523115": "UNDECIDED_E1_CONST"
+ },
+ "workers": 2
+}

@@ -1,0 +1,77 @@
+set	pattern	result	rabinowitsch	seconds	steps	bytes	mod_p	note
+REC	001012133454215	CAP	[["xx", 1, 3]]	160.94	-	-	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001012133454235	CAP	[["xx", 1, 3]]	151.33	-	-	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001012230334511	CAP	[["x", 2]]	150.78	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001012232442513	CAP	[["x", 1]]	150.91	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001012234542312	CERT_VERIFIED	[["x", 1]]	33.49	95	72222819	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001012234542313	CERT_VERIFIED	[["xx", 1, 3]]	69.44	89	8113138	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001012324543131	CERT_VERIFIED	[["x", 1]]	1.18	76	3503653	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023104531211	CERT_VERIFIED	[["x", 3]]	0.54	64	86932	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023104531224	CERT_VERIFIED	[["x1", 2]]	1.80	68	81976	p1 (2^61-1): 1 in the ideal (factors [['x1', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023104534141	CERT_VERIFIED	[["x", 2]]	9.80	77	20186587	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023112443225	CAP	[["x", 1]]	150.41	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114023115	CERT_VERIFIED	[["x", 2]]	0.57	69	188604	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114223115	CERT_VERIFIED	[["x", 1]]	1.81	88	6805578	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114242513	CAP	[["x", 3]]	150.36	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114245213	CAP	[["x", 3]]	151.38	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114245312	CAP	[["x", 1]]	150.05	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114245313	CAP	[["x", 1]]	151.00	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114254110	CERT_VERIFIED	[["x", 1]]	0.29	56	33273	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114345213	CAP	[["x", 1]]	151.63	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114345312	CAP	[["x", 2]]	151.36	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114514213	CERT_VERIFIED	[["x", 3]]	16.61	96	68455000	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114523115	CERT_VERIFIED	[["x", 2]]	0.43	69	73842	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114542213	CERT_VERIFIED	[["x", 3]]	19.91	93	76088227	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114542312	CERT_VERIFIED	[["x", 1]]	0.33	67	286075	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114542313	CERT_VERIFIED	[["x", 1]]	0.21	63	126724	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114542315	CERT_VERIFIED	[["x", 1]]	0.35	85	2530536	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114543312	CERT_VERIFIED	[["x", 2]]	19.93	98	76640931	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023114543512	CAP	[["x", 2]]	150.47	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023114545213	CAP	[["x", 3]]	150.00	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023122443511	CAP	[["x", 1]]	150.69	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023124523114	CERT_VERIFIED	[["x", 2]]	0.45	91	144272	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023124531241	CERT_VERIFIED	[["xx", 1, 3]]	10.92	92	32290998	p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023124543114	CERT_VERIFIED	[["x", 1]]	29.93	109	154881012	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023124543224	CERT_VERIFIED	[["xx", 1, 2]]	147.11	88	33857847	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023132224511	CAP	[["x", 1]]	150.00	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023132442511	CAP	[["x", 1]]	150.03	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023132443511	CAP	[["x", 1]]	150.15	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023134541213	CERT_VERIFIED	[["x", 2]]	53.58	89	12776019	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023145040232	CERT_VERIFIED	[["x", 2]]	16.68	88	67665420	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001023145142113	CERT_VERIFIED	[["x", 3]]	0.51	66	426789	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	
+REC	001023145143113	CERT_VERIFIED	[["x", 1]]	0.13	58	36663	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001023145242131	CERT_VERIFIED	[["x", 1]]	6.31	92	35452483	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001100122341250	CERT_VERIFIED	[["x", 1]]	0.16	56	124107	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001102123435241	CAP	[["x", 5]]	151.22	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 5]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001102134024115	CERT_VERIFIED	[["x", 2]]	0.35	53	243274	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001102134224315	CAP	[["x1", 2]]	169.94	-	-	p1 (2^61-1): 1 in the ideal (factors [['x1', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001102134524110	CERT_VERIFIED	[["x", 2]]	0.16	42	21408	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001102134534112	CERT_VERIFIED	[["x", 2]]	4.64	88	24340485	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001102334545342	CAP	[["xx", 3, 4]]	152.34	-	-	p1 (2^61-1): 1 in the ideal (factors [['xx', 3, 4]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112133234551	CAP	[["x", 1]]	150.75	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112134325341	CAP	[["x", 1]]	150.07	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112134524331	CERT_VERIFIED	[["x", 1]]	7.19	95	36653402	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112134524341	CERT_VERIFIED	[["x", 1]]	9.02	93	40729575	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112233034151	CAP	[["x", 2]]	150.29	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112234543152	CAP	[["x", 1]]	150.80	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112300454401	CERT_VERIFIED	[["x", 1]]	0.06	28	16493	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112323042531	CAP	[["x", 4]]	150.27	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112323045231	CAP	[["x", 4]]	150.07	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001112324543031	CERT_VERIFIED	[["x1", 4]]	2.47	77	1297275	p1 (2^61-1): 1 in the ideal (factors [['x1', 4]]); p2 (2^62-57): 1 in the ideal	
+REC	001112324543232	CERT_VERIFIED	[["x", 1]]	7.22	86	37447034	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112324543322	CERT_VERIFIED	[["x", 1]]	0.38	71	1592214	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112341054245	CERT_VERIFIED	[["x", 1]]	0.29	60	2634915	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001112343453452	CAP	[["x", 2]]	151.01	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001122123425230	CERT_VERIFIED	[["x", 1]]	27.00	91	54159893	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001122134324352	CAP	[["x", 1]]	150.58	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001122334545542	CAP	[["xx", 4, 5]]	209.28	-	-	p1 (2^61-1): 1 in the ideal (factors [['xx', 4, 5]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001123124523141	CERT_VERIFIED	[["xx", 1, 3]]	110.43	96	64960715	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	
+REC	001123145230241	CERT_VERIFIED	[["x1", 1]]	57.02	95	20153992	p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal	
+REC	001123145242131	CERT_VERIFIED	[["x", 1]]	6.72	99	35149600	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	
+REC	001123145243101	CAP	[["x", 4]]	150.00	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001123214524513	CAP	[["x", 1]]	150.15	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001123230231245	CAP	[["x", 3]]	150.00	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001123230241205	CAP	[["x", 3]]	150.30	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001123240140253	CAP	[["x", 2]]	151.02	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001203241543210	CAP	[["x", 2]]	152.25	-	-	p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal	1 in the ideal mod p, but the exact replay over Q did not finish within the cap
+REC	001023145143223	CERT_VERIFIED	[["x", 1]]	9.11	91	44664094	p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal	

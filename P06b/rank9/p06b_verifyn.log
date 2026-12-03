@@ -1,0 +1,68 @@
+========================================================================
+p06b_verifyn.py  (Erdos #132, worker prompt P06b, task T1: independent pass 3 of a level-n run)
+started  : 2026-12-01 02:01:36
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no numpy, no engine code)
+code files (content SHA-256):
+  p06b_verifyn.py    d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p03_cert_check.py  7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p06b_regenn.py     1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06_engine.py      b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py      ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py        cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+========================================================================
+  keep-awake: ON
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+run folder: C:\Users\bakea\Desktop\big money problems\Erdos 132\P06b\rank9  (level 9, mode full)
+  [OK]   C9 content hash a3476bc72fc486e1a3c7baea70a607e758d027dce53835b88a60c37733da6c64 = the hash recorded when the run started
+  [OK]   |C9| = 635 distinct 9-point patterns
+  [OK]   L_8 (L8_v2.txt) content hash = the hash recorded when the run started
+  [OK]   controls9.txt content hash 60802935587a2d61... (the shipped list of level 9)
+  [OK]   157 positive controls read
+
+SELF-TEST of the checker at level 9 (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert9.json present with its recorded content hash
+    genuine (000001001112000223334354443545333215, 285 steps)          -> accepted (ok: chain of 285 steps ends in a nonzero constan)
+    one coefficient in a middle step changed                           -> rejected (inexact division in step 142)
+    divisor of a middle step changed                                   -> rejected (inexact division in step 142)
+    divisor 0 in the last step                                         -> rejected (B = 0 in step 284)
+    a second Rabinowitsch polynomial                                   -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                        -> rejected (factor ['xx', 2, 1] is not a forbidden linear fo)
+    step refers to itself                                              -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 8x8 matrix (column 8)              -> rejected (bad minor index set (0, 1, 8))
+    minor with row indices 8, 9, 10 (outside the matrix)               -> rejected (bad minor index set (8, 9, 10))
+    pattern string with a colour that does not exist                   -> rejected (bad pattern string)
+    the same certificate for its own first 8 points (a 8-point pattern) -> rejected (bad minor index set (0, 1, 7))
+    the last 3 steps removed                                           -> rejected (last step is not a nonzero constant (3 terms))
+    same certificate for the controls pattern 000001010201201021100033445503435450 -> rejected (inexact division in step 69)
+  [OK]   the checker accepts the genuine level-9 certificate and rejects all 12 tampered versions
+
+STORED CERTIFICATES: 32 files in certs9\ (0.000 GB)
+  checking 32 files (0 already checked earlier), 7 worker processes
+  stored certificates: 0 accepted, 0 rejected, check CPU time 0 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   every stored certificate has the content hash recorded when the kill was made (0 compared)
+
+RECIPES (kills whose certificate was not stored): 0
+
+KILL LIST AND L9 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 0   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  L9 = list minus kills: 635   content SHA-256 6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e
+  p06b_rankn's kills9.txt.gz: content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  p06b_rankn's L9.txt       : content SHA-256 6cd4b87064dc3a59056c7b621f84316b36b3ff7812d7faae72829c4e8f28db6e
+  [OK]   kill list: identical content hash
+  [OK]   L9: identical content hash
+
+HEREDITY CHECK: every 8-point sub-pattern of every L9 pattern (canonical form by this file's own exact search) is in L_8
+  635 patterns x 9 sub-patterns checked in 1 s; failures: 0 []
+  [OK]   heredity: all 5715 sub-patterns are in L_8
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 0.9 s
+RESULT: PASS

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "erdos132-six-distance-sets: code, pattern lists, logs and certificates for a computer-assisted replication of the planar six-distance classification"
+type: software
+authors:
+  - family-names: Bakeas
+    given-names: Vasileios
+    affiliation: "Department of Mechanical Engineering, University of Thessaly, Volos, Greece"
+    orcid: "https://orcid.org/0009-0002-9714-9372"
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/Bakeas/erdos132-six-distance-sets"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - few-distance sets
+  - planar six-distance sets
+  - Erdős problem 132
+  - Groebner bases
+  - Nullstellensatz certificates
+  - computer-assisted proof
+abstract: "Independent computer-assisted replication of Theorem 16 of Szöllősi and Östergård (2020): every planar set with at most 6 distances has at most 13 points, and the 13-point ones are the regular 13-gon, the regular 12-gon with its centre and the regular hexagram with its centre, up to similarity. Unrefereed; made with substantial help from AI models (Claude, Anthropic)."
+# doi: add after the Zenodo upload

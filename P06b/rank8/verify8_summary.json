@@ -1,0 +1,21 @@
+{
+ "L_content_sha256": "23fbb9d53de13f0ea04e4e8870e15a32126e8b81d40f6f674056a90a0afe69bf",
+ "cpu_check_s": 0.0,
+ "cpu_regen_s": 0.0,
+ "fails": [],
+ "heredity": "PASS",
+ "kills_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "level": 8,
+ "n_L": 1565,
+ "n_failed": 0,
+ "n_kills": 0,
+ "n_recipe_ok": 0,
+ "n_recipes": 0,
+ "n_stored_ok": 0,
+ "result": "PASS",
+ "selftest_level": 8,
+ "selftest_ok": true,
+ "time": "2026-12-01 01:58:17",
+ "wall_s": 1.0172457695007324,
+ "workers": 7
+}

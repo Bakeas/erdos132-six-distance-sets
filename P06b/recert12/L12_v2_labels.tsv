@@ -1,0 +1,16 @@
+pattern	colours	label	source
+000001010201201021100033445503435450043535401045353410205453431201	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+000001010201201021100100223310203231120303214123030241513230204514	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223310203231120303214123030241520113340033	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+000001010201201021100100223310203231120303214201133400321031430302	5	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223310203231120303214201133400321304133052	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223310203231120303214213041330523413015352	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223310203231120303214234130153524331105532	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223312303024132302044201133403521031430532	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100100223312303024132302044201133403521304133052	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001010201201021100333445533435453343535430345353403435453430430	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+000001010201201100223120303113230241201133035213041355232143502515	6	SURV_PROVED_Q	P06b recertification stage 1: E1 complete basis without a constant (cap 180 s); before: level-12 run, pass 4: proper ideal mod 3 primes; E1 timeout
+000001232423423243520245302332242004324202403423504512042534015023	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+000112121021100345345354435143535410453534012534453021054354320011	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+001012021302314032415034251504352514045352413054534231205544332211	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant
+001102120321304231405324150534251504435251403453524130254534231201	6	SURV_PROVED_Q	level-12 run, pass 4b: E1 complete basis without a constant

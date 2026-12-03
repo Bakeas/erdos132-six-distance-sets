@@ -1,0 +1,63 @@
+
+====================================================================================================
+log started 2026-12-03 01:26:02
+p07_cm.py  (Erdos #132, P07 T3: the Cayley-Menger second path) mode go
+  AI-generated code (Claude, Anthropic); not reviewed by a human.
+  time 2026-12-03 01:26:02
+  python 3.12.16 on Windows-10-10.0.19045-SP0 (AMD64)
+  executable C:\Users\bakea\anaconda3\envs\c7\python.exe
+  python-flint  0.9.0
+  sympy         1.14.0
+  mpmath        1.3.0
+  numpy         2.5.4
+  psutil        7.2.2
+  zlib 1.3.2 (runtime 1.3.2)
+  cpu_count 8
+  code p07_cm.py                    content SHA-256 b4b4856e2fb60712c583649e1538a22aa9bb6fe623c405a4e1b10f01ee342f23
+  code p07_cm_engine.py             content SHA-256 aba4d0a0788851c0500096ddc32f324949c36661a25ac1c09e9bdd3b568c7041
+  code p07_cm_check.py              content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+  code p07_util.py                  content SHA-256 8865d4f5a8c02004046ba9f890fa0c6fcf24d9db59cc7591d42f90dca967a35e
+  [OK  ] level-6 sample: ..\P05\analysis6\second_path_sample200.txt, content SHA-256 = a7e30fe8...b71d (prompt)
+  [OK  ] level-7 sample: ..\P06\recert7\second_path_sample200_L7.txt, content SHA-256 = a9f1d9d7...a312 (prompt)
+  [OK  ] recertified level-6 kills: ..\P05\recert6\kills6_add.txt, content cac7ac287c23694b7708a0845f2733819969e37548f4b57e3ec76c1aabe8be10 = cac7ac28...be10 (prompt)
+  [OK  ] ..\P06\recert6b\kills6_add_b.txt = [001023145143223] (prompt)
+targets: REC 76, L6S 200, L7S 200; controls: 80; cap 90 s per target (REC: 240 s); 7 workers
+already done: 0; to do: 556
+  [01:30] 9 / 556, elapsed 4.0 min, ETA 4.06 h
+  [01:34] 24 / 556, elapsed 8.0 min, ETA 2.96 h
+  [01:36] 40 / 556, elapsed 10.1 min, ETA 2.18 h
+  [01:38] 44 / 556, elapsed 12.2 min, ETA 2.36 h
+  [01:40] 52 / 556, elapsed 14.3 min, ETA 2.32 h
+  [01:42] 60 / 556, elapsed 16.5 min, ETA 2.28 h
+  [01:44] 66 / 556, elapsed 18.6 min, ETA 2.30 h
+  [01:46] 69 / 556, elapsed 20.7 min, ETA 2.43 h
+  [01:48] 96 / 556, elapsed 22.7 min, ETA 108.7 min
+  [01:50] 180 / 556, elapsed 24.7 min, ETA 51.6 min
+  [01:53] 207 / 556, elapsed 27.0 min, ETA 45.5 min
+  [01:55] 259 / 556, elapsed 29.0 min, ETA 33.2 min
+  [01:57] 406 / 556, elapsed 31.4 min, ETA 11.6 min
+  [01:59] 515 / 556, elapsed 33.4 min, ETA 2.7 min
+
+CHECK: p07_cm_check.py on every certificate (separate processes, standard library only)
+  cm_certs_0.jsonl.gz: RESULT: PASS
+  cm_certs_1.jsonl.gz: RESULT: PASS
+  cm_certs_2.jsonl.gz: RESULT: PASS
+  cm_certs_3.jsonl.gz: RESULT: PASS
+  cm_certs_4.jsonl.gz: RESULT: PASS
+  cm_certs_5.jsonl.gz: RESULT: PASS
+  cm_certs_6.jsonl.gz: RESULT: PASS
+
+RESULTS PER SET
+  REC  {'CAP': 35, 'CERT_VERIFIED': 41}
+  L6S  {'CERT_VERIFIED': 176, 'CAP': 24}
+  L7S  {'CERT_VERIFIED': 193, 'CAP': 7}
+  CTL  {'MODP_COMPLETE': 80}
+  time per target: median 0.81 s, max 269.4 s, total 14190 CPU s
+  REC: 41 of 76 targets re-certified in the CM formulation; without a certificate: [('001012133454215', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal"), ('001012133454235', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 3]]); p2 (2^62-57): 1 in the ideal"), ('001012230334511', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal"), ('001012232442513', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023112443225', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023114242513', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal"), ('001023114245213', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 3]]); p2 (2^62-57): 1 in the ideal"), ('001023114245312', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023114245313', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023114345213', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal")]
+  L6S: 176 of 200 targets re-certified in the CM formulation; without a certificate: [('000011102343125', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 2]]); p2 (2^62-57): 1 in the ideal"), ('000012034514325', 'CAP', 'p1 (2^61-1): full product: one; p2 (2^62-57): 1 in the ideal'), ('000012113320450', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['xx', 1, 4]]); p2 (2^62-57): 1 in the ideal"), ('000012123345155', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x1', 3]]); p2 (2^62-57): 1 in the ideal"), ('000112134254353', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 4]]); p2 (2^62-57): 1 in the ideal"), ('001012032453514', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001012132445105', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['xx', 3, 5]]); p2 (2^62-57): 1 in the ideal"), ('001012320442435', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x1', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023112435424', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal"), ('001023122423450', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal")]
+  L7S: 193 of 200 targets re-certified in the CM formulation; without a certificate: [('001012021312345132542', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001012021314523154322', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001012021323415243515', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001023032112435153425', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 1]]); p2 (2^62-57): 1 in the ideal"), ('001102113323450325401', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 5]]); p2 (2^62-57): 1 in the ideal"), ('001102120323415243515', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x1', 5]]); p2 (2^62-57): 1 in the ideal"), ('001102134031044335522', 'CAP', "p1 (2^61-1): 1 in the ideal (factors [['x', 2]]); p2 (2^62-57): 1 in the ideal")]
+  [OK  ] no control (of 80) has a CM certificate; mod p: {'p1 (2^61-1): full product: complete; p2 (2^62-57): full product: complete': 80}
+  [OK  ] no red flag
+  [OK  ] every certificate found was accepted by p07_cm_check.py
+Total runtime 41.1 min
+RESULT: PASS

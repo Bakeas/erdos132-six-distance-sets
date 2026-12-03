@@ -1,0 +1,41 @@
+========================================================================
+p05_verify_recert.py  (Erdos #132, worker prompt P05, task T2: independent re-check)
+started  : 2026-11-28 21:25:06
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+uses only: the Python standard library + p03_cert_check.py
+  p05_verify_recert.py   content SHA-256 f921277856925261d461481f6b1b458e59ef1d9408308314166d2fc1ac096345
+  p03_cert_check.py      content SHA-256 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+========================================================================
+  [OK]   p03_cert_check.py is the unchanged P03 checker
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+  [OK]   fixture selftest_cert6.json present with the expected content hash
+    genuine                                                 -> accepted (ok: chain of 215 steps ends in a nonzero constant)
+    one coefficient changed                                 -> rejected (inexact division in step 113)
+    divisor 0 in the last step                              -> rejected (B = 0 in step 214)
+    a second Rabinowitsch polynomial                        -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)             -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    a step refers to itself                                 -> rejected (bad reference ['e', 3] in step 3)
+    the same certificate for the planar control 000001010203435 -> rejected (inexact division in step 55)
+    the last 3 steps removed                                -> rejected (last step is not a nonzero constant (18 terms))
+  [OK]   the checker accepts the genuine certificate and rejects all 7 tampered versions
+  [OK]   base_L6.txt content hash = the L6 hash recorded at the start
+  [OK]   the L6 hash recorded at the start = L6_content_sha256 in /home/claude/sbx/Erdős 132/P04/pilot/summary6.json
+  [OK]   every target is in the base list
+
+CERTIFICATES: 1 files in certs\
+  001023114523115  verified  3.2 s
+  [OK]   every certificate reported as accepted by the engine has a file (0 missing)
+  [OK]   no positive control has a verified certificate
+
+LISTS (recomputed here)
+  new kills: 1   content SHA-256 47a3ede3ab38ee27de97ce65e69b78ddf6d684f393dcbacd98fc66aea6cbbd65
+  L6_v2    : 43   content SHA-256 730e1e76974aed4cd66ac54585bdc837d46bd41d74db10567fba897dda1c571a
+  [OK]   kills6_add.txt of p05_recertify.py: content hash 47a3ede3ab38ee27de97ce65e69b78ddf6d684f393dcbacd98fc66aea6cbbd65 = recomputed
+  [OK]   L6_v2.txt of p05_recertify.py: content hash 730e1e76974aed4cd66ac54585bdc837d46bd41d74db10567fba897dda1c571a = recomputed
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 3.4 s
+RESULT: PASS

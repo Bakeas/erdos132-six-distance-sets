@@ -1,0 +1,99 @@
+========================================================================
+p06_gen_check.py --t1  (Erdos #132, worker prompt P06a)
+started  : 2026-11-30 13:33:03
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+python-flint : 0.9.0
+numpy        : 2.5.4
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+CPU threads (os.cpu_count): 8
+code files (content SHA-256 = LF-normalised text):
+  p06_util.py            470fac9817d408acf112932d7c7fab597212c2b3a8be2af5d149e8d0bbc626ac
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p06_gen_check.py       d4cc52876fefbf682ba9c8ff05e8586ec84c09bfad6d3474ee2a90383d53800a
+  p06_recertify.py       48b4ba0685e4be32a4d95bd64c2dcf7eb572879980923cbf2419f634a5967dc7
+  p06_verify_recert.py   b1421f7730ecc37724d3cab7ad355b078e0cbfb3d6a6055f540b176f6caed5d9
+  p06_rank7.py           7163fd14c22932a6de39004d7f2f92dc7482da382da6aeca579c61193591d7c9
+  p06_verify7.py         c3badec8f5310c92001beba2e97bc4f4d1d2e2dead7354568672e107e24d086d
+  p06_regen7.py          4b55a25738bd89926ad7145c7a6950dcf0088786bd893404a412bc35e112814f
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p05_gen.py             3d2ec0c84361d08a40fe98d167b7963870df1c01d7d2afff4180a30aba649d2c   (C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\p05_gen.py)
+  p05_gen_ref.py         036135393cb81a7c829b983c5ce7313adf4be7ea5e9a7fcac18ed24543e5ff0c   (C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\p05_gen_ref.py)
+  p05_util.py            79e200245e13974e284819a112865617e622db422013f6861322a2c015439092   (C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\p05_util.py)
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  [OK]   ..\P05\p05_gen.py is the unchanged P05 file (3d2ec0c84361d08a...)
+  [OK]   ..\P05\p05_gen_ref.py is the unchanged P05 file (036135393cb81a7c...)
+  [OK]   ..\P05\p05_util.py is the unchanged P05 file (79e200245e13974e...)
+  [OK]   ..\P05\p05_engine.py is the unchanged P05 file (ee04d663e4044c46...)
+  [OK]   ..\P05\p03_core.py is the unchanged P05 file (cba8a4e752f4f11b...)
+  [OK]   ..\P05\p03_cert_check.py is the unchanged P05 file (7eec832455d083dd...)
+  keep-awake: ON (Windows will not sleep while this job runs; the screen may turn off)
+
+T1: C7 from recert6b\L6_v3.txt with the unchanged ..\P05\p05_gen.py
+  [OK]   L6_v3.txt (content SHA-256 171fd4dc16a364c727d476a9dd82e8a9190c76b61908ee11bce789b4daf39b67) is the list recomputed by the engine-free re-check of T0(b)
+  [OK]   ..\P05\controls7.txt content hash a44127de...1934
+  running: C:\Users\bakea\anaconda3\envs\c7\python.exe "C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\p05_gen.py" --input "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06\recert6b\L6_v3.txt" --out "C:\Users\bakea\Desktop\big money problems\Erdos 132\P06\gen7" --controls "C:\Users\bakea\Desktop\big money problems\Erdos 132\P05\controls7.txt" --workers 7 --ram-gb 7.0
+  p05_gen.py finished in 22 s with exit code 0
+  [OK]   p05_gen.py ended with RESULT: PASS (exit code 0; its own log is p05_gen.log in the output folder)
+
+  RESULT OF T1 (numbers only; how to read them: P06a_report.md, T1)
+  |L6_v3| = 20229;  |C7| = 14732   (SzO Table 9, #CGM at n = 7: 14,732; difference +0)
+  C7.txt.gz content SHA-256 9c243f8f115d48c7b9868f1e428039f5aee75c7fe0b0f169f9d443e7b0cc496c   (local .gz file hash 24364b55abb35a070b5a527db9b6b42e6fee1cfcdb8b494f0605f01e5fd57647, not comparable across machines)
+  pattern lines only (without the 3 header lines): content SHA-256 17b441740dddf7cd345eecb602b5a42f914f1c555fe67723c28d8f56f8c2a781
+  sandbox reference (P06a_report.md): pattern lines 17b441740dddf7cd... -> SAME; whole file for this L6_v3: 9c243f8f115d48c7... -> SAME
+  by number of colours: {3: 2, 4: 35, 5: 392, 6: 14303}
+  [OK]   all 350 controls7 are in C7
+  parents: 20229; with at least one child: 5393; with none: 14836; max children 86
+  distribution (children: parents): {0: 14836, 1: 2449, 2: 931, 3: 666, 4: 576, 5: 339, 6: 128, 7: 69, 8: 37, 9: 32, 10: 26, 11: 20, 12: 19, 13: 20, 14: 19, 15: 14, 16: 4, 17: 6, 18: 4, 19: 3, 20: 7, 21: 7, 22: 1, 23: 1, 25: 4, 26: 1, 27: 1, 29: 1, 31: 1, 32: 2, 35: 1, 36: 1, 37: 1, 47: 1, 86: 1}
+  the 10 parents with most children: 000012120313221:86, 000012132214301:47, 001102120321304:37, 000012132223403:36, 000012023012042:35, 000001010201201:32, 001012130413402:32, 000001123412433:31, 000012120321314:29, 001023102420453:27
+  pruning statistics (rows kept after each entry of the new column; tie checks): {'candidates_complete': 16753, 'children': 14732, 'parents_with_automorphisms': 666, 'rows_level1': 121256, 'rows_level2': 727071, 'rows_level3': 4360587, 'rows_level4': 26114806, 'rows_level5': 122694541, 'rows_level6': 14024545, 'tie_checks': 8286}
+  C7 patterns with 001023145143223 as a 6-point sub-pattern: 0 []
+  keep-awake: released
+RESULT: PASS

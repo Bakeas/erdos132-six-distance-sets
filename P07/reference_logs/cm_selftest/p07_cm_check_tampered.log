@@ -1,0 +1,52 @@
+p07_cm_check.py  (Erdos #132, P07 T3: checker for Cayley-Menger certificates); python 3.13.18
+  own content SHA-256 9df078944f406d4f37675e8baf79e032281975c134135aad8597761dd80426a6
+000001023435440  REJECTED    0.01 s  inexact division in step 21
+000001023435440  REJECTED    0.01 s  inexact division in step 21
+000001023435440  REJECTED    0.01 s  B = 0 in step 42
+000001023435440  REJECTED    0.01 s  more than one Rabinowitsch polynomial
+000001023435440  REJECTED    0.01 s  factor ['xx', 2, 1] not allowed
+000001023435440  REJECTED    0.01 s  bad reference ['e', 1] in step 1
+000001023435440  REJECTED    0.00 s  bad CM index set [0, 1, 5]
+000001023435440  REJECTED    0.00 s  bad CM index set [0, 1]
+000001023435440  REJECTED    0.00 s  bad CM index set [2, 1, 0]
+000001023435446  REJECTED    0.00 s  bad pattern string
+0000010234  REJECTED    0.00 s  bad CM index set [0, 1, 4]
+000001023435440  REJECTED    0.01 s  the last step is not a nonzero constant
+000001023435440  REJECTED    0.01 s  inexact division in step 0
+000001023435440  REJECTED    0.00 s  no generators or steps
+000001023435440  REJECTED    0.00 s  not a cm-chain certificate
+000001010203435  REJECTED    0.17 s  inexact division in step 35
+001023114542313  REJECTED    0.01 s  inexact division in step 31
+001023114542313  REJECTED    0.01 s  inexact division in step 31
+001023114542313  REJECTED    0.02 s  B = 0 in step 62
+001023114542313  REJECTED    0.01 s  more than one Rabinowitsch polynomial
+001023114542313  REJECTED    0.01 s  factor ['xx', 2, 1] not allowed
+001023114542313  REJECTED    0.01 s  bad reference ['e', 1] in step 1
+001023114542313  REJECTED    0.00 s  bad CM index set [0, 1, 5]
+001023114542313  REJECTED    0.00 s  bad CM index set [0, 1]
+001023114542313  REJECTED    0.00 s  bad CM index set [2, 1, 0]
+001023114542316  REJECTED    0.00 s  bad pattern string
+0010231145  REJECTED    0.00 s  bad CM index set [0, 1, 4]
+001023114542313  REJECTED    0.02 s  the last step is not a nonzero constant
+001023114542313  REJECTED    0.01 s  inexact division in step 0
+001023114542313  REJECTED    0.00 s  no generators or steps
+001023114542313  REJECTED    0.00 s  not a cm-chain certificate
+000001010203435  REJECTED    0.28 s  inexact division in step 55
+000001010231415341512  REJECTED    0.04 s  inexact division in step 22
+000001010231415341512  REJECTED    0.04 s  inexact division in step 22
+000001010231415341512  REJECTED    0.05 s  B = 0 in step 43
+000001010231415341512  REJECTED    0.04 s  more than one Rabinowitsch polynomial
+000001010231415341512  REJECTED    0.04 s  factor ['xx', 2, 1] not allowed
+000001010231415341512  REJECTED    0.04 s  bad reference ['e', 1] in step 1
+000001010231415341512  REJECTED    0.00 s  bad CM index set [0, 1, 6]
+000001010231415341512  REJECTED    0.00 s  bad CM index set [0, 1]
+000001010231415341512  REJECTED    0.00 s  bad CM index set [2, 1, 0]
+000001010231415341516  REJECTED    0.00 s  bad pattern string
+000001010231415  REJECTED    0.00 s  bad CM index set [0, 1, 5]
+000001010231415341512  REJECTED    0.04 s  the last step is not a nonzero constant
+000001010231415341512  REJECTED    0.04 s  inexact division in step 0
+000001010231415341512  REJECTED    0.00 s  no generators or steps
+000001010231415341512  REJECTED    0.00 s  not a cm-chain certificate
+000001010201201033445  REJECTED    0.03 s  inexact division in step 14
+accepted 0 of 48; SHA-256 of the sorted list of accepted patterns: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+RESULT: FAIL 48 rejected

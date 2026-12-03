@@ -1,0 +1,4 @@
+pattern	colours	label_before	E1_status	E1_time_s	label_after	source_after
+001023100411404204530	6	SURV_3PRIMES	gb_complete	32.94	SURV_PROVED_Q	P06 T3 stage 1: E1 complete basis without a constant (cap 180 s); before: P06 level-7 run, pass 4: proper ideal mod 3 primes; E1 timeout
+001023103414400452154	6	SURV_3PRIMES	gb_complete	38.71	SURV_PROVED_Q	P06 T3 stage 1: E1 complete basis without a constant (cap 180 s); before: P06 level-7 run, pass 4: proper ideal mod 3 primes; E1 timeout
+001102120034534354431	6	SURV_3PRIMES	gb_complete	67.48	SURV_PROVED_Q	P06 T3 stage 1: E1 complete basis without a constant (cap 180 s); before: P06 level-7 run, pass 4: proper ideal mod 3 primes; E1 timeout

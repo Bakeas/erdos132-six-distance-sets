@@ -1,0 +1,163 @@
+========================================================================
+p04_verify6.py  (Erdos #132, worker prompt P04, task T2: independent pass 3)
+started  : 2026-11-29 12:51:12
+Python   : 3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+Platform : Windows-10-10.0.19045-SP0
+zlib     : ZLIB_VERSION 1.3.2, ZLIB_RUNTIME_VERSION 1.3.2
+uses only: the Python standard library + p03_cert_check.py (no python-flint, no engine code)
+code files (content SHA-256 / file SHA-256):
+  p04_verify6.py     content c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0  file c30a8180a4984fb3ffcce92093f157918453fb1fdb523ea5a730165a1342ddc0
+  p03_cert_check.py  content 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11  file 7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+  p04_regen6.py      content 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f  file 7c512c3a8bfdebe9ecec97e18a9dc1fe8d4080352b1bf74d1f390394f0c1623f
+  p04_engine.py      content ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e  file ffe06c65f4e9c1dfce460c06c54401a92ede4ea251d34b83818254bf27f4719e
+  p03_core.py        content cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9  file cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+package list (conda list -p C:\Users\bakea\anaconda3\envs\c7):
+  | # packages in environment at C:\Users\bakea\anaconda3\envs\c7:
+  | #
+  | # Name                     Version          Build            Channel
+  | bzip2                      1.0.8            h2bbff1b_6
+  | ca-certificates            2026.10.20       haa95532_0
+  | cffi                       2.1.1            pypi_0           pypi
+  | clarabel                   0.11.1           pypi_0           pypi
+  | cloudpickle                3.1.3            pypi_0           pypi
+  | cvxpy                      1.9.3            pypi_0           pypi
+  | highspy                    1.16.0           pypi_0           pypi
+  | jinja2                     3.1.6            pypi_0           pypi
+  | joblib                     1.6.0            pypi_0           pypi
+  | libexpat                   2.9.0            hd7fb8db_0
+  | libffi                     3.4.8            h42d73b9_3
+  | libzlib                    1.3.2            h1c6eee0_0
+  | markupsafe                 3.0.4            pypi_0           pypi
+  | mpmath                     1.3.0            pypi_0           pypi
+  | numpy                      2.5.4            pypi_0           pypi
+  | openssl                    3.5.9            hbb43b14_0
+  | osqp                       1.1.3            pypi_0           pypi
+  | packaging                  26.3             py312haa95532_0
+  | pip                        26.2.2           pyhc872135_0
+  | psutil                     7.2.2            pypi_0           pypi
+  | pycparser                  3.12             pypi_0           pypi
+  | python                     3.12.16          hd7b1df3_0
+  | python-flint               0.9.0            pypi_0           pypi
+  | qdldl                      0.1.9.post1      pypi_0           pypi
+  | scipy                      1.18.1           pypi_0           pypi
+  | scs                        3.3.2            pypi_0           pypi
+  | setuptools                 84.0.0           py312haa95532_0
+  | sparsediffpy               0.6.1            pypi_0           pypi
+  | sqlite                     3.53.4           hee5a0db_0
+  | sympy                      1.14.0           pypi_0           pypi
+  | tk                         8.6.15           hf199647_0
+  | tzdata                     2026c            he532380_0
+  | ucrt                       10.0.22621.0     haa95532_0
+  | vc                         14.3             h2df5915_12
+  | vc14_runtime               14.44.35208      h4927774_12
+  | vs2015_runtime             14.44.35208      ha6b5a95_12
+  | wheel                      0.48.0           py312haa95532_0
+  | xz                         5.8.4            hb851c79_0
+  | zlib                       1.3.2            h1c6eee0_0
+========================================================================
+  keep-awake: ON
+
+run folder: C:\Users\bakea\Desktop\big money problems\Erdős 132\P04  (mode full)
+  C6.txt.gz: content SHA-256 8f8e837962dae215cd9faecc5e96b69b1794e85b35f06f78690f08ac35010aba  (local file hash cb69dd7b9fcdb3ad2b62340d2a65b43c4348fdda350f8c79b875366f69a58802)
+  [OK]   C6 content hash is the expected 8f8e8379...0aba
+  [OK]   |C6| = 537,230 distinct patterns
+  [OK]   341 positive controls read
+
+STORED CERTIFICATES: 1146 files in certs6\ (49.796 GB)
+
+SELF-TEST of the checker (tampered certificates must be rejected)
+    genuine (000001123433225, 80 steps)                        -> accepted (ok: chain of 80 steps ends in a nonzero constant)
+    one coefficient in a middle step changed                   -> rejected (inexact division in step 45)
+    divisor of a middle step changed                           -> rejected (inexact division in step 40)
+    divisor 0 in the last step                                 -> rejected (B = 0 in step 79)
+    a second Rabinowitsch polynomial                           -> rejected (more than one Rabinowitsch polynomial)
+    Rabinowitsch factor 'x2 - x1' (not allowed)                -> rejected (factor ['xx', 2, 1] is not a forbidden linear form)
+    step refers to itself                                      -> rejected (bad reference ['e', 3] in step 3)
+    minor with an index outside the 5x5 matrix                 -> rejected (bad minor index set (0, 1, 5))
+    pattern string with a colour that does not exist           -> rejected (bad pattern string)
+    same certificate for exact planar control 000001010203435  -> rejected (inexact division in step 53)
+  [OK]   the checker accepts the genuine certificate and rejects all 9 tampered versions
+
+  checking 1146 files (0 already checked earlier), 7 worker processes
+  [12:53 pass3] 15 / 1146 files, 124 s, ETA 155 min
+  [12:55 pass3] 35 / 1146 files, 253 s, ETA 134 min
+  [12:57 pass3] 56 / 1146 files, 375 s, ETA 122 min
+  [12:59 pass3] 77 / 1146 files, 499 s, ETA 115 min
+  [13:01 pass3] 97 / 1146 files, 623 s, ETA 112 min
+  [13:03 pass3] 119 / 1146 files, 747 s, ETA 107 min
+  [13:05 pass3] 138 / 1146 files, 867 s, ETA 106 min
+  [13:07 pass3] 159 / 1146 files, 994 s, ETA 103 min
+  [13:10 pass3] 181 / 1146 files, 1127 s, ETA 100 min
+  [13:12 pass3] 203 / 1146 files, 1255 s, ETA 97 min
+  [13:14 pass3] 222 / 1146 files, 1378 s, ETA 96 min
+  [13:16 pass3] 241 / 1146 files, 1509 s, ETA 94 min
+  [13:18 pass3] 261 / 1146 files, 1631 s, ETA 92 min
+  [13:20 pass3] 281 / 1146 files, 1765 s, ETA 91 min
+  [13:22 pass3] 302 / 1146 files, 1897 s, ETA 88 min
+  [13:24 pass3] 322 / 1146 files, 2024 s, ETA 86 min
+  [13:27 pass3] 341 / 1146 files, 2149 s, ETA 85 min
+  [13:29 pass3] 361 / 1146 files, 2270 s, ETA 82 min
+  [13:31 pass3] 381 / 1146 files, 2403 s, ETA 80 min
+  [13:33 pass3] 400 / 1146 files, 2525 s, ETA 78 min
+  [13:35 pass3] 418 / 1146 files, 2646 s, ETA 77 min
+  [13:37 pass3] 437 / 1146 files, 2767 s, ETA 75 min
+  [13:39 pass3] 457 / 1146 files, 2897 s, ETA 73 min
+  [13:41 pass3] 478 / 1146 files, 3022 s, ETA 70 min
+  [13:43 pass3] 497 / 1146 files, 3150 s, ETA 69 min
+  [13:45 pass3] 517 / 1146 files, 3284 s, ETA 67 min
+  [13:48 pass3] 538 / 1146 files, 3407 s, ETA 64 min
+  [13:50 pass3] 558 / 1146 files, 3527 s, ETA 62 min
+  [13:52 pass3] 576 / 1146 files, 3649 s, ETA 60 min
+  [13:54 pass3] 595 / 1146 files, 3770 s, ETA 58 min
+  [13:56 pass3] 613 / 1146 files, 3890 s, ETA 56 min
+  [13:58 pass3] 633 / 1146 files, 4023 s, ETA 54 min
+  [14:00 pass3] 653 / 1146 files, 4150 s, ETA 52 min
+  [14:02 pass3] 674 / 1146 files, 4278 s, ETA 50 min
+  [14:04 pass3] 693 / 1146 files, 4399 s, ETA 48 min
+  [14:06 pass3] 712 / 1146 files, 4530 s, ETA 46 min
+  [14:08 pass3] 730 / 1146 files, 4651 s, ETA 44 min
+  [14:10 pass3] 750 / 1146 files, 4771 s, ETA 42 min
+  [14:13 pass3] 771 / 1146 files, 4911 s, ETA 40 min
+  [14:15 pass3] 792 / 1146 files, 5044 s, ETA 38 min
+  [14:17 pass3] 812 / 1146 files, 5174 s, ETA 35 min
+  [14:19 pass3] 833 / 1146 files, 5307 s, ETA 33 min
+  [14:21 pass3] 852 / 1146 files, 5435 s, ETA 31 min
+  [14:23 pass3] 872 / 1146 files, 5560 s, ETA 29 min
+  [14:25 pass3] 892 / 1146 files, 5682 s, ETA 27 min
+  [14:28 pass3] 912 / 1146 files, 5807 s, ETA 25 min
+  [14:30 pass3] 932 / 1146 files, 5930 s, ETA 23 min
+  [14:32 pass3] 950 / 1146 files, 6054 s, ETA 21 min
+  [14:34 pass3] 972 / 1146 files, 6174 s, ETA 18 min
+  [14:36 pass3] 991 / 1146 files, 6296 s, ETA 16 min
+  [14:38 pass3] 1012 / 1146 files, 6422 s, ETA 14 min
+  [14:40 pass3] 1032 / 1146 files, 6544 s, ETA 12 min
+  [14:42 pass3] 1050 / 1146 files, 6667 s, ETA 10 min
+  [14:44 pass3] 1072 / 1146 files, 6808 s, ETA 8 min
+  [14:47 pass3] 1084 / 1146 files, 6980 s, ETA 7 min
+  [14:49 pass3] 1095 / 1146 files, 7109 s, ETA 6 min
+  [14:52 pass3] 1104 / 1146 files, 7257 s, ETA 5 min
+  [14:54 pass3] 1114 / 1146 files, 7384 s, ETA 4 min
+  [14:56 pass3] 1123 / 1146 files, 7506 s, ETA 3 min
+  [14:58 pass3] 1131 / 1146 files, 7638 s, ETA 2 min
+  [15:00 pass3] 1138 / 1146 files, 7762 s, ETA 1 min
+  stored certificates: 516925 accepted, 0 rejected, check CPU time 53902 s
+  [OK]   every stored certificate is accepted by the checker
+  [OK]   no pattern has two stored certificates
+  [OK]   every stored certificate has the content hash recorded when the kill was made (516925 compared)
+
+RECIPES (kills whose certificate was not stored): 0
+
+KILL LIST AND L6 (recomputed here)
+  [OK]   every verified kill is a pattern of the list (0 outside)
+  [OK]   no pattern is killed twice
+  [OK]   no positive control has a verified kill
+  verified kills: 516925   content SHA-256 5f5241b8700698a15877aebbeb439653b6e29f8688f8422e943a488757319b9e
+  L6 = list minus kills: 20305   content SHA-256 fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b
+  p04_rank6's kills6.txt.gz: content SHA-256 5f5241b8700698a15877aebbeb439653b6e29f8688f8422e943a488757319b9e (local file hash 9cf5bff4be5c981ecf99fc8b0b0548d7a340041606f0233d1c62a13a67dde2d0)
+  p04_rank6's L6.txt       : content SHA-256 fcf7d77544a7336abff991efe5367193539b59aa9115678afa96d839ae988d2b
+  [OK]   kill list: identical content hash
+  [OK]   L6: identical content hash
+  [OK]   no engine module was loaded by this program (none)
+
+Total runtime: 7858.3 s
+RESULT: PASS

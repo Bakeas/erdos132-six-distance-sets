@@ -1,0 +1,47 @@
+{
+ "base_count": 13,
+ "base_list": null,
+ "budget": 300.0,
+ "controls_path": "/home/claude/sbx/Erd\u0151s 132/P03/controls6.txt",
+ "controls_smoke": false,
+ "method_cap": null,
+ "source": {
+  "L6_content_sha256": "a6a76ca3333724814979aed35bc8af9b0afe79218ffe8fdcba98d61c6259ef9b",
+  "L6_path": null,
+  "mode": "test",
+  "targets_file": "/home/claude/sbx/t2_bench_targets.txt"
+ },
+ "stop_if_proper": true,
+ "targets": [
+  "001012113452130",
+  "001012130445322",
+  "001102134532551",
+  "001102232452431",
+  "001102340035242",
+  "001112203343152",
+  "001112203345340",
+  "001112234543505",
+  "001112324454230",
+  "001122134325451",
+  "001122134342350",
+  "001123234142504",
+  "001203230145533"
+ ],
+ "targets_content_sha256": "a6a76ca3333724814979aed35bc8af9b0afe79218ffe8fdcba98d61c6259ef9b",
+ "why": {
+  "001012113452130": "TEST",
+  "001012130445322": "TEST",
+  "001102134532551": "TEST",
+  "001102232452431": "TEST",
+  "001102340035242": "TEST",
+  "001112203343152": "TEST",
+  "001112203345340": "TEST",
+  "001112234543505": "TEST",
+  "001112324454230": "TEST",
+  "001122134325451": "TEST",
+  "001122134342350": "TEST",
+  "001123234142504": "TEST",
+  "001203230145533": "TEST"
+ },
+ "workers": 2
+}

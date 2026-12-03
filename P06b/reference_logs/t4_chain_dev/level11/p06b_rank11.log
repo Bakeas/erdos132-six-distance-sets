@@ -1,0 +1,328 @@
+========================================================================
+p06b_rankn.py --level 11  (Erdos #132, worker prompt P06b, task T1)  mode: FULL RUN
+started  : 2026-11-30 20:12:39
+Python   : 3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]
+Platform : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+python-flint : 0.9.0
+numpy        : 2.5.3
+psutil       : 7.2.2
+sympy        : 1.14.0
+zlib     : ZLIB_VERSION 1.3, ZLIB_RUNTIME_VERSION 1.3.1.zlib-ng
+CPU threads (os.cpu_count): 2
+code files (content SHA-256 = LF-normalised text):
+  p06b_util.py           9af33d7a7f276cd0d01824d55ed248ad331d8e9b0aa74fdd308e73ee9b35a312
+  p06b_rankn.py          2c1e9744570ae1fff028f874122e2626c8c34d11edae2c980e5887870b6eb99a
+  p06b_verifyn.py        d3dc1daf8a7934004b9e0b875fe1ab4dbfbfe2a9c66592b0e0ceb6db79b91516
+  p06b_regenn.py         1517dce90d59ceb620ec937788a0461d1b811c31253552e01e7a9e4b7e8b97b5
+  p06b_recertify.py      d7af9dcf0312b7d43e123b315854afdd866f1ae2fcc5e781433a67191049d139
+  p06b_verify_recert.py  8286157f14eea1d014718997c7a863f426022130ca0910cc39e48b286adbc5cf
+  p06b_gen.py            a39d859914d71c899d6d1de1f862d4a04ef22ea6d5c47456ae025129be4206b7
+  p06b_chain.py          ef23b3156d7c7d222f79c465d1278c48f70a2a86d6132f75b995dab4ef45e0f8
+  p06b_controls.py       4fd2d9f987eeee87702b1b6fcad8f318adaa146561eb830880a276d2794c99f8
+  p06b_checker_tests.py  7c92ec854444449c14be2e963c448ef5c66b5464d45233baefe9a4bdba8f349b
+  p06_engine.py          b866af7ea5c4dfe084723760a334c36124d507fa084887f1e4518ab276d4ab29
+  p05_engine.py          ee04d663e4044c46566e55555e8bac4810991421f17377f7464e30b685b44874
+  p03_core.py            cba8a4e752f4f11bfe355bf609d324e19419d6c78e3c09eb889f15d8c90205d9
+  p03_cert_check.py      7eec832455d083ddfc733d80a8c42134fb45a95f87eea7026f77febf5ae5ac11
+package list (installed distributions (importlib.metadata, like pip freeze)):
+  | absl-py==2.5.1
+  | annotated-types==0.8.0
+  | anyio==4.15.1
+  | argcomplete==3.1.4
+  | ast_serialize==0.11.2
+  | attrs==26.1.0
+  | babel==2.18.0
+  | backrefs==8.1
+  | beautifulsoup4==4.15.0
+  | blinker==1.7.0
+  | blinker==1.9.0
+  | camelot-py==1.0.9
+  | certifi==2026.10.18
+  | cffi==2.1.1
+  | chardet==7.7.0
+  | charset-normalizer==3.5.1
+  | claude-agent-sdk==0.2.172
+  | click==8.1.6
+  | click==8.5.0
+  | cloudpickle==3.1.2
+  | cobble==0.1.4
+  | colorama==0.4.6
+  | conan==2.32.0
+  | contourpy==1.4.0
+  | cryptography==41.0.7
+  | cryptography==50.0.1
+  | cycler==0.12.1
+  | dbus-python==1.3.2
+  | defusedxml==0.7.1
+  | distro==1.9.0
+  | docopt==0.6.2
+  | et_xmlfile==2.0.0
+  | fasteners==0.20
+  | Flask==3.1.3
+  | flatbuffers==25.12.19
+  | fonttools==4.67.0
+  | ghp-import==2.1.0
+  | greenlet==3.5.6
+  | grip==4.6.2
+  | h11==0.16.0
+  | httpcore2==2.13.1
+  | httplib2==0.20.4
+  | httpx2==2.13.1
+  | idna==3.19
+  | idna==3.20
+  | imageio-ffmpeg==0.6.0
+  | ImageIO==2.38.1
+  | img2pdf==0.6.3
+  | iniconfig==2.3.0
+  | itsdangerous==2.2.0
+  | Jinja2==3.1.6
+  | joblib==1.6.0
+  | jsonschema-specifications==2025.9.1
+  | jsonschema==4.26.0
+  | kiwisolver==1.5.1
+  | launchpadlib==1.11.0
+  | lazr.restfulclient==0.14.6
+  | lazr.uri==1.0.6
+  | lazy-loader==0.6
+  | librt==0.15.0
+  | lxml==6.1.3
+  | magika==0.6.3
+  | mammoth==1.11.0
+  | markdown-it-py==4.2.0
+  | Markdown==3.11
+  | markdownify==1.2.3
+  | markitdown==0.1.7
+  | marko==2.1.2
+  | MarkupSafe==3.0.3
+  | MarkupSafe==3.0.4
+  | matplotlib==3.11.2
+  | mcp-types==2.3.0
+  | mcp==2.3.0
+  | mdurl==0.1.2
+  | mediapipe==0.10.32
+  | mergedeep==1.3.4
+  | mistune==3.4.0
+  | mkdocs-get-deps==0.2.2
+  | mkdocs-material-extensions==1.3.1
+  | mkdocs-material==9.7.7
+  | mkdocs==1.6.1
+  | mpmath==1.3.0
+  | mypy==2.3.1
+  | mypy_extensions==1.1.0
+  | narwhals==2.27.1
+  | networkx==3.7
+  | numpy==2.5.3
+  | oauthlib==3.2.2
+  | odfpy==1.4.1
+  | onnxruntime==1.29.0
+  | opencv-contrib-python==5.0.0.93
+  | opencv-python-headless==5.0.0.93
+  | opencv-python==5.0.0.93
+  | openpyxl==3.1.5
+  | opentelemetry-api==1.45.0
+  | packaging==24.0
+  | packaging==26.3
+  | paginate==0.5.7
+  | pandas==3.0.5
+  | patch-ng==1.19.1
+  | path-and-address==2.0.1
+  | pathspec==1.1.1
+  | pdf2image==1.17.0
+  | pdfkit==1.0.0
+  | pdfminer.six==20260107
+  | pdfplumber==0.11.10
+  | pikepdf==10.16.0
+  | pillow==12.3.0
+  | pip==24.0
+  | pip==26.2.1.post1
+  | pipx==1.4.3
+  | platformdirs==4.13.5
+  | platformdirs==4.2.0
+  | playwright==1.63.0
+  | pluggy==1.6.0
+  | protobuf==7.36.1
+  | psutil==7.2.2
+  | pycparser==3.0
+  | pydantic==2.13.5
+  | pydantic_core==2.46.5
+  | pyee==13.0.1
+  | Pygments==2.21.0
+  | PyGObject==3.48.2
+  | PyJWT==2.15.0
+  | PyJWT==2.7.0
+  | pymdown-extensions==12.3
+  | pyoo==1.4
+  | pyparsing==3.1.1
+  | pyparsing==3.3.3
+  | pypdf==6.17.0
+  | pypdfium2==5.14.0
+  | pytesseract==0.3.13
+  | pytest==9.1.1
+  | python-apt==2.7.7+ubuntu5.3
+  | python-calamine==0.8.2
+  | python-dateutil==2.9.0.post0
+  | python-docx==1.2.0
+  | python-dotenv==1.2.3
+  | python-flint==0.9.0
+  | python-multipart==0.0.32
+  | python-pptx==1.0.2
+  | PyYAML==6.0.1
+  | PyYAML==6.0.3
+  | pyyaml_env_tag==1.1
+  | referencing==0.37.0
+  | reportlab==5.0.1
+  | requests==2.34.2
+  | rl_accel==0.9.1
+  | rpds-py==2026.6.3
+  | scikit-image==0.26.0
+  | scikit-learn==1.9.1
+  | scipy==1.18.1
+  | seaborn==0.13.2
+  | setuptools==68.1.2
+  | setuptools==84.2.1
+  | six==1.16.0
+  | six==1.17.0
+  | sniffio==1.3.1
+  | sounddevice==0.5.6
+  | soupsieve==2.9.2
+  | sse-starlette==3.4.11
+  | starlette==1.7.0
+  | sympy==1.14.0
+  | tabula-py==2.10.0
+  | tabulate==0.10.0
+  | threadpoolctl==3.7.0
+  | tifffile==2026.9.20
+  | toml==0.10.2
+  | truststore==0.10.4
+  | typing-inspection==0.4.4
+  | typing_extensions==4.16.0
+  | unoserver==3.7
+  | urllib3==2.7.0
+  | urllib3==2.8.0
+  | userpath==1.9.1
+  | uvicorn==0.54.0
+  | wadllib==1.3.6
+  | Wand==0.7.2
+  | watchdog==6.0.0
+  | Werkzeug==3.1.9
+  | wheel==0.42.0
+  | wheel==0.48.0
+  | xlrd==2.0.2
+  | xlsxwriter==3.2.9
+  | xmltodict==0.13.0
+  | yq==3.1.0
+========================================================================
+  log file: /home/claude/work/Erdos 132/P06b/rank11/p06b_rank11.log (appended on every start)
+  keep-awake: not Windows, nothing to do
+
+========================================================================
+INPUT  (level 11)
+========================================================================
+  [OK]   L10_v2.txt (content SHA-256 57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a) is the list recomputed by the engine-free re-check (recert10/verify_recert_summary.json: PASS)
+  [OK]   L10_v2.txt: content hash = recert10_summary.json, whose re-check passed
+  [OK]   the level-10 run (rank10/summary10.json) is a FULL run, its pass 3 passed, and its L10.txt is the base of the recertification
+  L_10 = /home/claude/work/Erdos 132/P06b/recert10/L10_v2.txt: 228 patterns, content SHA-256 57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a
+    (recert10/L10_v2.txt (re-check PASS) from the full level-10 run rank10/summary10.json)
+  [OK]   C11 content hash = its .content.sha256 sidecar
+  [OK]   C11 was generated from this L10_v2.txt (header: # L10_v2.txt SHA-256: 57e66504502f4903a16c2116843a8c422e3bedadd897560839d3f47918c7467a)
+  [OK]   |C11| = 62, sorted, distinct, 55 entries each, = the header count
+  C11.txt.gz: content SHA-256 124f95d24a458b63f78ad326e3c7860796577b444e022cd3973d169d00b51cf5   (local .gz file hash 92ecfbb746a507ac31e5014e0906a99848fa3ef0ce967fef5dcfe0ffe699b587, not comparable across machines)  (/home/claude/work/Erdos 132/P06b/gen11/C11.txt.gz)
+  [OK]   controls11.txt: 24 control patterns, content SHA-256 c62dcb43a94fe844... (the shipped file)
+  [OK]   all 24 controls11 patterns are in C11 (0 missing)
+  chunks: 32 (chunk of a pattern = first 48 bits of its SHA-256, mod 32; sizes 0..6)
+  p03_core.py in P06b is identical to the P05 copy
+  p03_core.py in P06b is identical to the P06 copy
+  p03_cert_check.py in P06b is identical to the P05 copy
+  p03_cert_check.py in P06b is identical to the P06 copy
+  p05_engine.py in P06b is identical to the P05 copy
+  p05_engine.py in P06b is identical to the P06 copy
+  p06_engine.py in P06b is identical to the P06 copy
+
+========================================================================
+SETUP
+========================================================================
+  no pilot: this level is tiny (|C11| = 62 <= 300), so the full run may start without one
+  Q-stage order: RABQ-first  (pilot recommendation: None)
+  storage policy for a tiny level without a pilot: S1 (free disk 31.2 GB)
+  run folder: /home/claude/work/Erdos 132/P06b/rank11
+  workers 2, RAM budget 5.0 GB in total (per worker: hard limit 2560 MB, a task stops if it grows by 1792 MB)
+  Q-stage methods, in this order: replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ (each its own task; method 1 may use half of the remaining budget, ...)
+  storage policy: S1 (S3 threshold 300000 bytes gzip); free disk 31.2 GB
+
+========================================================================
+PASS 0  the 24 positive controls (exact planar sets: must NEVER be killed; mod p must never say kill)
+========================================================================
+  outcomes: {'kept_gb_complete': 24}
+  [OK]   no positive control was killed; the mod-p triage never said 'kill' for a control
+
+========================================================================
+PASS 1  triage + Q stage (replay-normal-RABQ -> replay-normal-RAB -> q-normal-RABQ), budget 10 s per system, 2 workers
+========================================================================
+  pass1: 62 systems in 32 chunks; already done: 0 systems (0 chunks finished)
+  pass1: session finished in 15 s wall: {'kept_gb_complete': 62} (killed workers 0, recycled 0, largest worker memory 0 MB)
+
+========================================================================
+PASS 2  systems pass 1 could not decide, budget up to 120 s; then a memory retry round
+========================================================================
+  pass 1 took 15 s wall; 0 systems go to pass 2: {}
+  projection: pass 2 at most 0 s (every system using its full 120 s, +50% for the memory retry round), pass 3 ~0 s, pass 4 at most ~31 min -> total at most 31 min (rule: <= 40 h)
+  0 systems, budget 120 s each
+
+========================================================================
+LISTS after passes 1-2 (this script's own result; pass 3 must reproduce them)
+========================================================================
+  kills11.txt.gz : 0 patterns   content SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855   (local .gz file hash 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64, not comparable across machines)
+  L11.txt        : 62 patterns   content SHA-256 ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1
+  recipes11.jsonl: 0 recipes
+  stored certificates: 0 in certs11\ (0.00 GB on disk); recipe-only: 0
+
+========================================================================
+PASS 3  independent re-check (p06b_verifyn.py, separate program; its own log: p06b_verifyn.log in the run folder)
+========================================================================
+  running: /usr/local/bin/python3 "/home/claude/work/Erdos 132/P06b/p06b_verifyn.py" --dir "/home/claude/work/Erdos 132/P06b/rank11" --workers 2 --ram-gb 5.0
+  p06b_verifyn.py result: PASS
+  verified kills: 0 (stored 0, from recipes 0); certificates failing: 0; heredity check: PASS
+  [OK]   kill list: pass 3 content hash e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 = this script's
+  [OK]   L11      : pass 3 content hash ae99a6ff7e83e27041b18ce9f343664eed8cb296cd2e0e7aef64a59144d6dfe1 = this script's
+
+========================================================================
+PASS 4  survivor audit
+========================================================================
+  (a) complete Groebner bases mod 2^62-57 and 2^63-25, cap 15 s each, for all 62 kept patterns; already done: 0
+  (b) E1 (python-flint Buchberger over Q, hard cap 30 s) on the fixed random sample (seed 20261130): 62 patterns, already done 0
+  [20:15 pass4b] 23 done
+  [20:17 pass4b] 36 done
+  [20:19 pass4b] 51 done
+  E1 sample: {'gb_complete': 61, 'hard_timeout': 1} ; mean 13.14 s per pattern -> all 62 kept patterns: 7 min wall
+
+========================================================================
+LABELS AND OUTPUT FILES
+========================================================================
+  status11.tsv   : 62 lines + header   content SHA-256 aa5f18d8c76c25543a07cea7d476b401caca382515429ee617b5371da0414e7c
+  L11_labels.tsv : 62 lines + header   content SHA-256 4f8fce82a3fe8c512974bd154dabe3460453f057831cadf07d1b2ef82c8d516c
+  [OK]   no contradictions between the certificates, the three primes and E1 over Q
+
+========================================================================
+FINAL REPORT (level 11)
+========================================================================
+  patterns tested: 62   (|C11|; SzO Table 9, #CGM at n = 11: 62)
+  KILL_CERT      :      0   (certificate verified in pass 3)
+  kept (|L11|)    :     62   (SzO Table 9 gives no '#CGM up to (5)' count at n = 11)
+    SURV_PROVED_Q:     61   (python-flint Buchberger over Q: complete basis, no constant)
+    SURV_3PRIMES :      1   (proper ideal mod 3 primes; heuristic, NOT a proof)
+    UNDECIDED    :      0
+  E1 over Q was run on: all kept patterns
+
+  by number of colours:
+    colours |  patterns |  KILL_CERT |   kept | PROVED_Q | 3PRIMES | UNDECIDED
+          5 |         4 |          0 |      4 |        4 |       0 |         0
+          6 |        58 |          0 |     58 |       57 |       1 |         0
+
+  kills by method: {}
+  UNDECIDED by final pipeline outcome: {}
+  UNDECIDED where E1 over Q found a constant (no checked certificate, so kept): 0
+  positive controls in this pattern list: 24, killed: 0  (pass 0 checked all 24)
+  wall time per pass on this PC: pass0 5 s, pass1 15 s, pass3 2 s, pass4 8 min
+  largest worker memory: 0 MB
+  summary11.json written (content SHA-256 58395147df0121f245e53188e81593f1346f4e0ccb34e4ef275e48125303b691)
+RESULT: PASS
