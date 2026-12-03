@@ -10,9 +10,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-03"
 repository-code: "https://github.com/Bakeas/erdos132-six-distance-sets"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 keywords:
   - few-distance sets
   - planar six-distance sets

@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "erdos132-six-distance-sets: code, pattern lists, logs and certificates for a computer-assisted replication of the planar six-distance classification",
+  "creators": [
+    {
+      "name": "Bakeas, Vasileios",
+      "affiliation": "Department of Mechanical Engineering, University of Thessaly, Volos, Greece",
+      "orcid": "0009-0002-9714-9372"
+    }
+  ],
+  "description": "<p>Independent computer-assisted replication of Theorem 16 of Sz&ouml;ll&odblac;si and &Ouml;sterg&aring;rd (Electron. J. Combin. 27(1) (2020) #P1.23): every planar set with at most 6 distinct distances has at most 13 points, and the 13-point ones are the regular 13-gon, the regular 12-gon with its centre and the regular hexagram with its centre, up to similarity. Contains the code, the pattern lists of every level, logs, summaries, the manifest of all computed files and the paper (folder paper/). The certificate bundles (about 56 GB) are listed with their SHA-256 in P07/manifest/manifest.tsv and will be archived separately (certificates_plan.md).</p><p>Unrefereed. The work was done with substantial help from AI models (Claude, Anthropic); no professional mathematician has checked the arguments or the code yet.</p>",
+  "access_right": "open",
+  "keywords": [
+    "few-distance sets",
+    "planar six-distance sets",
+    "Erdos problem 132",
+    "Groebner bases",
+    "Nullstellensatz certificates",
+    "computer-assisted proof",
+    "replication"
+  ]
+}

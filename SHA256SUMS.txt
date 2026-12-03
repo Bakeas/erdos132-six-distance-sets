@@ -2,7 +2,7 @@
 # columns: sha256  kind  path   (kind: content = SHA-256 with CRLF -> LF; raw = SHA-256 of the bytes)
 # origin of the check, per file, is in the last column: manifest = verified against P07/manifest/manifest.tsv,
 # P08 package / accepted by the orchestrator = verified against those hashes, new/generated = made by P08 on this PC.
-16a8961680bd2754acbef0f4410c28d2432af88e72a633d6bcb7143d4bf6513d  content  CITATION.cff  [generated]
+669afd407a58d2751ae994167837424fc5b2ca692434215e6ae06e5e8817b385  content  CITATION.cff  [generated]
 17aaab85165650e937214e1418b269d294a21b532d0536ac7934849a20d67f1b  raw  LICENSE  [generated]
 1ce9b8669af880bebe3bd3806bb7097d44ccb655cac615c8ab69a157ac4cd979  content  LICENSE-DATA.md  [generated]
 01389c65fda656dbb901ced5c5f4e263fec60d797d38e10ec03a3dbbcbc5e7d4  content  README.md  [generated]
@@ -1045,3 +1045,4 @@ cea5bc81709657b7308d901c226aad3b75341ae88fa0ba0784b0100de23d690b  content  orche
 0b8bfd3879ec4d8b32924f62600e10729d54c1977e01cf662be642814e40530f  content  orchestrator_checks/szo_v2v1_probe.py  [P08 package]
 a3c92ac8804b21dfa4c369edb7ef3b2cf4795c354795ce0bbce1475d1b057607  raw  paper/erdos132_six_distance_replication.pdf  [P08 package]
 d3f13019c819d7ddc8b8d15abe6e59e6ad2e2bba0391688a817bd40470e9de47  content  paper/erdos132_six_distance_replication.tex  [P08 package]
+78a671879d528c7d65488e0acaf45b59d6b856afe6e42f695b3726769298ee63  content  .zenodo.json  [generated]
